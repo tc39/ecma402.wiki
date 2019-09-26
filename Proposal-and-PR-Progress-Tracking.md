@@ -21,7 +21,7 @@ Legend:
 | Title | TC39 | 402 | Tests | MDN | SM | V8 | Comments |
 |-------|------|-----|-------|-----|----|----|----------|
 | [Normative: Add calendar and numberingSystem options][#175] | :x: | [:heavy_check_mark:][#175-ecma402] | [:hourglass:][#175-tests] | :x: | [:hourglass:](https://bugzilla.mozilla.org/show_bug.cgi?id=1560355) | [:hourglass:][#175-v8] |
-| [Normative: Add dayPeriod option][#346] | [:heavy_check_mark:][#346-tc39] | [:heavy_check_mark:][#346-ecma402] | [:hourglass:][#346-tests] | :x: | [:hourglass:][#346-sm] | :hourglass: | Blocked by [ICU-20740](https://unicode-org.atlassian.net/browse/ICU-20740), [ICU-20741](https://unicode-org.atlassian.net/browse/ICU-20741) |
+| [Normative: Add dayPeriod option][#346] | [:heavy_check_mark:][#346-tc39] | [:heavy_check_mark:][#346-ecma402] | [:hourglass:][#346-tests] | :x: | [:hourglass:][#346-sm] | [:hourglass:][#346-v8] | Blocked by [ICU-20740](https://unicode-org.atlassian.net/browse/ICU-20740), [ICU-20741](https://unicode-org.atlassian.net/browse/ICU-20741) |
 | [Normative: Add fractionalSecondDigits option][#347] | [:heavy_check_mark:][#347-tc39] | [:heavy_check_mark:][#347-ecma402] | [:hourglass:][#347-tests] | :x: | [:heavy_check_mark:](https://bugzilla.mozilla.org/show_bug.cgi?id=1568134) | :x: |
 | [Normative: Allow calendar to determine choice of pattern][#349] | :x: | [:heavy_check_mark:][#349-ecma402] | [:hourglass:][#349-tests] | [:heavy_minus_sign:][#349-mdn] | :x: | :x: |
 | [Normative: Permit relatedYear and yearName in output][#351] | :x: | [:heavy_check_mark:][#351-ecma402] | [:hourglass:][#351-tests] | :x: | :x: | :x: |
@@ -37,6 +37,7 @@ Legend:
 [#346-ecma402]: https://github.com/tc39/ecma402/blob/master/meetings/notes-2019-06-13.md#normative-add-dayperiod-option
 [#346-tests]: https://github.com/tc39/test262/issues/2357
 [#346-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1569103
+[#346-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=9283
 [#347]: https://github.com/tc39/ecma402/pull/347
 [#347-tc39]: https://github.com/tc39/tc39-notes/blob/master/meetings/2019-06/june-4.md#8ii-ecma-402-internationalization-status-updates
 [#347-ecma402]: https://github.com/tc39/ecma402/blob/master/meetings/notes-2019-07-11.md#normative-add-fractionalseconddigits-option
