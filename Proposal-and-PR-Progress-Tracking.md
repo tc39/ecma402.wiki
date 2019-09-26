@@ -31,7 +31,7 @@ Legend:
 [#175]: https://github.com/tc39/ecma402/pull/175
 [#175-ecma402]: https://github.com/tc39/ecma402/blob/master/meetings/notes-2019-05-09.md#normative-add-calendar-and-numberingsystem-options-175
 [#175-tests]: https://github.com/tc39/test262/issues/2331
-[#175-v8]: https://chromium-review.googlesource.com/c/v8/v8/+/1575919
+[#175-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=9154
 [#346]: https://github.com/tc39/ecma402/pull/346
 [#346-tc39]: https://github.com/tc39/tc39-notes/blob/master/meetings/2019-06/june-4.md#8ii-ecma-402-internationalization-status-updates
 [#346-ecma402]: https://github.com/tc39/ecma402/blob/master/meetings/notes-2019-06-13.md#normative-add-dayperiod-option
