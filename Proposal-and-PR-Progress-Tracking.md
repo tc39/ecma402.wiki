@@ -54,3 +54,30 @@ Legend:
 [#351-ecma402]: https://github.com/tc39/ecma402/blob/master/meetings/notes-2019-06-13.md#normative-permit-relatedyear-and-yearname-in-output
 [#351-tests]: https://github.com/tc39/test262/issues/2332
 [#351-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=9155
+
+
+
+
+
+### Stage 3
+                                                                           
+| Proposal                                                               | Champion                         | Tests | MDN | SM | V8 | Comments |
+| ---------------------------------------------------------------------- | -------------------------------- | ----- | --- | -- | -- | -------- |
+| [`Intl.ListFormat`][intl.listformat]                                   | Zibi Braniecki                   | [:heavy_check_mark:](https://github.com/tc39/test262/tree/master/test/intl402/ListFormat) | [:heavy_check_mark:](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/ListFormat) | [:white_check_mark:](https://bugzilla.mozilla.org/show_bug.cgi?id=1433306) | [:heavy_check_mark:](https://bugs.chromium.org/p/v8/issues/detail?id=7871) (m72) |
+| [`Intl.Locale`][intl.locale]                                           | Zibi Braniecki, Daniel Ehrenberg | [:heavy_check_mark:](https://github.com/tc39/test262/tree/master/test/intl402/Locale) | [:heavy_check_mark:](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Locale) | [:white_check_mark:](https://bugzilla.mozilla.org/show_bug.cgi?id=1433303) | [:heavy_check_mark:](https://bugs.chromium.org/p/v8/issues/detail?id=7684) (m74) |
+| [`Intl.RelativeTimeFormat`][intl.relativetimeformat]                   | Zibi Braniecki, Daniel Ehrenberg | [:heavy_check_mark:](https://github.com/tc39/test262/tree/master/test/intl402/RelativeTimeFormat) | [:heavy_check_mark:](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RelativeTimeFormat) | [:white_check_mark:](https://bugzilla.mozilla.org/show_bug.cgi?id=1270140) | [:heavy_check_mark:](https://bugs.chromium.org/p/v8/issues/detail?id=7869) (m71) |
+| [Intl.NumberFormat Unified API Proposal][numberformat]                 | Shane Carr                       | [:heavy_check_mark:](https://github.com/tc39/test262/tree/master/test/intl402/NumberFormat) | [:heavy_check_mark:](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/NumberFormat) | [:white_check_mark:](https://bugzilla.mozilla.org/show_bug.cgi?id=1566410) | [:heavy_check_mark:](https://bugs.chromium.org/p/v8/issues/detail?id=8515) (m77) |
+| [`DateTimeFormat` `dateStyle` & `timeStyle`][datetimeformat]           | Zibi Braniecki                   | [:heavy_check_mark:](https://github.com/tc39/test262/tree/master/test/intl402/DateTimeFormat) | [:heavy_check_mark:](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/DateTimeFormat) | [:hourglass:](https://bugzilla.mozilla.org/show_bug.cgi?id=1557718) | [:heavy_check_mark:](https://bugs.chromium.org/p/v8/issues/detail?id=8702) (m76) |
+| [`Intl.DateTimeFormat.prototype.formatRange`][formatrange]                 | Sathya Gunasekaran               | [:heavy_check_mark:](https://github.com/tc39/test262/tree/master/test/intl402/DateTimeFormat) | [:heavy_check_mark:](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/DateTimeFormat) | [:hourglass:](https://bugzilla.mozilla.org/show_bug.cgi?id=1496584) | [:heavy_check_mark:](https://bugs.chromium.org/p/v8/issues/detail?id=7729) (m76) | Blocked by [ICU-20705](https://unicode-org.atlassian.net/browse/ICU-20705), [ICU-20706](https://unicode-org.atlassian.net/browse/ICU-20706), [ICU-20707](https://unicode-org.atlassian.net/browse/ICU-20707), [ICU-20710](https://unicode-org.atlassian.net/browse/ICU-20710) |
+| [Intl.DisplayNames][proposal-intl-displaynames]                        | Frank Tang                       | [:heavy_check_mark:](https://github.com/tc39/test262/tree/master/test/intl402/DisplayNames) | :x: | [:x:](https://bugzilla.mozilla.org/show_bug.cgi?id=1557727) | [:hourglass:](https://bugs.chromium.org/p/v8/issues/detail?id=8703) |
+
+[intl.listformat]: https://github.com/tc39/proposal-intl-list-format
+[intl.relativetimeformat]: https://github.com/tc39/proposal-intl-relative-time
+[datetimeformat]: https://github.com/tc39/proposal-intl-datetime-style
+[intl.locale]: https://github.com/tc39/proposal-intl-locale
+[formatrange]: https://github.com/fabalbon/proposal-intl-DateTimeFormat-formatRange
+[numberformat]: https://github.com/tc39/proposal-unified-intl-numberformat
+[proposal-intl-displaynames]: https://github.com/tc39/proposal-intl-displaynames
+
+
+
