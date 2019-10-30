@@ -77,8 +77,8 @@ Legend:
 
 ### Stage 2
 
-| Proposal                           | Champion       | Stage 3 Reviewer | Tests | MDN | SM | V8 | Comments |
-| ---------------------------------- | -------------- | ---------------- | ----- | --- | -- | -- | -------- |
-| [`Intl.Segmenter`][intl.segmenter] | Richard Gibson | :question:  | [:heavy_check_mark:](https://github.com/tc39/test262/tree/master/test/intl402/Segmenter) | :x: | [:x:](https://bugzilla.mozilla.org/show_bug.cgi?id=1423593) | [:white_check_mark:](https://bugs.chromium.org/p/v8/issues/detail?id=6891) | |
+| Proposal                           | Champion       | Stage 3 Reviewer | Spec | Tests | MDN | SM | V8 | Comments |
+| ---------------------------------- | -------------- | ---------------- | ---- | ----- | --- | -- | -- | -------- |
+| [`Intl.Segmenter`][intl.segmenter] | Richard Gibson | :question:  | :heavy_check_mark: | [:heavy_check_mark:](https://github.com/tc39/test262/tree/master/test/intl402/Segmenter) | :x: | [:x:](https://bugzilla.mozilla.org/show_bug.cgi?id=1423593) | [:white_check_mark:](https://bugs.chromium.org/p/v8/issues/detail?id=6891) | |
 
 [intl.segmenter]: https://github.com/tc39/proposal-intl-segmenter
