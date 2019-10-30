@@ -55,12 +55,8 @@ Legend:
 [#351-tests]: https://github.com/tc39/test262/issues/2332
 [#351-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=9155
 
-
-
-
-
 ### Stage 3
-                                                                           
+
 | Proposal                                                               | Champion                         | Tests | MDN | SM | V8 | Comments |
 | ---------------------------------------------------------------------- | -------------------------------- | ----- | --- | -- | -- | -------- |
 | [`Intl.ListFormat`][intl.listformat]                                   | Zibi Braniecki                   | [:heavy_check_mark:](https://github.com/tc39/test262/tree/master/test/intl402/ListFormat) | [:heavy_check_mark:](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/ListFormat) | [:white_check_mark:](https://bugzilla.mozilla.org/show_bug.cgi?id=1433306) | [:heavy_check_mark:](https://bugs.chromium.org/p/v8/issues/detail?id=7871) (m72) |
@@ -79,5 +75,10 @@ Legend:
 [numberformat]: https://github.com/tc39/proposal-unified-intl-numberformat
 [proposal-intl-displaynames]: https://github.com/tc39/proposal-intl-displaynames
 
+### Stage 2
 
+| Proposal                           | Champion       | Stage 3 Reviewer | Tests | MDN | SM | V8 | Comments |
+| ---------------------------------- | -------------- | ---------------- | ----- | --- | -- | -- | -------- |
+| [`Intl.Segmenter`][intl.segmenter] | Richard Gibson | :question:  | [:heavy_check_mark:](https://github.com/tc39/test262/tree/master/test/intl402/Segmenter) | :x: | [:x:](https://bugzilla.mozilla.org/show_bug.cgi?id=1423593) | [:white_check_mark:](https://bugs.chromium.org/p/v8/issues/detail?id=6891) | |
 
+[intl.segmenter]: https://github.com/tc39/proposal-intl-segmenter
