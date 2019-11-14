@@ -21,9 +21,9 @@ Legend:
 
 | Title | TC39 | 402 | Tests | MDN | SM | V8 | Comments |
 |-------|------|-----|-------|-----|----|----|----------|
-| [Normative: Add calendar and numberingSystem options][#175] | :x: | [:heavy_check_mark:][#175-ecma402] | [:hourglass:][#175-tests] | :x: | [:hourglass:](https://bugzilla.mozilla.org/show_bug.cgi?id=1560355) | [:hourglass:][#175-v8] |
+| [Normative: Add calendar and numberingSystem options][#175] | :x: | [:heavy_check_mark:][#175-ecma402] | [:hourglass:][#175-tests] | :x: | [:white_check_mark:](https://bugzilla.mozilla.org/show_bug.cgi?id=1560355) | [:hourglass:][#175-v8] |
 | [Normative: Add dayPeriod option][#346] | [:heavy_check_mark:][#346-tc39] | [:heavy_check_mark:][#346-ecma402] | [:hourglass:][#346-tests] | :x: | [:hourglass:][#346-sm] | [:hourglass:][#346-v8] | Blocked by [ICU-20740](https://unicode-org.atlassian.net/browse/ICU-20740), [ICU-20741](https://unicode-org.atlassian.net/browse/ICU-20741) |
-| [Normative: Add fractionalSecondDigits option][#347] | [:heavy_check_mark:][#347-tc39] | [:heavy_check_mark:][#347-ecma402] | [:hourglass:][#347-tests] | :x: | [:heavy_check_mark:](https://bugzilla.mozilla.org/show_bug.cgi?id=1568134) | [:hourglass:][#347-v8] |
+| [Normative: Add fractionalSecondDigits option][#347] | [:heavy_check_mark:][#347-tc39] | [:heavy_check_mark:][#347-ecma402] | [:hourglass:][#347-tests] | :x: | [:white_check_mark:](https://bugzilla.mozilla.org/show_bug.cgi?id=1568134) | [:hourglass:][#347-v8] |
 | [Normative: Allow calendar to determine choice of pattern][#349] | :x: | [:heavy_check_mark:][#349-ecma402] | [:hourglass:][#349-tests] | [:heavy_minus_sign:][#349-mdn] | :x: | [:hourglass:][#349-v8] |
 | [Normative: Permit relatedYear and yearName in output][#351] | :x: | [:heavy_check_mark:][#351-ecma402] | [:hourglass:][#351-tests] | :x: | :x: | [:hourglass:][#351-v8] |
 
