@@ -19,21 +19,27 @@ Legend:
 - **SM**: SpiderMonkey (Firefox) implementation
 - **V8**: V8 (Chrome) implementation
 
-| Title | TC39 | 402 | Tests | MDN | SM | V8 | Comments |
-|-------|------|-----|-------|-----|----|----|----------|
-| [Normative: Add calendar and numberingSystem options][#175] | [:heavy_check_mark:][#175-tc39] | [:heavy_check_mark:][#175-ecma402] | [:hourglass:][#175-tests] | :hourglass: | [:white_check_mark:](https://bugzilla.mozilla.org/show_bug.cgi?id=1560355) | [:heavy_check_mark:][#175-v8]  (m80)|
-| [Normative: Add dayPeriod option][#346] | [:heavy_check_mark:][#346-tc39] | [:heavy_check_mark:][#346-ecma402] | [:hourglass:][#346-tests] | [:hourglass:](https://github.com/tc39/ecma402-mdn/issues/6) | [:hourglass:][#346-sm] | [:hourglass:][#346-v8] | Blocked by [ICU-20740](https://unicode-org.atlassian.net/browse/ICU-20740), [ICU-20741](https://unicode-org.atlassian.net/browse/ICU-20741) |
-| [Normative: Add fractionalSecondDigits option][#347] | [:heavy_check_mark:][#347-tc39] | [:heavy_check_mark:][#347-ecma402] | [:hourglass:][#347-tests] | [:hourglass:](https://github.com/tc39/ecma402-mdn/issues/5) | [:white_check_mark:](https://bugzilla.mozilla.org/show_bug.cgi?id=1568134) | [:hourglass:][#347-v8] |
-| [Normative: Allow calendar to determine choice of pattern][#349] | [:heavy_check_mark:][#349-tc39] | [:heavy_check_mark:][#349-ecma402] | [:hourglass:][#349-tests] | [:heavy_minus_sign:][#349-mdn] | [:heavy_check_mark:][#349-sm] | [:heavy_check_mark:][#349-v8] (m80)|
-| [Normative: Permit relatedYear and yearName in output][#351] | [:heavy_check_mark:][#351-tc39] | [:heavy_check_mark:][#351-ecma402] | [:hourglass:][#351-tests] | :x: | [:heavy_check_mark:][#351-sm] | [:hourglass:][#351-v8] |
-
-
+| PR | Title | TC39 | 402 | Tests | MDN | SM | V8 | Comments |
+|----|-------|------|-----|-------|-----|----|----|----------|
+|#175| [Normative: Add calendar and numberingSystem options][#175] | [:heavy_check_mark:][#175-tc39] | [:heavy_check_mark:][#175-ecma402] | [:hourglass:][#175-tests] | :hourglass: | [:white_check_mark:](https://bugzilla.mozilla.org/show_bug.cgi?id=1560355) | [:heavy_check_mark:][#175-v8]  (m80)|
+|#236| [Normative: Support BigInt in NumberFormat and toLocaleString][#236] | [:heavy_check_mark:][#236-tc39] | [:heavy_check_mark:][#236-ecma402] | [:heavy_check_mark:][#236-tests] | [:heavy_check_mark:][#236-mdn] | [:heavy_check_mark:][#236-sm] (70) | [:heavy_check_mark:][#236-v8] (m76)|
+|#346| [Normative: Add dayPeriod option][#346] | [:heavy_check_mark:][#346-tc39] | [:heavy_check_mark:][#346-ecma402] | [:hourglass:][#346-tests] | [:hourglass:](https://github.com/tc39/ecma402-mdn/issues/6) | [:hourglass:][#346-sm] | [:hourglass:][#346-v8] | Blocked by [ICU-20740](https://unicode-org.atlassian.net/browse/ICU-20740), [ICU-20741](https://unicode-org.atlassian.net/browse/ICU-20741) |
+|#347| [Normative: Add fractionalSecondDigits option][#347] | [:heavy_check_mark:][#347-tc39] | [:heavy_check_mark:][#347-ecma402] | [:hourglass:][#347-tests] | [:hourglass:](https://github.com/tc39/ecma402-mdn/issues/5) | [:white_check_mark:](https://bugzilla.mozilla.org/show_bug.cgi?id=1568134) | [:hourglass:][#347-v8] |
+|#349| [Normative: Allow calendar to determine choice of pattern][#349] | [:heavy_check_mark:][#349-tc39] | [:heavy_check_mark:][#349-ecma402] | [:heavy_check_mark:][#349-tests] | [:heavy_minus_sign:][#349-mdn] | [:heavy_check_mark:][#349-sm] | [:heavy_check_mark:][#349-v8] (m80)|
+|#351| [Normative: Permit relatedYear and yearName in output][#351] | [:heavy_check_mark:][#351-tc39] | [:heavy_check_mark:][#351-ecma402] | [:white_check_mark:][#351-tests] | :x: | [:heavy_check_mark:][#351-sm] | [:hourglass:][#351-v8] |
 
 [#175]: https://github.com/tc39/ecma402/pull/175
 [#175-tc39]: https://github.com/tc39/notes/blob/master/meetings/2019-10/october-1.md#ecma402-status-updates
 [#175-ecma402]: https://github.com/tc39/ecma402/blob/master/meetings/notes-2019-05-09.md#normative-add-calendar-and-numberingsystem-options-175
 [#175-tests]: https://github.com/tc39/test262/issues/2331
 [#175-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=9154
+[#236]: https://github.com/tc39/ecma402/pull/236
+[#236-tc39]: https://github.com/tc39/notes/blob/master/meetings/2019-03/mar-27.md#bigint-function-parameter-overloading-and-intlnumberformatprototypeformat
+[#236-ecma402]: https://github.com/tc39/ecma402/blob/master/meetings/notes-2019-02-21.md
+[#236-mdn]: https://bugzilla.mozilla.org/show_bug.cgi?id=1543677#c7
+[#236-tests]: https://github.com/tc39/test262/pull/2126
+[#236-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1543677
+[#236-v8]:  https://chromium-review.googlesource.com/c/v8/v8/+/1575019
 [#346]: https://github.com/tc39/ecma402/pull/346
 [#346-tc39]: https://github.com/tc39/tc39-notes/blob/master/meetings/2019-06/june-4.md#8ii-ecma-402-internationalization-status-updates
 [#346-ecma402]: https://github.com/tc39/ecma402/blob/master/meetings/notes-2019-06-13.md#normative-add-dayperiod-option
