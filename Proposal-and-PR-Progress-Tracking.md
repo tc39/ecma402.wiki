@@ -2,7 +2,7 @@ This page tracks the status of both staged proposals and PRs.
 
 Symbology:
 
-- :heavy_check_mark: Shipped unflagged; note release version
+- :heavy_check_mark: On release track unflagged; note release version
 - :white_check_mark: Code-complete, but not shipped (behind flag, etc.)
 - :hourglass: In progress (provide link to the tracking bug)
 - :x: Not started (no tracking bug available)
