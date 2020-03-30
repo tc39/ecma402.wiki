@@ -87,7 +87,7 @@ Legend:
 | ---------------------------------------------------------------------- | -------------------------------- | ----- | --- | -- | -- | --------- | -------- |
 | [`Intl.ListFormat`][intl.listformat]                                   | Zibi Braniecki                   | [:heavy_check_mark:](https://github.com/tc39/test262/tree/master/test/intl402/ListFormat) | [:heavy_check_mark:](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/ListFormat) | [:white_check_mark:](https://bugzilla.mozilla.org/show_bug.cgi?id=1433306) | [:heavy_check_mark:](https://bugs.chromium.org/p/v8/issues/detail?id=7871) (m72) | [:heavy_check_mark:](https://www.npmjs.com/package/@formatjs/intl-listformat)
 | [`DateTimeFormat` `dateStyle` & `timeStyle`][datetimeformat]           | Zibi Braniecki                   | [:heavy_check_mark:](https://github.com/tc39/test262/tree/master/test/intl402/DateTimeFormat) | [:heavy_check_mark:](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/DateTimeFormat) | [:hourglass:](https://bugzilla.mozilla.org/show_bug.cgi?id=1557718) | [:heavy_check_mark:](https://bugs.chromium.org/p/v8/issues/detail?id=8702) (m76) |
-| [`DateTimeFormat` `formatRange`][formatrange]                 | Sathya Gunasekaran               | [:heavy_check_mark:](https://github.com/tc39/test262/tree/master/test/intl402/DateTimeFormat) | [:heavy_check_mark:](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/DateTimeFormat) | [:hourglass:](https://bugzilla.mozilla.org/show_bug.cgi?id=1496584) | [:heavy_check_mark:](https://bugs.chromium.org/p/v8/issues/detail?id=7729) (m76) | | Blocked by [ICU-20707](https://unicode-org.atlassian.net/browse/ICU-20707), [ICU-20710](https://unicode-org.atlassian.net/browse/ICU-20710) |
+| [`DateTimeFormat` `formatRange`][formatrange]                 | Felipe Balbontin               | [:heavy_check_mark:](https://github.com/tc39/test262/tree/master/test/intl402/DateTimeFormat) | [:heavy_check_mark:](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/DateTimeFormat) | [:hourglass:](https://bugzilla.mozilla.org/show_bug.cgi?id=1496584) | [:heavy_check_mark:](https://bugs.chromium.org/p/v8/issues/detail?id=7729) (m76) | | Blocked by [ICU-20707](https://unicode-org.atlassian.net/browse/ICU-20707), [ICU-20710](https://unicode-org.atlassian.net/browse/ICU-20710) |
 | [Intl.DisplayNames][proposal-intl-displaynames]                        | Frank Tang                       | [:heavy_check_mark:](https://github.com/tc39/test262/tree/master/test/intl402/DisplayNames) | [:hourglass:](https://github.com/tc39/ecma402-mdn/issues/1) | [:hourglass:](https://bugzilla.mozilla.org/show_bug.cgi?id=1557727) | [:heavy_check_mark:](https://bugs.chromium.org/p/v8/issues/detail?id=8703) (m81) | [:heavy_check_mark:](https://www.npmjs.com/package/@formatjs/intl-displaynames)
 
 [intl.listformat]: https://github.com/tc39/proposal-intl-list-format
@@ -105,3 +105,9 @@ Legend:
 | [`Intl.Segmenter`][intl.segmenter] | Richard Gibson | :question:  | :heavy_check_mark: | [:heavy_check_mark:](https://github.com/tc39/test262/tree/master/test/intl402/Segmenter) | :x: | [:x:](https://bugzilla.mozilla.org/show_bug.cgi?id=1423593) | [:white_check_mark:](https://bugs.chromium.org/p/v8/issues/detail?id=6891) | |
 
 [intl.segmenter]: https://github.com/tc39/proposal-intl-segmenter
+
+### Stage 1
+
+| Proposal                           | Champion       | Spec | Comments |
+| ---------------------------------- | -------------- | ---- | -------- |
+| [`Intl.DurationFormat`](https://github.com/younies/proposal-intl-duration-format) | Younies Mahmoud | :x: |  |
