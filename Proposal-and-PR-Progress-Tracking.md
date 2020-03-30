@@ -21,12 +21,12 @@ Legend:
 
 #### Merged PRs
 
-| PR | Title | TC39 | 402 | Tests | MDN | SM | V8 |
-|----|-------|------|-----|-------|-----|----|----|
-|#236| [Normative: Support BigInt in NumberFormat and toLocaleString][#236] | [:heavy_check_mark:][#236-tc39] | [:heavy_check_mark:][#236-ecma402] | [:heavy_check_mark:][#236-tests] | [:heavy_check_mark:][#236-mdn] | [:heavy_check_mark:][#236-sm] (70) | [:heavy_check_mark:][#236-v8] (m76)|
-|#349| [Normative: Allow calendar to determine choice of pattern][#349] | [:heavy_check_mark:][#349-tc39] | [:heavy_check_mark:][#349-ecma402] | [:heavy_check_mark:][#349-tests] | [:heavy_minus_sign:][#349-mdn] | [:heavy_check_mark:][#349-sm] | [:heavy_check_mark:][#349-v8] (m80)|
-|#351| [Normative: Permit relatedYear and yearName in output][#351] | [:heavy_check_mark:][#351-tc39] | [:heavy_check_mark:][#351-ecma402] | [:heavy_check_mark:][#351-tests] | [:heavy_check_mark:](https://github.com/tc39/ecma402-mdn/issues/9) | [:heavy_check_mark:][#351-sm] | [:heavy_check_mark:][#349-v8] (m80) |
-|#175| [Normative: Add calendar and numberingSystem options][#175] | [:heavy_check_mark:][#175-tc39] | [:heavy_check_mark:][#175-ecma402] | [:heavy_check_mark:][#175-tests] | [:heavy_check_mark:](https://github.com/tc39/ecma402-mdn/issues/8) | [:white_check_mark:](https://bugzilla.mozilla.org/show_bug.cgi?id=1560355) | [:heavy_check_mark:][#175-v8]  (m80)|
+| PR | Title | TC39 | 402 | Tests | MDN | SM | V8 | JSC |
+|----|-------|------|-----|-------|-----|----|----|-----|
+|#236| [Normative: Support BigInt in NumberFormat and toLocaleString][#236] | [:heavy_check_mark:][#236-tc39] | [:heavy_check_mark:][#236-ecma402] | [:heavy_check_mark:][#236-tests] | [:heavy_check_mark:][#236-mdn] | [:heavy_check_mark:][#236-sm] (70) | [:heavy_check_mark:][#236-v8] (m76) | [:hourglass:][#236-jsc]
+|#349| [Normative: Allow calendar to determine choice of pattern][#349] | [:heavy_check_mark:][#349-tc39] | [:heavy_check_mark:][#349-ecma402] | [:heavy_check_mark:][#349-tests] | [:heavy_minus_sign:][#349-mdn] | [:heavy_check_mark:][#349-sm] | [:heavy_check_mark:][#349-v8] (m80) | [:hourglass:][#349-jsc]
+|#351| [Normative: Permit relatedYear and yearName in output][#351] | [:heavy_check_mark:][#351-tc39] | [:heavy_check_mark:][#351-ecma402] | [:heavy_check_mark:][#351-tests] | [:heavy_check_mark:](https://github.com/tc39/ecma402-mdn/issues/9) | [:heavy_check_mark:][#351-sm] | [:heavy_check_mark:][#349-v8] (m80) | [:hourglass:][#351-jsc]
+|#175| [Normative: Add calendar and numberingSystem options][#175] | [:heavy_check_mark:][#175-tc39] | [:heavy_check_mark:][#175-ecma402] | [:heavy_check_mark:][#175-tests] | [:heavy_check_mark:](https://github.com/tc39/ecma402-mdn/issues/8) | [:white_check_mark:](https://bugzilla.mozilla.org/show_bug.cgi?id=1560355) | [:heavy_check_mark:][#175-v8]  (m80) | [:hourglass:][#175-jsc]
 
 #### Open PRs
 
@@ -40,6 +40,7 @@ Legend:
 [#175-ecma402]: https://github.com/tc39/ecma402/blob/master/meetings/notes-2019-05-09.md#normative-add-calendar-and-numberingsystem-options-175
 [#175-tests]: https://github.com/tc39/test262/issues/2331
 [#175-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=9154
+[#175-jsc]: https://bugs.webkit.org/show_bug.cgi?id=209784
 [#236]: https://github.com/tc39/ecma402/pull/236
 [#236-tc39]: https://github.com/tc39/notes/blob/master/meetings/2019-03/mar-27.md#bigint-function-parameter-overloading-and-intlnumberformatprototypeformat
 [#236-ecma402]: https://github.com/tc39/ecma402/blob/master/meetings/notes-2019-02-21.md
@@ -47,6 +48,7 @@ Legend:
 [#236-tests]: https://github.com/tc39/test262/pull/2126
 [#236-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1543677
 [#236-v8]:  https://chromium-review.googlesource.com/c/v8/v8/+/1575019
+[#236-jsc]: https://bugs.webkit.org/show_bug.cgi?id=209782
 [#346]: https://github.com/tc39/ecma402/pull/346
 [#346-tc39]: https://github.com/tc39/tc39-notes/blob/master/meetings/2019-06/june-4.md#8ii-ecma-402-internationalization-status-updates
 [#346-ecma402]: https://github.com/tc39/ecma402/blob/master/meetings/notes-2019-06-13.md#normative-add-dayperiod-option
@@ -66,12 +68,14 @@ Legend:
 [#349-mdn]: https://github.com/tc39/ecma402/blob/master/meetings/notes-2019-09-05.md#normative-allow-calendar-to-determine-choice-of-pattern-349
 [#349-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1591664 (Firefox 73)
 [#349-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=9155
+[#349-jsc]: https://bugs.webkit.org/show_bug.cgi?id=209783
 [#351]: https://github.com/tc39/ecma402/pull/351
 [#351-tc39]: https://github.com/tc39/notes/blob/master/meetings/2019-10/october-1.md#ecma402-status-updates
 [#351-ecma402]: https://github.com/tc39/ecma402/blob/master/meetings/notes-2019-06-13.md#normative-permit-relatedyear-and-yearname-in-output
 [#351-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1591664 (Firefox 73)
 [#351-tests]: https://github.com/tc39/test262/issues/2332
 [#351-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=9155
+[#351-jsc]: https://bugs.webkit.org/show_bug.cgi?id=209783
 
 ### Stage 4
 
