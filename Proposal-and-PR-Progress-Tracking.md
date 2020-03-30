@@ -30,10 +30,10 @@ Legend:
 
 #### Open PRs
 
-| PR | Title | TC39 | 402 | Tests | MDN | SM | V8 | Comments |
-|----|-------|------|-----|-------|-----|----|----|----------|
-|#346| [Normative: Add dayPeriod option][#346] | [:heavy_check_mark:][#346-tc39] | [:heavy_check_mark:][#346-ecma402] | [:heavy_check_mark:][#346-tests] | [:hourglass:](https://github.com/tc39/ecma402-mdn/issues/6) | [:hourglass:][#346-sm] | [:hourglass:][#346-v8] |
-|#347| [Normative: Add fractionalSecondDigits option][#347] | [:heavy_check_mark:][#347-tc39] | [:heavy_check_mark:][#347-ecma402] | [:hourglass:][#347-tests] | [:heavy_check_mark:](https://github.com/tc39/ecma402-mdn/issues/5) | [:white_check_mark:](https://bugzilla.mozilla.org/show_bug.cgi?id=1568134) | [:hourglass:][#347-v8] |
+| PR | Title | TC39 | 402 | Tests | MDN | SM | V8 | JSC | Comments |
+|----|-------|------|-----|-------|-----|----|----|-----|----------|
+|#346| [Normative: Add dayPeriod option][#346] | [:heavy_check_mark:][#346-tc39] | [:heavy_check_mark:][#346-ecma402] | [:heavy_check_mark:][#346-tests] | [:hourglass:](https://github.com/tc39/ecma402-mdn/issues/6) | [:hourglass:][#346-sm] | [:hourglass:][#346-v8] | :x: |
+|#347| [Normative: Add fractionalSecondDigits option][#347] | [:heavy_check_mark:][#347-tc39] | [:heavy_check_mark:][#347-ecma402] | [:hourglass:][#347-tests] | [:heavy_check_mark:](https://github.com/tc39/ecma402-mdn/issues/5) | [:white_check_mark:](https://bugzilla.mozilla.org/show_bug.cgi?id=1568134) | [:hourglass:][#347-v8] | :x: |
 
 [#175]: https://github.com/tc39/ecma402/pull/175
 [#175-tc39]: https://github.com/tc39/notes/blob/master/meetings/2019-10/october-1.md#ecma402-status-updates
@@ -104,9 +104,9 @@ Legend:
 
 ### Stage 2
 
-| Proposal                           | Champion       | Stage 3 Reviewer | Spec | Tests | MDN | SM | V8 | Comments |
-| ---------------------------------- | -------------- | ---------------- | ---- | ----- | --- | -- | -- | -------- |
-| [`Intl.Segmenter`][intl.segmenter] | Richard Gibson | :question:  | :heavy_check_mark: | [:heavy_check_mark:](https://github.com/tc39/test262/tree/master/test/intl402/Segmenter) | :x: | [:x:](https://bugzilla.mozilla.org/show_bug.cgi?id=1423593) | [:white_check_mark:](https://bugs.chromium.org/p/v8/issues/detail?id=6891) | |
+| Proposal                           | Champion       | Stage 3 Reviewer | Spec | Tests | MDN | SM | V8 | JSC | Comments |
+| ---------------------------------- | -------------- | ---------------- | ---- | ----- | --- | -- | -- | --- | -------- |
+| [`Intl.Segmenter`][intl.segmenter] | Richard Gibson | :question:  | :heavy_check_mark: | [:heavy_check_mark:](https://github.com/tc39/test262/tree/master/test/intl402/Segmenter) | :x: | [:x:](https://bugzilla.mozilla.org/show_bug.cgi?id=1423593) | [:white_check_mark:](https://bugs.chromium.org/p/v8/issues/detail?id=6891) | :x: | |
 
 [intl.segmenter]: https://github.com/tc39/proposal-intl-segmenter
 
