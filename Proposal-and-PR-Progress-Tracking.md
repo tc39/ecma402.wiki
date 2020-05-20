@@ -18,6 +18,7 @@ Legend:
 - **MDN**: Documentation on MDN
 - **SM**: SpiderMonkey (Firefox) implementation
 - **V8**: V8 (Chrome) implementation
+- **JSC**: [JavaScriptCore](https://developer.apple.com/documentation/javascriptcore) implementation
 
 #### Merged PRs
 
