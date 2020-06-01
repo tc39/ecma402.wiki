@@ -28,6 +28,7 @@ Legend:
 |#349| [Normative: Allow calendar to determine choice of pattern][#349] | [:heavy_check_mark:][#349-tc39] | [:heavy_check_mark:][#349-ecma402] | [:heavy_check_mark:][#349-tests] | [:heavy_minus_sign:][#349-mdn] | [:heavy_check_mark:][#349-sm] | [:heavy_check_mark:][#349-v8] (m80) | [:hourglass:][#349-jsc]
 |#351| [Normative: Permit relatedYear and yearName in output][#351] | [:heavy_check_mark:][#351-tc39] | [:heavy_check_mark:][#351-ecma402] | [:heavy_check_mark:][#351-tests] | [:heavy_check_mark:](https://github.com/tc39/ecma402-mdn/issues/9) | [:heavy_check_mark:][#351-sm] | [:heavy_check_mark:][#349-v8] (m80) | [:hourglass:][#351-jsc]
 |#175| [Normative: Add calendar and numberingSystem options][#175] | [:heavy_check_mark:][#175-tc39] | [:heavy_check_mark:][#175-ecma402] | [:heavy_check_mark:][#175-tests] | [:heavy_check_mark:](https://github.com/tc39/ecma402-mdn/issues/8) | [:white_check_mark:](https://bugzilla.mozilla.org/show_bug.cgi?id=1560355) | [:heavy_check_mark:][#175-v8]  (m80) | [:hourglass:][#175-jsc]
+|#430| [Normative: Make @@toStringTag values more meaningful][#430] | [:heavy_check_mark:][#430-tc39] | [:heavy_check_mark:][#430-ecma402] | :x: | :x: | :x: | :x: | :x: |
 
 #### Open PRs
 
@@ -77,6 +78,9 @@ Legend:
 [#351-tests]: https://github.com/tc39/test262/issues/2332
 [#351-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=9155
 [#351-jsc]: https://bugs.webkit.org/show_bug.cgi?id=209783
+[#430]: https://github.com/tc39/ecma402/pull/430
+[#430-tc39]: http://todo
+[#430-ecma402]: http://todo
 
 ### Stage 4
 
