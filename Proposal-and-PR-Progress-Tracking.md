@@ -30,6 +30,7 @@ Legend:
 |#175| [Normative: Add calendar and numberingSystem options][#175] | [:heavy_check_mark:][#175-tc39] | [:heavy_check_mark:][#175-ecma402] | [:heavy_check_mark:][#175-tests] | [:heavy_check_mark:](https://github.com/tc39/ecma402-mdn/issues/8) | [:white_check_mark:](https://bugzilla.mozilla.org/show_bug.cgi?id=1560355) | [:heavy_check_mark:][#175-v8]  (m80) | [:hourglass:][#175-jsc]
 |#430| [Normative: Make @@toStringTag values more meaningful][#430] | [:heavy_check_mark:][#430-tc39] | [:heavy_check_mark:][#430-ecma402] | :x: | :x: | :x: | :x: | :x: |
 |#438| [Update Table 4 Numbering systems][#438] | [:heavy_check_mark:][#438-tc39] | [:heavy_check_mark:][#438-ecma402] | :x: | :x: | :x: | :x: | :x: |
+|#444| [Update Table 4 Numbering systems][#444] | [:heavy_check_mark:][#444-tc39] | [:heavy_check_mark:][#444-ecma402] | :x: | :x: | :x: | :x: | :x: |
 
 #### Open PRs
 
@@ -85,6 +86,9 @@ Legend:
 [#438]: https://github.com/tc39/ecma402/pull/438
 [#438-tc39]: http://todo
 [#438-ecma402]: http://todo
+[#444]: https://github.com/tc39/ecma402/pull/444
+[#444-tc39]: http://todo
+[#444-ecma402]: http://todo
 
 ### Stage 4
 
