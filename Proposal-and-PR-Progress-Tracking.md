@@ -30,7 +30,7 @@ Legend:
 |#175| [Normative: Add calendar and numberingSystem options][#175] | [:heavy_check_mark:][#175-tc39] | [:heavy_check_mark:][#175-ecma402] | [:heavy_check_mark:][#175-tests] | [:heavy_check_mark:](https://github.com/tc39/ecma402-mdn/issues/8) | [:heavy_check_mark:][#175-sm] (76) | [:heavy_check_mark:][#175-v8]  (m80) | [:hourglass:][#175-jsc]
 |#430| [Normative: Make @@toStringTag values more meaningful][#430] | [:heavy_check_mark:][#430-tc39] | [:heavy_check_mark:][#430-ecma402] | :x: | :x: | [:heavy_check_mark:][#430-sm] (79) | :x: | :x: |
 |#438| [Normative: Update Table 4 Numbering systems][#438] | [:heavy_check_mark:][#438-tc39] | [:heavy_check_mark:][#438-ecma402] | :x: | :x: | [:hourglass:][#438-sm] | :x: | :x: |
-|#444| [Normative: Add length property of RelativeTimeFormat][#444] | [:heavy_check_mark:][#444-tc39] | [:x:][#444-ecma402] | :x: | :x: | [:hourglass:][#444-sm] | :x: | :x: |
+|#444| [Normative: Add length property of RelativeTimeFormat][#444] | [:heavy_check_mark:][#444-tc39] | [:x:][#444-ecma402] | :x: | :x: | [:heavy_check_mark:] | :x: | :x: |
 
 #### Open PRs
 
