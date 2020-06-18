@@ -14,7 +14,7 @@ Legend:
 
 - **TC39**: TC39 consensus
 - **402**: ECMA-402 consensus
-- **Tests**: Test 262
+- **Tests**: Test262
 - **MDN**: Documentation on MDN
 - **SM**: SpiderMonkey (Firefox) implementation
 - **V8**: V8 (Chrome) implementation
