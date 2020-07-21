@@ -144,5 +144,9 @@ Legend:
 
 | Proposal                           | Champion       | Spec | Comments |
 | ---------------------------------- | -------------- | ---- | -------- |
-| [`Intl.DurationFormat`](https://github.com/younies/proposal-intl-duration-format) | Younies Mahmoud | :x: |  |
-| [`Intl Enumeration`](https://github.com/tc39/proposal-intl-enumeration) | Frank Tang | [:hourglass:](https://tc39.es/proposal-intl-enumeration) |  |
+| [`Intl.DurationFormat`][intl.durationformat] | Younies Mahmoud | :x: |  |
+| [`Intl Enumeration`][intl.enumeration] | Frank Tang | [:hourglass:][intl.enumeration-spec] |  |
+
+[intl.durationformat]: https://github.com/younies/proposal-intl-duration-format
+[intl.enumeration]: https://github.com/tc39/proposal-intl-enumeration
+[intl.enumeration-spec]: https://tc39.es/proposal-intl-enumeration
