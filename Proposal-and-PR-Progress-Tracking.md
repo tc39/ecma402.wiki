@@ -30,12 +30,14 @@ Legend:
 |#175| [Normative: Add calendar and numberingSystem options][#175] | [:heavy_check_mark:][#175-tc39] | [:heavy_check_mark:][#175-ecma402] | [:heavy_check_mark:][#175-tests] | [:heavy_check_mark:](https://github.com/tc39/ecma402-mdn/issues/8) | [:heavy_check_mark:][#175-sm] (76) | [:heavy_check_mark:][#175-v8]  (m80) | [:hourglass:][#175-jsc]
 |#430| [Normative: Make @@toStringTag values more meaningful][#430] | [:heavy_check_mark:][#430-tc39] | [:heavy_check_mark:][#430-ecma402] | :x: | :x: | [:heavy_check_mark:][#430-sm] (79) | :x: | :x: |
 |#438| [Normative: Update Table 4 Numbering systems][#438] | [:heavy_check_mark:][#438-tc39] | [:heavy_check_mark:][#438-ecma402] | :x: | :x: | [:heavy_check_mark:][#438-sm] (79) | :x: | :x: |
-|#444| [Normative: Add length property of RelativeTimeFormat][#444] | [:heavy_check_mark:][#444-tc39] | [:x:][#444-ecma402] | :x: | :x: | :heavy_check_mark: | :x: | :x: |
+|#444| [Normative: Add length property of RelativeTimeFormat][#444] | [:heavy_check_mark:][#444-tc39] | [:heavy_check_mark:][#444-ecma402] | :x: | :x: | :heavy_check_mark: | :x: | :x: |
 
 #### Open PRs
 
 | PR | Title | TC39 | 402 | Tests | MDN | SM | V8 | JSC | Comments |
 |----|-------|------|-----|-------|-----|----|----|-----|----------|
+|#471| [Normative: handle awkward rounding behavior][#471] | [:heavy_check_mark:][#471-tc39] | [:heavy_check_mark:][#471-ecma402] | :x: | :x: | :heavy_check_mark: | :x: | :x: |
+|#459| [Normative: Allow Collator to get collation from option][#459] | [:heavy_check_mark:][#459-tc39] | [:heavy_check_mark:][#459-ecma402] | :x: | :x: | :heavy_check_mark: | :x: | :x: |
 |#346| [Normative: Add dayPeriod option][#346] | [:heavy_check_mark:][#346-tc39] | [:heavy_check_mark:][#346-ecma402] | [:heavy_check_mark:][#346-tests] | [:hourglass:](https://github.com/tc39/ecma402-mdn/issues/6) | [:white_check_mark:][#346-sm] | [:hourglass:][#346-v8] | :x: |
 |#347| [Normative: Add fractionalSecondDigits option][#347] | [:heavy_check_mark:][#347-tc39] | [:heavy_check_mark:][#347-ecma402] | [:hourglass:][#347-tests] | [:heavy_check_mark:](https://github.com/tc39/ecma402-mdn/issues/5) | [:white_check_mark:][#347-sm] | [:hourglass:][#347-v8] | :x: |
 
@@ -93,6 +95,15 @@ Legend:
 [#444-tc39]: http://todo
 [#444-ecma402]: http://todo
 [#444-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1645118
+[#444]: https://github.com/tc39/ecma402/pull/444
+[#444-tc39]: http://todo
+[#444-ecma402]: http://todo
+[#459]: https://github.com/tc39/ecma402/pull/459
+[#459-tc39]: http://todo
+[#459-ecma402]: http://todo
+[#471]: https://github.com/tc39/ecma402/pull/471
+[#471-tc39]: http://todo
+[#471-ecma402]: http://todo
 
 ### Stage 4
 
