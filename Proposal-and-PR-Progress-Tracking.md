@@ -28,7 +28,7 @@ Legend:
 |#349| [Normative: Allow calendar to determine choice of pattern][#349] | [:heavy_check_mark:][#349-tc39] | [:heavy_check_mark:][#349-ecma402] | [:heavy_check_mark:][#349-tests] | [:heavy_minus_sign:][#349-mdn] | [:heavy_check_mark:][#349-sm] | [:heavy_check_mark:][#349-v8] (m80) | [:hourglass:][#349-jsc]
 |#351| [Normative: Permit relatedYear and yearName in output][#351] | [:heavy_check_mark:][#351-tc39] | [:heavy_check_mark:][#351-ecma402] | [:heavy_check_mark:][#351-tests] | [:heavy_check_mark:](https://github.com/tc39/ecma402-mdn/issues/9) | [:heavy_check_mark:][#351-sm] | [:heavy_check_mark:][#349-v8] (m80) | [:hourglass:][#351-jsc]
 |#175| [Normative: Add calendar and numberingSystem options][#175] | [:heavy_check_mark:][#175-tc39] | [:heavy_check_mark:][#175-ecma402] | [:heavy_check_mark:][#175-tests] | [:heavy_check_mark:](https://github.com/tc39/ecma402-mdn/issues/8) | [:heavy_check_mark:][#175-sm] (76) | [:heavy_check_mark:][#175-v8]  (m80) | [:hourglass:][#175-jsc]
-|#430| [Normative: Make @@toStringTag values more meaningful][#430] | [:heavy_check_mark:][#430-tc39] | [:heavy_check_mark:][#430-ecma402] | :x: | :x: | [:heavy_check_mark:][#430-sm] (79) | :x: | :x: |
+|#430| [Normative: Make @@toStringTag values more meaningful][#430] | [:heavy_check_mark:][#430-tc39] | [:heavy_check_mark:][#430-ecma402] | :x: | :x: | [:heavy_check_mark:][#430-sm] (79) |  [:heavy_check_mark:][#430-v8] (m85) | :x: |
 |#438| [Normative: Update Table 4 Numbering systems][#438] | [:heavy_check_mark:][#438-tc39] | [:heavy_check_mark:][#438-ecma402] | :x: | :x: | [:heavy_check_mark:][#438-sm] (79) | :x: | :x: |
 |#444| [Normative: Add length property of RelativeTimeFormat][#444] | [:heavy_check_mark:][#444-tc39] | [:heavy_check_mark:][#444-ecma402] | :x: | :x: | :heavy_check_mark: | :x: | :x: |
 
@@ -87,6 +87,7 @@ Legend:
 [#430-tc39]: http://todo
 [#430-ecma402]: http://todo
 [#430-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1642962
+[#430-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=10554
 [#438]: https://github.com/tc39/ecma402/pull/438
 [#438-tc39]: http://todo
 [#438-ecma402]: http://todo
