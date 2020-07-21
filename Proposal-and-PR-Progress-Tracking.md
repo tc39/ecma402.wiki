@@ -123,6 +123,8 @@ Legend:
 | ---------------------------------------------------------------------- | -------------------------------- | ----- | --- | -- | -- | -- | --------- | -------- |
 | [`DateTimeFormat` `formatRange`][formatrange]                 | Felipe Balbontin               | [:heavy_check_mark:](https://github.com/tc39/test262/tree/master/test/intl402/DateTimeFormat) | [:heavy_check_mark:](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/DateTimeFormat) | [:white_check_mark:](https://bugzilla.mozilla.org/show_bug.cgi?id=1496584) | [:heavy_check_mark:](https://bugs.chromium.org/p/v8/issues/detail?id=7729) (m76) | [:hourglass:](https://bugs.webkit.org/show_bug.cgi?id=209778) | | Blocked by [ICU-20707](https://unicode-org.atlassian.net/browse/ICU-20707), [ICU-20710](https://unicode-org.atlassian.net/browse/ICU-20710) |
 | [Intl.DisplayNames][proposal-intl-displaynames]                        | Frank Tang                       | [:heavy_check_mark:](https://github.com/tc39/test262/tree/master/test/intl402/DisplayNames) | [:hourglass:](https://github.com/tc39/ecma402-mdn/issues/1) | [:heavy_check_mark:](https://bugzilla.mozilla.org/show_bug.cgi?id=1557727) (FF78) | [:heavy_check_mark:](https://bugs.chromium.org/p/v8/issues/detail?id=8703) (m81) | [:hourglass:](https://bugs.webkit.org/show_bug.cgi?id=209779) | [:heavy_check_mark:](https://www.npmjs.com/package/@formatjs/intl-displaynames)
+| [`Intl.Segmenter`][intl.segmenter] | Richard Gibson | [:heavy_check_mark:][segmenter-tests]  | :x: | [:x:][segmenter-sm] | [:white_check_mark:][segmenter-v8] | :x: | |
+
 
 [intl.listformat]: https://github.com/tc39/proposal-intl-list-format
 [intl.relativetimeformat]: https://github.com/tc39/proposal-intl-relative-time
@@ -131,18 +133,20 @@ Legend:
 [formatrange]: https://github.com/fabalbon/proposal-intl-DateTimeFormat-formatRange
 [numberformat]: https://github.com/tc39/proposal-unified-intl-numberformat
 [proposal-intl-displaynames]: https://github.com/tc39/proposal-intl-displaynames
+[intl.segmenter]: https://github.com/tc39/proposal-intl-segmenter
+[segmenter-tests]: https://github.com/tc39/test262/tree/master/test/intl402/Segmenter
+[segmenter-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1423593
+[segmenter-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=6891
 
 ### Stage 2
 
 | Proposal                           | Champion       | Stage 3 Reviewer | Spec | Tests | MDN | SM | V8 | JSC | Comments |
 | ---------------------------------- | -------------- | ---------------- | ---- | ----- | --- | -- | -- | --- | -------- |
-| [`Intl.Segmenter`][intl.segmenter] | Richard Gibson | :question:  | :heavy_check_mark: | [:heavy_check_mark:](https://github.com/tc39/test262/tree/master/test/intl402/Segmenter) | :x: | [:x:](https://bugzilla.mozilla.org/show_bug.cgi?id=1423593) | [:white_check_mark:](https://bugs.chromium.org/p/v8/issues/detail?id=6891) | :x: | |
 | [`Intl.NumberFormat V3`][intl.numberfmt.v3] | Shane Carr |    | :hourglass: |  :x: | :x: | :x: | :x: | :x: | |
 | [`Intl.DurationFormat`][intl.durationformat] | Younies Mahmoud |    | :hourglass: |  :x: | :x: | :x: | :x: | :x: | |
 
-
-[intl.segmenter]: https://github.com/tc39/proposal-intl-segmenter
 [intl.numberfmt.v3]: https://github.com/tc39/proposal-intl-numberformat-v3
+[intl.durationformat]: https://github.com/younies/proposal-intl-duration-format
 
 ### Stage 1
 
@@ -151,7 +155,6 @@ Legend:
 | [`Intl Enumeration`][intl.enumeration] | Frank Tang | [:hourglass:][intl.enumeration-spec] |  |
 | [`Smart Unit Preferences`][smartunit] | Younies Mahmoud | :x: |  |
 
-[intl.durationformat]: https://github.com/younies/proposal-intl-duration-format
 [intl.enumeration]: https://github.com/tc39/proposal-intl-enumeration
 [intl.enumeration-spec]: https://tc39.es/proposal-intl-enumeration
 [smartunit]: https://github.com/tc39/proposal-smart-unit-preferences
