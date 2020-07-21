@@ -36,10 +36,10 @@ Legend:
 
 | PR | Title | TC39 | 402 | Tests | MDN | SM | V8 | JSC | Comments |
 |----|-------|------|-----|-------|-----|----|----|-----|----------|
-|#471| [Normative: handle awkward rounding behavior][#471] | [:heavy_check_mark:][#471-tc39] | [:heavy_check_mark:][#471-ecma402] | :x: | :x: | :x: | :x: | :x: |
-|#459| [Normative: Allow Collator to get collation from option][#459] | [:heavy_check_mark:][#459-tc39] | [:heavy_check_mark:][#459-ecma402] | :x: | :x: | [:heavy_check_mark:][#459-v8] (m86) | :x: | :x: |
+|#471| [Normative: handle awkward rounding behavior][#471] | [:heavy_check_mark:][#471-tc39] | [:heavy_check_mark:][#471-ecma402] | :x: | :x: | :x: | :x: | :x: | |
+|#459| [Normative: Allow Collator to get collation from option][#459] | [:heavy_check_mark:][#459-tc39] | [:heavy_check_mark:][#459-ecma402] | :x: | :x: | :x: | [:heavy_check_mark:][#459-v8] (m86) | :x: | |
 |#346| [Normative: Add dayPeriod option][#346] | [:heavy_check_mark:][#346-tc39] | [:heavy_check_mark:][#346-ecma402] | [:heavy_check_mark:][#346-tests] | [:hourglass:](https://github.com/tc39/ecma402-mdn/issues/6) | [:white_check_mark:][#346-sm] | [:hourglass:][#346-v8] | :x: |
-|#347| [Normative: Add fractionalSecondDigits option][#347] | [:heavy_check_mark:][#347-tc39] | [:heavy_check_mark:][#347-ecma402] | [:hourglass:][#347-tests] | [:heavy_check_mark:](https://github.com/tc39/ecma402-mdn/issues/5) | [:white_check_mark:][#347-sm] | [:hourglass:][#347-v8] | :x: |
+|#347| [Normative: Add fractionalSecondDigits option][#347] | [:heavy_check_mark:][#347-tc39] | [:heavy_check_mark:][#347-ecma402] | [:hourglass:][#347-tests] | [:heavy_check_mark:](https://github.com/tc39/ecma402-mdn/issues/5) | [:white_check_mark:][#347-sm] | [:heavy_check_mark:][#347-v8] (m84) | :x: | |
 
 [#175]: https://github.com/tc39/ecma402/pull/175
 [#175-tc39]: https://github.com/tc39/notes/blob/master/meetings/2019-10/october-1.md#ecma402-status-updates
