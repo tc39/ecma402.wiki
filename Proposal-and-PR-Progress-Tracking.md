@@ -39,7 +39,7 @@ Legend:
 |#471| [Normative: handle awkward rounding behavior][#471] | [:heavy_check_mark:][#471-tc39] | [:heavy_check_mark:][#471-ecma402] | :x: | :x: | :x: | :x: | :x: | |
 |#459| [Normative: Allow Collator to get collation from option][#459] | [:heavy_check_mark:][#459-tc39] | [:heavy_check_mark:][#459-ecma402] | :x: | :x: | :x: | [:heavy_check_mark:][#459-v8] (m86) | :x: | |
 |#346| [Normative: Add dayPeriod option][#346] | [:heavy_check_mark:][#346-tc39] | [:heavy_check_mark:][#346-ecma402] | [:heavy_check_mark:][#346-tests] | [:hourglass:](https://github.com/tc39/ecma402-mdn/issues/6) | [:white_check_mark:][#346-sm] | [:hourglass:][#346-v8] | :x: |
-|#347| [Normative: Add fractionalSecondDigits option][#347] | [:heavy_check_mark:][#347-tc39] | [:heavy_check_mark:][#347-ecma402] | [:hourglass:][#347-tests] | [:heavy_check_mark:](https://github.com/tc39/ecma402-mdn/issues/5) | [:white_check_mark:][#347-sm] | [:heavy_check_mark:][#347-v8] (m84) | :x: | |
+|#347| [Normative: Add fractionalSecondDigits option][#347] | [:heavy_check_mark:][#347-tc39] | [:heavy_check_mark:][#347-ecma402] | [:heavy_check_mark:][#347-tests] | [:heavy_check_mark:](https://github.com/tc39/ecma402-mdn/issues/5) | [:white_check_mark:][#347-sm] | [:heavy_check_mark:][#347-v8] (m84) | [:hourglass:][#347-jsc] | |
 
 [#175]: https://github.com/tc39/ecma402/pull/175
 [#175-tc39]: https://github.com/tc39/notes/blob/master/meetings/2019-10/october-1.md#ecma402-status-updates
@@ -65,6 +65,7 @@ Legend:
 [#347]: https://github.com/tc39/ecma402/pull/347
 [#347-tc39]: https://github.com/tc39/tc39-notes/blob/master/meetings/2019-06/june-4.md#8ii-ecma-402-internationalization-status-updates
 [#347-ecma402]: https://github.com/tc39/ecma402/blob/master/meetings/notes-2019-07-11.md#normative-add-fractionalseconddigits-option
+[#347-jsc]: https://trac.webkit.org/changeset/266170/webkit
 [#347-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1645107
 [#347-tests]: https://github.com/tc39/test262/issues/2356
 [#347-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=9284
