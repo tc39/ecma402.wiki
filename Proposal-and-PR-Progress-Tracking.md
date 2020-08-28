@@ -85,28 +85,25 @@ Legend:
 [#351-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=9155
 [#351-jsc]: https://bugs.webkit.org/show_bug.cgi?id=209783
 [#430]: https://github.com/tc39/ecma402/pull/430
-[#430-tc39]: http://todo
-[#430-ecma402]: http://todo
+[#430-tc39]: https://github.com/tc39/notes/blob/master/meetings/2020-06/june-1.md#ecma402-status-update
+[#430-ecma402]: https://github.com/tc39/ecma402/blob/master/meetings/notes-2020-05-21.md#normative-make-tostringtag-values-more-meaningful-430
 [#430-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1642962
 [#430-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=10554
 [#438]: https://github.com/tc39/ecma402/pull/438
-[#438-tc39]: http://todo
-[#438-ecma402]: http://todo
+[#438-tc39]: https://github.com/tc39/notes/blob/master/meetings/2020-06/june-1.md#ecma402-status-update
+[#438-ecma402]: https://github.com/tc39/ecma402/blob/master/meetings/notes-2020-05-21.md#update-table-4-numbering-systems-with-simple-digit-mappings-437
 [#438-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1413504
 [#444]: https://github.com/tc39/ecma402/pull/444
-[#444-tc39]: http://todo
-[#444-ecma402]: http://todo
+[#444-tc39]: https://github.com/tc39/notes/blob/master/meetings/2020-06/june-1.md#ecma402-status-update
+[#444-ecma402]: https://github.com/tc39/ecma402/blob/master/meetings/notes-2020-06-11.md#proposal-and-pr-progress-tracking
 [#444-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1645118
-[#444]: https://github.com/tc39/ecma402/pull/444
-[#444-tc39]: http://todo
-[#444-ecma402]: http://todo
 [#459]: https://github.com/tc39/ecma402/pull/459
-[#459-tc39]: http://todo
-[#459-ecma402]: http://todo
+[#459-tc39]: https://github.com/tc39/notes/blob/master/meetings/2020-07/july-20.md#ecma402-update
+[#459-ecma402]: https://github.com/tc39/ecma402/blob/master/meetings/notes-2020-07-09.md#normative-allow-collator-to-get-collation-from-option-459
 [#459-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=10732
 [#471]: https://github.com/tc39/ecma402/pull/471
-[#471-tc39]: http://todo
-[#471-ecma402]: http://todo
+[#471-tc39]: https://github.com/tc39/notes/blob/master/meetings/2020-07/july-20.md#handle-awkward-rounding-behaviour
+[#471-ecma402]: https://github.com/tc39/ecma402/blob/master/meetings/notes-2020-07-09.md#normative-handle-awkward-rounding-behavior-471
 
 ### Stage 4
 
