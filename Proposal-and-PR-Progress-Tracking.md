@@ -152,11 +152,12 @@ Legend:
 
 | Proposal                           | Champion       | Stage 3 Reviewer | Spec | Tests | MDN | SM | V8 | JSC | Comments |
 | ---------------------------------- | -------------- | ---------------- | ---- | ----- | --- | -- | -- | --- | -------- |
-| [`Intl.NumberFormat V3`][intl.numberfmt.v3] | Shane Carr |    | :hourglass: |  :x: | :x: | :x: | :x: | :x: | |
+| [`Intl.NumberFormat V3`][intl.numberfmt.v3] | Shane Carr |    | :hourglass: |  :x: | :x: | :x: | [:hourglass:][nfv3-v8] | :x: | |
 | [`Intl.DurationFormat`][intl.durationformat] | Younies Mahmoud |    | :hourglass: |  :x: | :x: | :x: | :x: | :x: | |
 
 [intl.numberfmt.v3]: https://github.com/tc39/proposal-intl-numberformat-v3
 [intl.durationformat]: https://github.com/younies/proposal-intl-duration-format
+[nfv3-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=10776
 
 ### Stage 1
 
