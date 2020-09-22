@@ -154,16 +154,17 @@ Legend:
 | ---------------------------------- | -------------- | ---------------- | ---- | ----- | --- | -- | -- | --- | -------- |
 | [`Intl.NumberFormat V3`][intl.numberfmt.v3] | Shane Carr |    | :hourglass: |  :x: | :x: | :x: | [:hourglass:][nfv3-v8] | :x: | |
 | [`Intl.DurationFormat`][intl.durationformat] | Younies Mahmoud |    | :hourglass: |  :x: | :x: | :x: | :x: | :x: | |
+| [`Intl Enumeration`][intl.enumeration] | Frank Tang |    | [:hourglass:][intl.enumeration-spec] |  :x: | :x: | :x: | [:hourglass:][enum-v8] | :x: | |
 
 [intl.numberfmt.v3]: https://github.com/tc39/proposal-intl-numberformat-v3
 [intl.durationformat]: https://github.com/younies/proposal-intl-duration-format
 [nfv3-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=10776
+[enum-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=10743
 
 ### Stage 1
 
 | Proposal                           | Champion       | Spec | Comments |
 | ---------------------------------- | -------------- | ---- | -------- |
-| [`Intl Enumeration`][intl.enumeration] | Frank Tang | [:hourglass:][intl.enumeration-spec] |  |
 | [`Smart Unit Preferences`][smartunit] | Younies Mahmoud | :x: |  |
 
 [intl.enumeration]: https://github.com/tc39/proposal-intl-enumeration
