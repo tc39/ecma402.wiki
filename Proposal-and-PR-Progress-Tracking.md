@@ -170,7 +170,11 @@ Legend:
 | Proposal                           | Champion       | Spec | Comments |
 | ---------------------------------- | -------------- | ---- | -------- |
 | [`Smart Unit Preferences`][smartunit] | Younies Mahmoud | :x: |  |
+| [`Intl.DisplayNames v2`][displaynamesv2] | Frank Tang | :x: |  |
+| [`Intl Locale Info`][localeinfo] | Frank Tang | :x: |  |
 
 [intl.enumeration]: https://github.com/tc39/proposal-intl-enumeration
 [intl.enumeration-spec]: https://tc39.es/proposal-intl-enumeration
 [smartunit]: https://github.com/tc39/proposal-smart-unit-preferences
+[displaynamesv2]: https://github.com/tc39/intl-displaynames-v2
+[localeinfo]: https://github.com/FrankYFTang/proposal-intl-locale-info/
