@@ -37,7 +37,7 @@ Legend:
 
 | PR | Title | TC39 | 402 | Tests | MDN | SM | V8 | JSC | Comments |
 |----|-------|------|-----|-------|-----|----|----|-----|----------|
-|#471| [Normative: handle awkward rounding behavior][#471] | [:heavy_check_mark:][#471-tc39] | [:heavy_check_mark:][#471-ecma402] | :x: | :x: | [:x:][#471-sm] | [:heavy_check_mark:][#471-v8] (m88) | :x: | |
+|#471| [Normative: handle awkward rounding behavior][#471] | [:heavy_check_mark:][#471-tc39] | [:heavy_check_mark:][#471-ecma402] | :x: | :x: | [:x:][#471-sm] | [:heavy_check_mark:][#471-v8] (m88) | [:heavy_check_mark:][#471-jsc] | |
 |#459| [Normative: Allow Collator to get collation from option][#459] | [:heavy_check_mark:][#459-tc39] | [:heavy_check_mark:][#459-ecma402] | :x: | :x: | :x: | [:heavy_check_mark:][#459-v8] (m86) | [:heavy_check_mark:][#459-jsc] | |
 |#346| [Normative: Add dayPeriod option][#346] | [:heavy_check_mark:][#346-tc39] | [:heavy_check_mark:][#346-ecma402] | [:heavy_check_mark:][#346-tests] | [:hourglass:](https://github.com/tc39/ecma402-mdn/issues/6) | [:white_check_mark:][#346-sm] | [:hourglass:][#346-v8] | :x: |
 |#347| [Normative: Add fractionalSecondDigits option][#347] | [:heavy_check_mark:][#347-tc39] | [:heavy_check_mark:][#347-ecma402] | [:heavy_check_mark:][#347-tests] | [:heavy_check_mark:](https://github.com/tc39/ecma402-mdn/issues/5) | [:white_check_mark:][#347-sm] | [:heavy_check_mark:][#347-v8] (m84) | [:white_check_mark:][#347-jsc] | |
@@ -110,6 +110,7 @@ Legend:
 [#471-ecma402]: https://github.com/tc39/ecma402/blob/master/meetings/notes-2020-07-09.md#normative-handle-awkward-rounding-behavior-471
 [#471-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1662977
 [#471-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=10844
+[#471-jsc]: https://bugs.webkit.org/show_bug.cgi?id=216760
 [#487]: https://github.com/tc39/ecma402/pull/487
 [#487-tc39]: https://github.com/tc39/ecma262/pull/2057#issuecomment-661259830
 [#487-ecma402]: https://github.com/tc39/ecma402/blob/master/meetings/notes-2020-08-13.md#normative-define-tostringtag-for-intl-namespace-object-487
