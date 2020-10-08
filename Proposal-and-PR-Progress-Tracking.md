@@ -31,7 +31,7 @@ Legend:
 |#430| [Normative: Make @@toStringTag values more meaningful][#430] | [:heavy_check_mark:][#430-tc39] | [:heavy_check_mark:][#430-ecma402] | [:heavy_check_mark:][#430-tests] | :x: | [:heavy_check_mark:][#430-sm] (79) |  [:heavy_check_mark:][#430-v8] (m85) | :heavy_check_mark: (14) |
 |#438| [Normative: Update Table 4 Numbering systems][#438] | [:heavy_check_mark:][#438-tc39] | [:heavy_check_mark:][#438-ecma402] | :x: | :x: | [:heavy_check_mark:][#438-sm] (79) | :heavy_check_mark: | :heavy_check_mark: |
 |#444| [Normative: Add length property of RelativeTimeFormat][#444] | [:heavy_check_mark:][#444-tc39] | [:heavy_check_mark:][#444-ecma402] | :x: | :x: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: (14) |
-|#487| [Normative: Define @@toStringTag for Intl namespace object][#487] | [:heavy_check_mark:][#487-tc39] | [:heavy_check_mark:][#487-ecma402] | [:heavy_check_mark:][#487-tests] | :x: | :x: | [:heavy_check_mark:][#487-v8]  (m86) | :heavy_check_mark: (14) |
+|#487| [Normative: Define @@toStringTag for Intl namespace object][#487] | [:heavy_check_mark:][#487-tc39] | [:heavy_check_mark:][#487-ecma402] | [:heavy_check_mark:][#487-tests] | :x: | [:hourglass:][#487-sm] | [:heavy_check_mark:][#487-v8]  (m86) | :heavy_check_mark: (14) |
 
 #### Open PRs
 
@@ -117,6 +117,7 @@ Legend:
 [#487-tc39]: https://github.com/tc39/ecma262/pull/2057#issuecomment-661259830
 [#487-ecma402]: https://github.com/tc39/ecma402/blob/master/meetings/notes-2020-08-13.md#normative-define-tostringtag-for-intl-namespace-object-487
 [#487-tests]: https://github.com/tc39/test262/pull/2712
+[#487-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1670053
 [#487-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=10744
 [#500]: https://github.com/tc39/ecma402/pull/500
 [#500-tc39]: http://TODO
