@@ -42,7 +42,7 @@ Legend:
 |#346| [Normative: Add dayPeriod option][#346] | [:heavy_check_mark:][#346-tc39] | [:heavy_check_mark:][#346-ecma402] | [:heavy_check_mark:][#346-tests] | [:hourglass:](https://github.com/tc39/ecma402-mdn/issues/6) | [:white_check_mark:][#346-sm] | [:hourglass:][#346-v8] | :x: |
 |#347| [Normative: Add fractionalSecondDigits option][#347] | [:heavy_check_mark:][#347-tc39] | [:heavy_check_mark:][#347-ecma402] | [:heavy_check_mark:][#347-tests] | [:heavy_check_mark:](https://github.com/tc39/ecma402-mdn/issues/5) | [:white_check_mark:][#347-sm] | [:heavy_check_mark:][#347-v8] (m84) | [:white_check_mark:][#347-jsc] | |
 |#500| [Normative: Use OrdinaryHasInstance in normative optional steps][#500] | [:x:][#500-tc39] | [:x:][#500-ecma402] | :x: | :x: | [:hourglass:][#500-sm] | [:x:][#500-v8] | :heavy_check_mark: |
-|#429| [Normative: Do not allow duplicate variants within the `tlang` component of a `transformed_extensions`][#429] | [:x:][#429-tc39] | [:x:][#429-ecma402] | :x: | :x: | [:hourglass:][#429-sm] | [:x:][#429-v8] | :x: |
+|#429| [Normative: Do not allow duplicate variants within the `tlang` component of a `transformed_extensions`][#429] | [:x:][#429-tc39] | [:x:][#429-ecma402] | [:hourglass:][#429-tests] | :x: | [:hourglass:][#429-sm] | [:x:][#429-v8] | :x: |
 
 [#175]: https://github.com/tc39/ecma402/pull/175
 [#175-tc39]: https://github.com/tc39/notes/blob/master/meetings/2019-10/october-1.md#ecma402-status-updates
