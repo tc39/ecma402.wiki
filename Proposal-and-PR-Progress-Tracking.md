@@ -90,7 +90,7 @@ Legend:
 [#429]: https://github.com/tc39/ecma402/pull/429
 [#429-tc39]: ?
 [#429-ecma402]: ?
-[#429-tests]: https://github.com/tc39/test262/issues/2857
+[#429-tests]: https://github.com/tc39/test262/pull/2858
 [#429-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1670165
 [#429-v8]: ?
 [#430]: https://github.com/tc39/ecma402/pull/430
