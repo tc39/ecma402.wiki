@@ -154,7 +154,7 @@ Legend:
 | Proposal                                                               | Champion                         | Tests | MDN | SM | V8 | JSC | Polyfills | Comments |
 | ---------------------------------------------------------------------- | -------------------------------- | ----- | --- | -- | -- | -- | --------- | -------- |
 | [`DateTimeFormat` `formatRange`][formatrange]                 | Felipe Balbontin               | [:heavy_check_mark:](https://github.com/tc39/test262/tree/master/test/intl402/DateTimeFormat) | [:heavy_check_mark:](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/DateTimeFormat) | [:white_check_mark:](https://bugzilla.mozilla.org/show_bug.cgi?id=1496584) | [:heavy_check_mark:](https://bugs.chromium.org/p/v8/issues/detail?id=7729) (m76) | [:white_check_mark:](https://bugs.webkit.org/show_bug.cgi?id=209778) | :x: |
-| [`Intl.Segmenter`][intl.segmenter] | Richard Gibson | [:heavy_check_mark:][segmenter-tests]  | :x: | [:x:][segmenter-sm] | [:heavy_check_mark:][segmenter-v8] (m87) | [:white_check_mark:][segmenter-jsc] | |
+| [`Intl.Segmenter`][intl.segmenter] | Richard Gibson | [:heavy_check_mark:][segmenter-tests]  | [:hourglass:][segmenter-mdn] | [:x:][segmenter-sm] | [:heavy_check_mark:][segmenter-v8] (m87) | [:white_check_mark:][segmenter-jsc] | |
 
 
 [intl.listformat]: https://github.com/tc39/proposal-intl-list-format
@@ -166,6 +166,7 @@ Legend:
 [proposal-intl-displaynames]: https://github.com/tc39/proposal-intl-displaynames
 [intl.segmenter]: https://github.com/tc39/proposal-intl-segmenter
 [segmenter-tests]: https://github.com/tc39/test262/tree/master/test/intl402/Segmenter
+[segmenter-mdn]: https://github.com/tc39/proposal-intl-segmenter/issues/65
 [segmenter-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1423593
 [segmenter-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=6891
 [segmenter-jsc]: https://trac.webkit.org/changeset/266180/webkit
