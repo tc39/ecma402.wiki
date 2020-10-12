@@ -29,8 +29,8 @@ Legend:
 |#351| [Normative: Permit relatedYear and yearName in output][#351] | [:heavy_check_mark:][#351-tc39] | [:heavy_check_mark:][#351-ecma402] | [:heavy_check_mark:][#351-tests] | [:heavy_check_mark:](https://github.com/tc39/ecma402-mdn/issues/9) | [:heavy_check_mark:][#351-sm] | [:heavy_check_mark:][#349-v8] (m80) | [:heavy_check_mark:][#351-jsc]
 |#175| [Normative: Add calendar and numberingSystem options][#175] | [:heavy_check_mark:][#175-tc39] | [:heavy_check_mark:][#175-ecma402] | [:heavy_check_mark:][#175-tests] | [:heavy_check_mark:](https://github.com/tc39/ecma402-mdn/issues/8) | [:heavy_check_mark:][#175-sm] (76) | [:heavy_check_mark:][#175-v8]  (m80) | [:heavy_check_mark:][#175-jsc] (14)
 |#430| [Normative: Make @@toStringTag values more meaningful][#430] | [:heavy_check_mark:][#430-tc39] | [:heavy_check_mark:][#430-ecma402] | [:heavy_check_mark:][#430-tests] | [:hourglass:][#430-mdn] | [:heavy_check_mark:][#430-sm] (79) |  [:heavy_check_mark:][#430-v8] (m85) | :heavy_check_mark: (14) |
-|#438| [Normative: Update Table 4 Numbering systems][#438] | [:heavy_check_mark:][#438-tc39] | [:heavy_check_mark:][#438-ecma402] | :x: | :x: | [:heavy_check_mark:][#438-sm] (79) | :heavy_check_mark: | :heavy_check_mark: |
-|#444| [Normative: Add length property of RelativeTimeFormat][#444] | [:heavy_check_mark:][#444-tc39] | [:heavy_check_mark:][#444-ecma402] | :x: | :x: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: (14) |
+|#438| [Normative: Update Table 4 Numbering systems][#438] | [:heavy_check_mark:][#438-tc39] | [:heavy_check_mark:][#438-ecma402] | [:heavy_check_mark:][#438-tests] | [:hourglass:][#438-mdn] | [:heavy_check_mark:][#438-sm] (79) | :heavy_check_mark: | :heavy_check_mark: |
+|#444| [Normative: Add length property of RelativeTimeFormat][#444] | [:heavy_check_mark:][#444-tc39] | [:heavy_check_mark:][#444-ecma402] | [:hourglass:][#444-tests] | :heavy_minus_sign: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: (14) |
 |#487| [Normative: Define @@toStringTag for Intl namespace object][#487] | [:heavy_check_mark:][#487-tc39] | [:heavy_check_mark:][#487-ecma402] | [:heavy_check_mark:][#487-tests] | [:hourglass:][#487-mdn] | [:hourglass:][#487-sm] | [:heavy_check_mark:][#487-v8]  (m86) | :heavy_check_mark: (14) |
 
 #### Open PRs
@@ -103,10 +103,13 @@ Legend:
 [#438]: https://github.com/tc39/ecma402/pull/438
 [#438-tc39]: https://github.com/tc39/notes/blob/master/meetings/2020-06/june-1.md#ecma402-status-update
 [#438-ecma402]: https://github.com/tc39/ecma402/blob/master/meetings/notes-2020-05-21.md#update-table-4-numbering-systems-with-simple-digit-mappings-437
+[#438-tests]: https://github.com/anba/test262/commit/75aad9c8d88022389080c26972b9fb74c6f6fe5c
+[#438-mdn]: https://github.com/tc39/ecma402-mdn/issues/16
 [#438-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1413504
 [#444]: https://github.com/tc39/ecma402/pull/444
 [#444-tc39]: https://github.com/tc39/notes/blob/master/meetings/2020-06/june-1.md#ecma402-status-update
 [#444-ecma402]: https://github.com/tc39/ecma402/blob/master/meetings/notes-2020-06-11.md#proposal-and-pr-progress-tracking
+[#444-tests]: https://github.com/tc39/test262/issues/2861
 [#444-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1645118
 [#459]: https://github.com/tc39/ecma402/pull/459
 [#459-tc39]: https://github.com/tc39/notes/blob/master/meetings/2020-07/july-20.md#ecma402-update
