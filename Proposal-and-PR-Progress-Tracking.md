@@ -28,10 +28,10 @@ Legend:
 |#349| [Normative: Allow calendar to determine choice of pattern][#349] | [:heavy_check_mark:][#349-tc39] | [:heavy_check_mark:][#349-ecma402] | [:heavy_check_mark:][#349-tests] | [:heavy_minus_sign:][#349-mdn] | [:heavy_check_mark:][#349-sm] | [:heavy_check_mark:][#349-v8] (m80) | [:heavy_check_mark:][#349-jsc]
 |#351| [Normative: Permit relatedYear and yearName in output][#351] | [:heavy_check_mark:][#351-tc39] | [:heavy_check_mark:][#351-ecma402] | [:heavy_check_mark:][#351-tests] | [:heavy_check_mark:](https://github.com/tc39/ecma402-mdn/issues/9) | [:heavy_check_mark:][#351-sm] | [:heavy_check_mark:][#349-v8] (m80) | [:heavy_check_mark:][#351-jsc]
 |#175| [Normative: Add calendar and numberingSystem options][#175] | [:heavy_check_mark:][#175-tc39] | [:heavy_check_mark:][#175-ecma402] | [:heavy_check_mark:][#175-tests] | [:heavy_check_mark:](https://github.com/tc39/ecma402-mdn/issues/8) | [:heavy_check_mark:][#175-sm] (76) | [:heavy_check_mark:][#175-v8]  (m80) | [:heavy_check_mark:][#175-jsc] (14)
-|#430| [Normative: Make @@toStringTag values more meaningful][#430] | [:heavy_check_mark:][#430-tc39] | [:heavy_check_mark:][#430-ecma402] | [:heavy_check_mark:][#430-tests] | :x: | [:heavy_check_mark:][#430-sm] (79) |  [:heavy_check_mark:][#430-v8] (m85) | :heavy_check_mark: (14) |
+|#430| [Normative: Make @@toStringTag values more meaningful][#430] | [:heavy_check_mark:][#430-tc39] | [:heavy_check_mark:][#430-ecma402] | [:heavy_check_mark:][#430-tests] | [:hourglass:][#430-mdn] | [:heavy_check_mark:][#430-sm] (79) |  [:heavy_check_mark:][#430-v8] (m85) | :heavy_check_mark: (14) |
 |#438| [Normative: Update Table 4 Numbering systems][#438] | [:heavy_check_mark:][#438-tc39] | [:heavy_check_mark:][#438-ecma402] | :x: | :x: | [:heavy_check_mark:][#438-sm] (79) | :heavy_check_mark: | :heavy_check_mark: |
 |#444| [Normative: Add length property of RelativeTimeFormat][#444] | [:heavy_check_mark:][#444-tc39] | [:heavy_check_mark:][#444-ecma402] | :x: | :x: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: (14) |
-|#487| [Normative: Define @@toStringTag for Intl namespace object][#487] | [:heavy_check_mark:][#487-tc39] | [:heavy_check_mark:][#487-ecma402] | [:heavy_check_mark:][#487-tests] | :x: | [:hourglass:][#487-sm] | [:heavy_check_mark:][#487-v8]  (m86) | :heavy_check_mark: (14) |
+|#487| [Normative: Define @@toStringTag for Intl namespace object][#487] | [:heavy_check_mark:][#487-tc39] | [:heavy_check_mark:][#487-ecma402] | [:heavy_check_mark:][#487-tests] | [:hourglass:][#487-mdn] | [:hourglass:][#487-sm] | [:heavy_check_mark:][#487-v8]  (m86) | :heavy_check_mark: (14) |
 
 #### Open PRs
 
@@ -99,6 +99,7 @@ Legend:
 [#430-tests]: https://github.com/tc39/test262/pull/2634
 [#430-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1642962
 [#430-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=10554
+[#430-mdn]: https://github.com/tc39/ecma402-mdn/issues/15
 [#438]: https://github.com/tc39/ecma402/pull/438
 [#438-tc39]: https://github.com/tc39/notes/blob/master/meetings/2020-06/june-1.md#ecma402-status-update
 [#438-ecma402]: https://github.com/tc39/ecma402/blob/master/meetings/notes-2020-05-21.md#update-table-4-numbering-systems-with-simple-digit-mappings-437
@@ -127,6 +128,7 @@ Legend:
 [#487-tests]: https://github.com/tc39/test262/pull/2712
 [#487-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1670053
 [#487-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=10744
+[#487-mdn]: https://github.com/tc39/ecma402-mdn/issues/15
 [#500]: https://github.com/tc39/ecma402/pull/500
 [#500-tc39]: http://TODO
 [#500-ecma402]: http://TODO
