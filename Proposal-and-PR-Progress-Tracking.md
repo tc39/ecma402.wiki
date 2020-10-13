@@ -39,10 +39,10 @@ Legend:
 |----|-------|------|-----|-------|-----|----|----|-----|----------|
 |#471| [Normative: handle awkward rounding behavior][#471] | [:heavy_check_mark:][#471-tc39] | [:heavy_check_mark:][#471-ecma402] | [:heavy_check_mark:][#471-tests] | :x: | [:x:][#471-sm] | [:heavy_check_mark:][#471-v8] (m88) | [:heavy_check_mark:][#471-jsc] | |
 |#459| [Normative: Allow Collator to get collation from option][#459] | [:heavy_check_mark:][#459-tc39] | [:heavy_check_mark:][#459-ecma402] | [:heavy_check_mark:][#459-tests] | :x: | [:hourglass:][#459-sm] | [:heavy_check_mark:][#459-v8] (m86) | [:heavy_check_mark:][#459-jsc] | |
-|#346| [Normative: Add dayPeriod option][#346] | [:heavy_check_mark:][#346-tc39] | [:heavy_check_mark:][#346-ecma402] | [:heavy_check_mark:][#346-tests] | [:hourglass:](https://github.com/tc39/ecma402-mdn/issues/6) | [:white_check_mark:][#346-sm] | [:hourglass:][#346-v8] | :x: |
+|#346| [Normative: Add dayPeriod option][#346] | [:heavy_check_mark:][#346-tc39] | [:heavy_check_mark:][#346-ecma402] | [:heavy_check_mark:][#346-tests] | [:hourglass:](https://github.com/tc39/ecma402-mdn/issues/6) | [:white_check_mark:][#346-sm] | [:hourglass:][#346-v8] | [:white_check_mark:][#346-jsc] |
 |#347| [Normative: Add fractionalSecondDigits option][#347] | [:heavy_check_mark:][#347-tc39] | [:heavy_check_mark:][#347-ecma402] | [:heavy_check_mark:][#347-tests] | [:heavy_check_mark:](https://github.com/tc39/ecma402-mdn/issues/5) | [:white_check_mark:][#347-sm] | [:heavy_check_mark:][#347-v8] (m84) | [:white_check_mark:][#347-jsc] | |
 |#500| [Normative: Use OrdinaryHasInstance in normative optional steps][#500] | [:x:][#500-tc39] | [:x:][#500-ecma402] | :x: | :x: | [:hourglass:][#500-sm] | [:x:][#500-v8] | :heavy_check_mark: |
-|#429| [Normative: Do not allow duplicate variants within the `tlang` component of a `transformed_extensions`][#429] | [:x:][#429-tc39] | [:x:][#429-ecma402] | [:hourglass:][#429-tests] | :x: | [:hourglass:][#429-sm] | [:x:][#429-v8] | :x: |
+|#429| [Normative: Do not allow duplicate variants within the `tlang` component of a `transformed_extensions`][#429] | [:x:][#429-tc39] | [:x:][#429-ecma402] | [:hourglass:][#429-tests] | :x: | [:hourglass:][#429-sm] | [:x:][#429-v8] | [:white_check_mark:][#429-jsc] |
 
 [#175]: https://github.com/tc39/ecma402/pull/175
 [#175-tc39]: https://github.com/tc39/notes/blob/master/meetings/2019-10/october-1.md#ecma402-status-updates
@@ -65,6 +65,7 @@ Legend:
 [#346-tests]: https://github.com/tc39/test262/issues/2357
 [#346-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1645115
 [#346-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=9283
+[#346-jsc]: https://trac.webkit.org/changeset/267454/webkit
 [#347]: https://github.com/tc39/ecma402/pull/347
 [#347-tc39]: https://github.com/tc39/tc39-notes/blob/master/meetings/2019-06/june-4.md#8ii-ecma-402-internationalization-status-updates
 [#347-ecma402]: https://github.com/tc39/ecma402/blob/master/meetings/notes-2019-07-11.md#normative-add-fractionalseconddigits-option
@@ -93,6 +94,7 @@ Legend:
 [#429-tests]: https://github.com/tc39/test262/pull/2858
 [#429-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1670165
 [#429-v8]: ?
+[#429-jsc]: https://trac.webkit.org/changeset/268318/webkit
 [#430]: https://github.com/tc39/ecma402/pull/430
 [#430-tc39]: https://github.com/tc39/notes/blob/master/meetings/2020-06/june-1.md#ecma402-status-update
 [#430-ecma402]: https://github.com/tc39/ecma402/blob/master/meetings/notes-2020-05-21.md#normative-make-tostringtag-values-more-meaningful-430
@@ -153,7 +155,7 @@ Legend:
 
 | Proposal                                                               | Champion                         | Tests | MDN | SM | V8 | JSC | Polyfills | Comments |
 | ---------------------------------------------------------------------- | -------------------------------- | ----- | --- | -- | -- | -- | --------- | -------- |
-| [`DateTimeFormat` `formatRange`][formatrange]                 | Felipe Balbontin               | [:heavy_check_mark:](https://github.com/tc39/test262/tree/master/test/intl402/DateTimeFormat) | [:heavy_check_mark:](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/DateTimeFormat) | [:white_check_mark:](https://bugzilla.mozilla.org/show_bug.cgi?id=1496584) | [:heavy_check_mark:](https://bugs.chromium.org/p/v8/issues/detail?id=7729) (m76) | [:white_check_mark:](https://bugs.webkit.org/show_bug.cgi?id=209778) | :x: |
+| [`DateTimeFormat` `formatRange`][formatrange]                 | Felipe Balbontin               | [:heavy_check_mark:](https://github.com/tc39/test262/tree/master/test/intl402/DateTimeFormat) | [:heavy_check_mark:](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/DateTimeFormat) | [:white_check_mark:](https://bugzilla.mozilla.org/show_bug.cgi?id=1496584) | [:heavy_check_mark:](https://bugs.chromium.org/p/v8/issues/detail?id=7729) (m76) | [:hourglass:](https://bugs.webkit.org/show_bug.cgi?id=213822) | :x: |
 | [`Intl.Segmenter`][intl.segmenter] | Richard Gibson | [:heavy_check_mark:][segmenter-tests]  | [:hourglass:][segmenter-mdn] | [:x:][segmenter-sm] | [:heavy_check_mark:][segmenter-v8] (m87) | [:white_check_mark:][segmenter-jsc] | |
 
 
@@ -177,12 +179,13 @@ Legend:
 | ---------------------------------- | -------------- | ---------------- | ---- | ----- | --- | -- | -- | --- | -------- |
 | [`Intl.NumberFormat V3`][intl.numberfmt.v3] | Shane Carr |    | :hourglass: |  :x: | :x: | :x: | [:hourglass:][nfv3-v8] | :x: | |
 | [`Intl.DurationFormat`][intl.durationformat] | Younies Mahmoud |    | :hourglass: |  :x: | :x: | :x: | :x: | :x: | |
-| [`Intl Enumeration`][intl.enumeration] | Frank Tang |    | [:hourglass:][intl.enumeration-spec] |  :x: | :x: | :x: | [:hourglass:][enum-v8] | :x: | |
+| [`Intl Enumeration`][intl.enumeration] | Frank Tang |    | [:hourglass:][intl.enumeration-spec] |  :x: | :x: | :x: | [:hourglass:][enum-v8] | [:hourglass:][enum-jsc] | |
 
 [intl.numberfmt.v3]: https://github.com/tc39/proposal-intl-numberformat-v3
 [intl.durationformat]: https://github.com/younies/proposal-intl-duration-format
 [nfv3-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=10776
 [enum-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=10743
+[enum-jsc]: https://bugs.webkit.org/show_bug.cgi?id=214795
 
 ### Stage 1
 
