@@ -177,7 +177,7 @@ Legend:
 
 | Proposal                           | Champion       | Stage 3 Reviewer | Spec | Tests | MDN | SM | V8 | JSC | Comments |
 | ---------------------------------- | -------------- | ---------------- | ---- | ----- | --- | -- | -- | --- | -------- |
-| [`Intl.NumberFormat V3`][intl.numberfmt.v3] | Shane Carr |    | :hourglass: |  :x: | :x: | :x: | [:hourglass:][nfv3-v8] | :x: | |
+| [`Intl.NumberFormat V3`][intl.numberfmt.v3] | Shane Carr |    | :hourglass: |  :x: | :x: | :x: | [:hourglass:][nfv3-v8] | :hourglass:(https://bugs.webkit.org/show_bug.cgi?id=215438) | |
 | [`Intl.DurationFormat`][intl.durationformat] | Younies Mahmoud |    | :hourglass: |  :x: | :x: | :x: | :x: | :x: | |
 | [`Intl Enumeration`][intl.enumeration] | Frank Tang |    | [:hourglass:][intl.enumeration-spec] |  :x: | :x: | :x: | [:hourglass:][enum-v8] | [:hourglass:][enum-jsc] | |
 
