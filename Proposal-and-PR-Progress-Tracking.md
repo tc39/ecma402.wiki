@@ -31,7 +31,7 @@ Legend:
 |#430| [Normative: Make @@toStringTag values more meaningful][#430] | [:heavy_check_mark:][#430-tc39] | [:heavy_check_mark:][#430-ecma402] | [:heavy_check_mark:][#430-tests] | [:hourglass:][#430-mdn] | [:heavy_check_mark:][#430-sm] (79) |  [:heavy_check_mark:][#430-v8] (m85) | :heavy_check_mark: (14) |
 |#438| [Normative: Update Table 4 Numbering systems][#438] | [:heavy_check_mark:][#438-tc39] | [:heavy_check_mark:][#438-ecma402] | [:heavy_check_mark:][#438-tests] | [:hourglass:][#438-mdn] | [:heavy_check_mark:][#438-sm] (79) | :heavy_check_mark: | :heavy_check_mark: |
 |#444| [Normative: Add length property of RelativeTimeFormat][#444] | [:heavy_check_mark:][#444-tc39] | [:heavy_check_mark:][#444-ecma402] | [:hourglass:][#444-tests] | :heavy_minus_sign: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: (14) |
-|#487| [Normative: Define @@toStringTag for Intl namespace object][#487] | [:heavy_check_mark:][#487-tc39] | [:heavy_check_mark:][#487-ecma402] | [:heavy_check_mark:][#487-tests] | [:hourglass:][#487-mdn] | [:heavy_check_mark:][#487-sm] (83) | [:heavy_check_mark:][#487-v8]  (m86) | :heavy_check_mark: (14) |
+|#487| [Normative: Define @@toStringTag for Intl namespace object][#487] | [:heavy_check_mark:][#487-tc39] | [:heavy_check_mark:][#487-ecma402] | [:heavy_check_mark:][#487-tests] |  [:heavy_check_mark:][#487-mdn] | [:heavy_check_mark:][#487-sm] (83) | [:heavy_check_mark:][#487-v8]  (m86) | :heavy_check_mark: (14) |
 
 #### Open PRs
 
