@@ -42,7 +42,7 @@ Legend:
 |#346| [Normative: Add dayPeriod option][#346] | [:heavy_check_mark:][#346-tc39] | [:heavy_check_mark:][#346-ecma402] | [:heavy_check_mark:][#346-tests] | [:heavy_check_mark:](https://github.com/tc39/ecma402-mdn/issues/6) | [:white_check_mark:][#346-sm] | [:hourglass:][#346-v8] | [:white_check_mark:][#346-jsc] |
 |#347| [Normative: Add fractionalSecondDigits option][#347] | [:heavy_check_mark:][#347-tc39] | [:heavy_check_mark:][#347-ecma402] | [:heavy_check_mark:][#347-tests] | [:heavy_check_mark:](https://github.com/tc39/ecma402-mdn/issues/5) | [:heavy_check_mark:][#347-sm] (84) | [:heavy_check_mark:][#347-v8] (m84) | [:white_check_mark:][#347-jsc] | |
 |#500| [Normative: Use OrdinaryHasInstance in normative optional steps][#500] | [:x:][#500-tc39] | [:x:][#500-ecma402] | :x: | :x: | [:hourglass:][#500-sm] | [:x:][#500-v8] | :heavy_check_mark: |
-|#429| [Normative: Do not allow duplicate variants within the `tlang` component of a `transformed_extensions`][#429] | [:x:][#429-tc39] | [:x:][#429-ecma402] | [:hourglass:][#429-tests] | :x: | [:heavy_check_mark:][#429-sm] (83) | [:x:][#429-v8] | [:white_check_mark:][#429-jsc] |
+|#429| [Normative: Do not allow duplicate variants within the `tlang` component of a `transformed_extensions`][#429] | [:x:][#429-tc39] | [:x:][#429-ecma402] | [:hourglass:][#429-tests] | :x: | [:heavy_check_mark:][#429-sm] (83) | [:heavy_check_mark:][#429-v8] (m89) | [:white_check_mark:][#429-jsc] |
 
 [#175]: https://github.com/tc39/ecma402/pull/175
 [#175-tc39]: https://github.com/tc39/notes/blob/master/meetings/2019-10/october-1.md#ecma402-status-updates
@@ -93,7 +93,7 @@ Legend:
 [#429-ecma402]: ?
 [#429-tests]: https://github.com/tc39/test262/pull/2858
 [#429-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1670165
-[#429-v8]: ?
+[#429-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=11039
 [#429-jsc]: https://trac.webkit.org/changeset/268318/webkit
 [#430]: https://github.com/tc39/ecma402/pull/430
 [#430-tc39]: https://github.com/tc39/notes/blob/master/meetings/2020-06/june-1.md#ecma402-status-update
