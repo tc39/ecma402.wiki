@@ -149,7 +149,7 @@ Legend:
 | [`Intl.Locale`][intl.locale]                                           | Zibi Braniecki, Daniel Ehrenberg | [:heavy_check_mark:](https://github.com/tc39/test262/tree/master/test/intl402/Locale) | [:heavy_check_mark:](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Locale) | [:heavy_check_mark:](https://bugzilla.mozilla.org/show_bug.cgi?id=1433303) (FF75) | [:heavy_check_mark:](https://bugs.chromium.org/p/v8/issues/detail?id=7684) (m74) | [:heavy_check_mark:](https://bugs.webkit.org/show_bug.cgi?id=209772) (14) | [:heavy_check_mark:](https://www.npmjs.com/package/@formatjs/intl-locale)
 | [Intl.NumberFormat Unified API Proposal][numberformat]                 | Shane Carr                       | [:heavy_check_mark:](https://github.com/tc39/test262/tree/master/test/intl402/NumberFormat) | [:heavy_check_mark:](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/NumberFormat) | [:heavy_check_mark:](https://bugzilla.mozilla.org/show_bug.cgi?id=1566410) (~70~ [FF78](https://github.com/tc39/ecma402/issues/200#issuecomment-651960337)) | [:heavy_check_mark:](https://bugs.chromium.org/p/v8/issues/detail?id=8515) (m77) | [:white_check_mark:](https://bugs.webkit.org/show_bug.cgi?id=209774) | [:heavy_check_mark:](https://www.npmjs.com/package/@formatjs/intl-unified-numberformat)
 
-### Stage 4
+### Stage 4 (For 2021 Edition)
 
 | Proposal                                                               | Champion                         | Tests | MDN | SM | V8 | JSC | Polyfills | Comments |
 | ---------------------------------------------------------------------- | -------------------------------- | ----- | --- | -- | -- | -- | --------- | -------- |
