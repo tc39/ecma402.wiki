@@ -42,7 +42,7 @@ Legend:
 
 | PR | Title | TC39 | 402 | Tests | MDN | SM | V8 | JSC | Comments |
 |----|-------|------|-----|-------|-----|----|----|-----|----------|
-|#500| [Normative: Use OrdinaryHasInstance in normative optional steps][#500] | [:x:][#500-tc39] | [:heavy_check_mark:][#500-ecma402] | :x: | :x: | [:hourglass:][#500-sm] | [:x:][#500-v8] | :heavy_check_mark: |
+|#500| [Normative: Use OrdinaryHasInstance in normative optional steps][#500] | [:x:][#500-tc39] | [:heavy_check_mark:][#500-ecma402] | :x: | :x: | [:hourglass:][#500-sm] | [:heavy_check_mark:][#500-v8] (m90) | :heavy_check_mark: |
 |#429| [Normative: Do not allow duplicate variants within the `tlang` component of a `transformed_extensions`][#429] | [:x:][#429-tc39] | [:heavy_check_mark:][#429-ecma402] | [:heavy_check_mark:][#429-tests] | :x: | [:heavy_check_mark:][#429-sm] (83) | [:heavy_check_mark:][#429-v8] (m89) | [:white_check_mark:][#429-jsc] |
 
 [#175]: https://github.com/tc39/ecma402/pull/175
