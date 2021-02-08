@@ -43,7 +43,7 @@ Legend:
 | PR | Title | TC39 | 402 | Tests | MDN | SM | V8 | JSC | Comments |
 |----|-------|------|-----|-------|-----|----|----|-----|----------|
 |#500| [Normative: Use OrdinaryHasInstance in normative optional steps][#500] | [:x:][#500-tc39] | [:heavy_check_mark:][#500-ecma402] | :x: | :x: | [:hourglass:][#500-sm] | [:heavy_check_mark:][#500-v8] (m90) | :heavy_check_mark: |
-|#429| [Normative: Do not allow duplicate variants within the `tlang` component of a `transformed_extensions`][#429] | [:x:][#429-tc39] | [:heavy_check_mark:][#429-ecma402] | [:heavy_check_mark:][#429-tests] | :x: | [:heavy_check_mark:][#429-sm] (83) | [:heavy_check_mark:][#429-v8] (m89) | [:white_check_mark:][#429-jsc] |
+|#429| [Normative: Do not allow duplicate variants within the `tlang` component of a `transformed_extensions`][#429] | [:x:][#429-tc39] | [:heavy_check_mark:][#429-ecma402] | [:heavy_check_mark:][#429-tests] | [:heavy_check_mark:][#429-mdn] | [:heavy_check_mark:][#429-sm] (83) | [:heavy_check_mark:][#429-v8] (m89) | [:white_check_mark:][#429-jsc] |
 
 [#175]: https://github.com/tc39/ecma402/pull/175
 [#175-tc39]: https://github.com/tc39/notes/blob/master/meetings/2019-10/october-1.md#ecma402-status-updates
@@ -96,6 +96,7 @@ Legend:
 [#429-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1670165
 [#429-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=11039
 [#429-jsc]: https://trac.webkit.org/changeset/268318/webkit
+[#429-mdn]: https://github.com/tc39/ecma402-mdn/issues/18
 [#430]: https://github.com/tc39/ecma402/pull/430
 [#430-tc39]: https://github.com/tc39/notes/blob/master/meetings/2020-06/june-1.md#ecma402-status-update
 [#430-ecma402]: https://github.com/tc39/ecma402/blob/master/meetings/notes-2020-05-21.md#normative-make-tostringtag-values-more-meaningful-430
