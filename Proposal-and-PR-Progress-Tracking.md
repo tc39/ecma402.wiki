@@ -210,5 +210,13 @@ Legend:
 | Proposal                           | Champion       | Spec | Comments |
 | ---------------------------------- | -------------- | ---- | -------- |
 | [`Smart Unit Preferences`][smartunit] | Younies Mahmoud | :x: |  |
+| [`Extend TimeZoneName Option`][extend-timezonename] | Frank Tang | [:hourglass:][extend-timezonename-spec] |  |
+| [`eraDisplay option for Intl.DateTimeFormat`][eradisplay] | Louis-Aime | :x: |  |
+| [`Intl.LocaleMatcher`][localematcher] | Long Ho | :x: |  |
+
 
 [smartunit]: https://github.com/tc39/proposal-smart-unit-preferences
+[extend-timezonename]: https://github.com/tc39/proposal-intl-extend-timezonename
+[extend-timezonename-spec]: https://tc39.es/proposal-intl-extend-timezonename/
+[eradisplay]: https://github.com/tc39/proposal-intl-eradisplay
+[localematcher]: https://github.com/tc39/proposal-intl-localematcher
