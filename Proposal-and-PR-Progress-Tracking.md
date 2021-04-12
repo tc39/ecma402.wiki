@@ -190,8 +190,8 @@ Legend:
 | [`Intl.NumberFormat V3`][intl.numberfmt.v3] | Shane Carr |    | :hourglass: |  :x: | :x: | :x: | [:hourglass:][nfv3-v8] | [:hourglass:](https://bugs.webkit.org/show_bug.cgi?id=215438) | |
 | [`Intl.DurationFormat`][intl.durationformat] | Younies Mahmoud |    | :hourglass: |  :x: | :x: | :x: | :x: | [:hourglass:](https://bugs.webkit.org/show_bug.cgi?id=214794) | |
 | [`Intl Enumeration`][intl.enumeration] | Frank Tang | Shane Carr    | [:hourglass:][intl.enumeration-spec] |  :x: | :x: | :x: | [:hourglass:][enum-v8] | [:hourglass:][enum-jsc] | |
-| [`Intl.DisplayNames v2`][displaynamesv2] | Frank Tang | Shane Carr, Ujjwal Sharma    | [:hourglass:][displaynamesv2-spec] | :x: | :x: | :x: | :x: | :x: |  |
-| [`Intl Locale Info`][localeinfo] | Frank Tang | Shane Carr, Zibi Braniecki    | [:hourglass:][localeinfo-spec] | :x: | :x: | :x: | :x: | :x: |  |
+| [`Intl.DisplayNames v2`][displaynamesv2] | Frank Tang | Shane Carr, Ujjwal Sharma    | [:hourglass:][displaynamesv2-spec] | :x: | :x: | :x: | [:hourglass:][displaynamesv2-v8] | :x: |  |
+| [`Intl Locale Info`][localeinfo] | Frank Tang | Shane Carr, Zibi Braniecki    | [:hourglass:][localeinfo-spec] | :x: | :x: | :x: | [:hourglass:][localeinfo-v8] | :x: |  |
 
 [intl.numberfmt.v3]: https://github.com/tc39/proposal-intl-numberformat-v3
 [intl.durationformat]: https://github.com/younies/proposal-intl-duration-format
@@ -202,8 +202,10 @@ Legend:
 [intl.enumeration-spec]: https://tc39.es/proposal-intl-enumeration
 [displaynamesv2-spec]: https://tc39.es/intl-displaynames-v2/
 [displaynamesv2]: https://github.com/tc39/intl-displaynames-v2
+[displaynamesv2-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=11637
 [localeinfo]: https://github.com/tc39/proposal-intl-locale-info
 [localeinfo-spec]: https://tc39.es/proposal-intl-locale-info/
+[localeinfo-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=11638
 
 ### Stage 1
 
