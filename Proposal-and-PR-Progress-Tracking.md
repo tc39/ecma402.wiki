@@ -200,8 +200,8 @@ Legend:
 [enum-jsc]: https://bugs.webkit.org/show_bug.cgi?id=214795
 [intl.enumeration]: https://github.com/tc39/proposal-intl-enumeration
 [intl.enumeration-spec]: https://tc39.es/proposal-intl-enumeration
-[displaynamesv2]: https://tc39.es/intl-displaynames-v2/
-[displaynamesv2-spec]: https://github.com/tc39/intl-displaynames-v2
+[displaynamesv2-spec]: https://tc39.es/intl-displaynames-v2/
+[displaynamesv2]: https://github.com/tc39/intl-displaynames-v2
 [localeinfo]: https://github.com/tc39/proposal-intl-locale-info
 [localeinfo-spec]: https://tc39.es/proposal-intl-locale-info/
 
