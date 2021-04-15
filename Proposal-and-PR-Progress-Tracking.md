@@ -195,7 +195,7 @@ Legend:
 
 [intl.numberfmt.v3]: https://github.com/tc39/proposal-intl-numberformat-v3
 [intl.durationformat-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=11660
-[intl.durationformat]: https://github.com/younies/proposal-intl-duration-format
+[intl.durationformat]: https://github.com/tc39/proposal-intl-duration-format
 [nfv3-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=10776
 [enum-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=10743
 [enum-jsc]: https://bugs.webkit.org/show_bug.cgi?id=214795
