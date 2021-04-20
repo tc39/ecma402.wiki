@@ -165,7 +165,7 @@ Legend:
 | Proposal                                                               | Champion                         | Tests | MDN | SM | V8 | JSC | Polyfills | Comments |
 | ---------------------------------------------------------------------- | -------------------------------- | ----- | --- | -- | -- | -- | --------- | -------- |
 | [`Intl.Segmenter`][intl.segmenter] | Richard Gibson | [:heavy_check_mark:][segmenter-tests]  | [:hourglass:][segmenter-mdn] | [:hourglass:][segmenter-sm] | [:heavy_check_mark:][segmenter-v8] (m87) | [:white_check_mark:][segmenter-jsc] | |
-
+| [`Intl Locale Info`][localeinfo] | Frank Tang |:x: | :x: | :x: | [:hourglass:][localeinfo-v8] | :x: |  |  |  |
 
 [intl.listformat]: https://github.com/tc39/proposal-intl-list-format
 [intl.relativetimeformat]: https://github.com/tc39/proposal-intl-relative-time
@@ -191,7 +191,7 @@ Legend:
 | [`Intl.DurationFormat`][intl.durationformat] | Younies Mahmoud |    | :hourglass: |  :x: | :x: | :x: |  [:hourglass:][intl.durationformat-v8] | [:hourglass:](https://bugs.webkit.org/show_bug.cgi?id=214794) | |
 | [`Intl Enumeration`][intl.enumeration] | Frank Tang | Shane Carr    | [:hourglass:][intl.enumeration-spec] |  :x: | :x: | :x: | [:hourglass:][enum-v8] | [:hourglass:][enum-jsc] | |
 | [`Intl.DisplayNames v2`][displaynamesv2] | Frank Tang | Shane Carr, Ujjwal Sharma    | [:hourglass:][displaynamesv2-spec] | :x: | :x: | :x: | [:hourglass:][displaynamesv2-v8] | :x: |  |
-| [`Intl Locale Info`][localeinfo] | Frank Tang | Shane Carr, Zibi Braniecki    | [:hourglass:][localeinfo-spec] | :x: | :x: | :x: | [:hourglass:][localeinfo-v8] | :x: |  |
+
 
 [intl.numberfmt.v3]: https://github.com/tc39/proposal-intl-numberformat-v3
 [intl.durationformat-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=11660
