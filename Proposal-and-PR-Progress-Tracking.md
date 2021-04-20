@@ -188,7 +188,7 @@ Legend:
 | Proposal                           | Champion       | Stage 3 Reviewers | Spec | Tests | MDN | SM | V8 | JSC | Comments |
 | ---------------------------------- | -------------- | ---------------- | ---- | ----- | --- | -- | -- | --- | -------- |
 | [`Intl.NumberFormat V3`][intl.numberfmt.v3] | Shane Carr |    | :hourglass: |  :x: | :x: | :x: | [:hourglass:][nfv3-v8] | [:hourglass:](https://bugs.webkit.org/show_bug.cgi?id=215438) | |
-| [`Intl.DurationFormat`][intl.durationformat] | Younies Mahmoud |    | :hourglass: |  :x: | :x: | :x: |  [:hourglass:][intl.durationformat-v8] | [:hourglass:](https://bugs.webkit.org/show_bug.cgi?id=214794) | |
+| [`Intl.DurationFormat`][intl.durationformat] | Younies Mahmoud | Michael Ficarra, Ron Buckton,Ross Kirsling | :hourglass: |  :x: | :x: | :x: |  [:hourglass:][intl.durationformat-v8] | [:hourglass:](https://bugs.webkit.org/show_bug.cgi?id=214794) | |
 | [`Intl Enumeration`][intl.enumeration] | Frank Tang | Shane Carr    | [:hourglass:][intl.enumeration-spec] |  :x: | :x: | :x: | [:hourglass:][enum-v8] | [:hourglass:][enum-jsc] | |
 | [`Intl.DisplayNames v2`][displaynamesv2] | Frank Tang | Shane Carr, Ujjwal Sharma    | [:hourglass:][displaynamesv2-spec] | :x: | :x: | :x: | [:hourglass:][displaynamesv2-v8] | :x: |  |
 | [`Extend TimeZoneName Option`][extend-timezonename] | Frank Tang | Philip Chimento, Rick Button | [:hourglass:][extend-timezonename-spec] | :x: | :x: | :x: | [:hourglass:][extend-timezonename-v8] | :x: |  |
