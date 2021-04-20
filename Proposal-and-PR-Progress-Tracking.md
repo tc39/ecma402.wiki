@@ -185,12 +185,13 @@ Legend:
 
 *Note: Tests, MDN, SM, V8, and JSC are not required for Stage 2 proposals; however, they may be written as an early proof-of-concept.*
 
-| Proposal                           | Champion       | Stage 3 Reviewer | Spec | Tests | MDN | SM | V8 | JSC | Comments |
+| Proposal                           | Champion       | Stage 3 Reviewers | Spec | Tests | MDN | SM | V8 | JSC | Comments |
 | ---------------------------------- | -------------- | ---------------- | ---- | ----- | --- | -- | -- | --- | -------- |
 | [`Intl.NumberFormat V3`][intl.numberfmt.v3] | Shane Carr |    | :hourglass: |  :x: | :x: | :x: | [:hourglass:][nfv3-v8] | [:hourglass:](https://bugs.webkit.org/show_bug.cgi?id=215438) | |
 | [`Intl.DurationFormat`][intl.durationformat] | Younies Mahmoud |    | :hourglass: |  :x: | :x: | :x: |  [:hourglass:][intl.durationformat-v8] | [:hourglass:](https://bugs.webkit.org/show_bug.cgi?id=214794) | |
 | [`Intl Enumeration`][intl.enumeration] | Frank Tang | Shane Carr    | [:hourglass:][intl.enumeration-spec] |  :x: | :x: | :x: | [:hourglass:][enum-v8] | [:hourglass:][enum-jsc] | |
 | [`Intl.DisplayNames v2`][displaynamesv2] | Frank Tang | Shane Carr, Ujjwal Sharma    | [:hourglass:][displaynamesv2-spec] | :x: | :x: | :x: | [:hourglass:][displaynamesv2-v8] | :x: |  |
+| [`Extend TimeZoneName Option`][extend-timezonename] | Frank Tang | Philip Chimento, Rick Button | [:hourglass:][extend-timezonename-spec] | :x: | :x: | :x: | [:hourglass:][extend-timezonename-v8] | :x: |  |
 
 
 [intl.numberfmt.v3]: https://github.com/tc39/proposal-intl-numberformat-v3
@@ -207,19 +208,19 @@ Legend:
 [localeinfo]: https://github.com/tc39/proposal-intl-locale-info
 [localeinfo-spec]: https://tc39.es/proposal-intl-locale-info/
 [localeinfo-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=11638
+[extend-timezonename]: https://github.com/tc39/proposal-intl-extend-timezonename
+[extend-timezonename-spec]: https://tc39.es/proposal-intl-extend-timezonename/
+[extend-timezonename-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=11661
 
 ### Stage 1
 
 | Proposal                           | Champion       | Spec | Comments |
 | ---------------------------------- | -------------- | ---- | -------- |
 | [`Smart Unit Preferences`][smartunit] | Younies Mahmoud | :x: |  |
-| [`Extend TimeZoneName Option`][extend-timezonename] | Frank Tang | [:hourglass:][extend-timezonename-spec] |  |
 | [`eraDisplay option for Intl.DateTimeFormat`][eradisplay] | Louis-Aime | :x: |  |
 | [`Intl.LocaleMatcher`][localematcher] | Long Ho | :x: |  |
 
 
 [smartunit]: https://github.com/tc39/proposal-smart-unit-preferences
-[extend-timezonename]: https://github.com/tc39/proposal-intl-extend-timezonename
-[extend-timezonename-spec]: https://tc39.es/proposal-intl-extend-timezonename/
 [eradisplay]: https://github.com/tc39/proposal-intl-eradisplay
 [localematcher]: https://github.com/tc39/proposal-intl-localematcher
