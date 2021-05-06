@@ -165,7 +165,7 @@ Legend:
 | Proposal                                                               | Champion                         | Tests | MDN | SM | V8 | JSC | Polyfills | Comments |
 | ---------------------------------------------------------------------- | -------------------------------- | ----- | --- | -- | -- | -- | --------- | -------- |
 | [`Intl.Segmenter`][intl.segmenter] | Richard Gibson | [:heavy_check_mark:][segmenter-tests]  | [:hourglass:][segmenter-mdn] | [:hourglass:][segmenter-sm] | [:heavy_check_mark:][segmenter-v8] (m87) | [:white_check_mark:][segmenter-jsc] | |
-| [`Intl Locale Info`][localeinfo] | Frank Tang |:x: | :x: | :x: | [:hourglass:][localeinfo-v8] | :x: |  |  |  |
+| [`Intl Locale Info`][localeinfo] | Frank Tang |[:x:][localeinfo-test262] | :x: | :x: | [:hourglass:][localeinfo-v8] | :x: |  |  |  |
 
 [intl.listformat]: https://github.com/tc39/proposal-intl-list-format
 [intl.relativetimeformat]: https://github.com/tc39/proposal-intl-relative-time
@@ -180,6 +180,10 @@ Legend:
 [segmenter-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1423593
 [segmenter-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=6891
 [segmenter-jsc]: https://trac.webkit.org/changeset/266180/webkit
+[localeinfo]: https://github.com/tc39/proposal-intl-locale-info
+[localeinfo-spec]: https://tc39.es/proposal-intl-locale-info/
+[localeinfo-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=11638
+[localeinfo-test262]: https://github.com/tc39/test262/issues/2984
 
 ### Stage 2
 
@@ -205,9 +209,6 @@ Legend:
 [displaynamesv2-spec]: https://tc39.es/intl-displaynames-v2/
 [displaynamesv2]: https://github.com/tc39/intl-displaynames-v2
 [displaynamesv2-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=11637
-[localeinfo]: https://github.com/tc39/proposal-intl-locale-info
-[localeinfo-spec]: https://tc39.es/proposal-intl-locale-info/
-[localeinfo-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=11638
 [extend-timezonename]: https://github.com/tc39/proposal-intl-extend-timezonename
 [extend-timezonename-spec]: https://tc39.es/proposal-intl-extend-timezonename/
 [extend-timezonename-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=11661
