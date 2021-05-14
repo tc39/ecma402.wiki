@@ -39,11 +39,13 @@ Legend:
 |#500| [Normative: Use OrdinaryHasInstance in normative optional steps][#500] | [:x:][#500-tc39] | [:heavy_check_mark:][#500-ecma402] | :x: | :x: | [:hourglass:][#500-sm] | [:heavy_check_mark:][#500-v8] (m90) | :heavy_check_mark: |
 |#429| [Normative: Do not allow duplicate variants within the `tlang` component of a `transformed_extensions`][#429] | [:x:][#429-tc39] | [:heavy_check_mark:][#429-ecma402] | [:heavy_check_mark:][#429-tests] | [:heavy_check_mark:][#429-mdn] | [:heavy_check_mark:][#429-sm] (83) | [:heavy_check_mark:][#429-v8] (m89) | [:white_check_mark:][#429-jsc] |
 
-
 #### Open PRs
 
 | PR | Title | TC39 | 402 | Tests | MDN | SM | V8 | JSC | Comments |
 |----|-------|------|-----|-------|-----|----|----|-----|----------|
+|#571| [Normative: Add hourCycle to opt before passing to FormatMatcher][#571] | :x: | :x: | :x: | :x: | :x: | :x: | :x: |
+|#572| [Normative: Fix spec bugs in numberformat.html caused by Unified NumberFormat][#572] | :x: | :x: | :x: | :x: | :x: | :x: | :x: |
+|#573| [Normative: Fix TimeZoneName issue in FormatDateTimePattern][#573] | :x: | :x: | :x: | :x: | :x: | :x: | :x: |
 
 [#175]: https://github.com/tc39/ecma402/pull/175
 [#175-tc39]: https://github.com/tc39/notes/blob/master/meetings/2019-10/october-1.md#ecma402-status-updates
@@ -141,6 +143,9 @@ Legend:
 [#500-ecma402]: http://TODO
 [#500-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1670055
 [#500-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=10981
+[#571]: https://github.com/tc39/ecma402/pull/571
+[#572]: https://github.com/tc39/ecma402/pull/572
+[#573]: https://github.com/tc39/ecma402/pull/573
 
 ### Already in 2020 Edition
 
