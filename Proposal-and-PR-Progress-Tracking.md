@@ -36,16 +36,16 @@ Legend:
 |#459| [Normative: Allow Collator to get collation from option][#459] | [:heavy_check_mark:][#459-tc39] | [:heavy_check_mark:][#459-ecma402] | [:heavy_check_mark:][#459-tests] | :x: | [:heavy_check_mark:][#459-sm] (85) | [:heavy_check_mark:][#459-v8] (m86) | [:heavy_check_mark:][#459-jsc] | |
 |#347| [Normative: Add fractionalSecondDigits option][#347] | [:heavy_check_mark:][#347-tc39] | [:heavy_check_mark:][#347-ecma402] | [:heavy_check_mark:][#347-tests] | [:heavy_check_mark:](https://github.com/tc39/ecma402-mdn/issues/5) | [:heavy_check_mark:][#347-sm] (84) | [:heavy_check_mark:][#347-v8] (m84) | [:white_check_mark:][#347-jsc] | |
 |#346| [Normative: Add dayPeriod option][#346] | [:heavy_check_mark:][#346-tc39] | [:heavy_check_mark:][#346-ecma402] | [:heavy_check_mark:][#346-tests] | [:heavy_check_mark:](https://github.com/tc39/ecma402-mdn/issues/6) | [:white_check_mark:][#346-sm] | [:heavy_check_mark:][#346-v8] (m92) | [:white_check_mark:][#346-jsc] |
-|#500| [Normative: Use OrdinaryHasInstance in normative optional steps][#500] | [:heavy_check_mark: ][#500-tc39] | [:heavy_check_mark:][#500-ecma402] | :x: | :x: | [:hourglass:][#500-sm] | [:heavy_check_mark:][#500-v8] (m90) | :heavy_check_mark: |
+|#500| [Normative: Use OrdinaryHasInstance in normative optional steps][#500] | [:heavy_check_mark: ][#500-tc39] | [:heavy_check_mark:][#500-ecma402] | [:x:][#500-tests] | :x: | [:hourglass:][#500-sm] | [:heavy_check_mark:][#500-v8] (m90) | :heavy_check_mark: |
 |#429| [Normative: Do not allow duplicate variants within the `tlang` component of a `transformed_extensions`][#429] | [:heavy_check_mark: ][#429-tc39] | [:heavy_check_mark:][#429-ecma402] | [:heavy_check_mark:][#429-tests] | [:heavy_check_mark:][#429-mdn] | [:heavy_check_mark:][#429-sm] (83) | [:heavy_check_mark:][#429-v8] (m89) | [:white_check_mark:][#429-jsc] |
 
 #### Open PRs
 
 | PR | Title | TC39 | 402 | Tests | MDN | SM | V8 | JSC | Comments |
 |----|-------|------|-----|-------|-----|----|----|-----|----------|
-|#571| [Normative: Add hourCycle to opt before passing to FormatMatcher][#571] | :x: | :x: | :x: | :x: | :x: | :x: | :x: |
-|#572| [Normative: Fix spec bugs in numberformat.html caused by Unified NumberFormat][#572] | :x: | :x: | :x: | :x: | :x: | :x: | :x: |
-|#573| [Normative: Fix TimeZoneName issue in FormatDateTimePattern][#573] | :x: | :x: | :x: | :x: | :x: | :x: | :x: |
+|#571| [Normative: Add hourCycle to opt before passing to FormatMatcher][#571] | [:x:][#571-tc39] | [:x:][#571-ecma402] | [:x:][#571-tests] | [:x:][#571-mdn] | [:x:][#571-sm] | [:x:][#571-v8] | [:x:][#571-jsc] |
+|#572| [Normative: Fix spec bugs in numberformat.html caused by Unified NumberFormat][#572] | [:x:][#572-tc39] | [:x:][#572-ecma402] | [:x:][#572-tests] | [:x:][#572-mdn] | [:x:][#572-sm] | [:x:][#572-v8] | [:x:][#572-jsc] |
+|#573| [Normative: Fix TimeZoneName issue in FormatDateTimePattern][#573] | [:x:][#573-tc39] | [:x:][#573-ecma402] | [:x:][#573-tests] | [:x:][#573-mdn] | [:x:][#573-sm] | [:x:][#573-v8] | [:x:][#573-jsc] |
 
 [#175]: https://github.com/tc39/ecma402/pull/175
 [#175-tc39]: https://github.com/tc39/notes/blob/master/meetings/2019-10/october-1.md#ecma402-status-updates
@@ -141,11 +141,33 @@ Legend:
 [#500]: https://github.com/tc39/ecma402/pull/500
 [#500-tc39]: https://github.com/tc39/ecma402/pull/500#issuecomment-767114896
 [#500-ecma402]: http://TODO
+[#500-tests]: https://github.com/tc39/test262/pull/2949
 [#500-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1670055
 [#500-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=10981
 [#571]: https://github.com/tc39/ecma402/pull/571
+[#571-tc39]: // TODO
+[#571-ecma402]: // TODO
+[#571-tests]: // TODO
+[#571-mdn]: // TODO
+[#571-v8]: // TODO
+[#571-sm]: // TODO
+[#571-jsc]: // TODO
 [#572]: https://github.com/tc39/ecma402/pull/572
+[#572-tc39]: // TODO
+[#572-ecma402]: // TODO
+[#572-tests]: // TODO
+[#572-mdn]: // TODO
+[#572-v8]: // TODO
+[#572-sm]: // TODO
+[#572-jsc]: // TODO
 [#573]: https://github.com/tc39/ecma402/pull/573
+[#573-tc39]: // TODO
+[#573-ecma402]: // TODO
+[#573-tests]: // TODO
+[#573-mdn]: // TODO
+[#573-v8]: // TODO
+[#573-sm]: // TODO
+[#573-jsc]: // TODO
 
 ### Already in 2020 Edition
 
