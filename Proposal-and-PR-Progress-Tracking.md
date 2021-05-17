@@ -145,29 +145,29 @@ Legend:
 [#500-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1670055
 [#500-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=10981
 [#571]: https://github.com/tc39/ecma402/pull/571
-[#571-tc39]: // TODO
-[#571-ecma402]: // TODO
-[#571-tests]: // TODO
-[#571-mdn]: // TODO
-[#571-v8]: // TODO
-[#571-sm]: // TODO
-[#571-jsc]: // TODO
+[#571-tc39]: http://TODO
+[#571-ecma402]: http://TODO
+[#571-tests]: http://TODO
+[#571-mdn]: http://TODO
+[#571-v8]: http://TODO
+[#571-sm]: http://TODO
+[#571-jsc]: http://TODO
 [#572]: https://github.com/tc39/ecma402/pull/572
-[#572-tc39]: // TODO
-[#572-ecma402]: // TODO
-[#572-tests]: // TODO
-[#572-mdn]: // TODO
-[#572-v8]: // TODO
-[#572-sm]: // TODO
-[#572-jsc]: // TODO
+[#572-tc39]: http://TODO
+[#572-ecma402]: http://TODO
+[#572-tests]: http://TODO
+[#572-mdn]: http://TODO
+[#572-v8]: http://TODO
+[#572-sm]: http://TODO
+[#572-jsc]: http://TODO
 [#573]: https://github.com/tc39/ecma402/pull/573
-[#573-tc39]: // TODO
-[#573-ecma402]: // TODO
-[#573-tests]: // TODO
-[#573-mdn]: // TODO
-[#573-v8]: // TODO
-[#573-sm]: // TODO
-[#573-jsc]: // TODO
+[#573-tc39]: http://TODO
+[#573-ecma402]: http://TODO
+[#573-tests]: http://TODO
+[#573-mdn]: http://TODO
+[#573-v8]: http://TODO
+[#573-sm]: http://TODO
+[#573-jsc]: http://TODO
 
 ### Already in 2020 Edition
 
