@@ -37,7 +37,7 @@ Legend:
 |#347| [Normative: Add fractionalSecondDigits option][#347] | [:heavy_check_mark:][#347-tc39] | [:heavy_check_mark:][#347-ecma402] | [:heavy_check_mark:][#347-tests] | [:heavy_check_mark:](https://github.com/tc39/ecma402-mdn/issues/5) | [:heavy_check_mark:][#347-sm] (84) | [:heavy_check_mark:][#347-v8] (m84) | [:white_check_mark:][#347-jsc] | |
 |#346| [Normative: Add dayPeriod option][#346] | [:heavy_check_mark:][#346-tc39] | [:heavy_check_mark:][#346-ecma402] | [:heavy_check_mark:][#346-tests] | [:heavy_check_mark:](https://github.com/tc39/ecma402-mdn/issues/6) | [:white_check_mark:][#346-sm] | [:heavy_check_mark:][#346-v8] (m92) | [:white_check_mark:][#346-jsc] |
 |#500| [Normative: Use OrdinaryHasInstance in normative optional steps][#500] | [:heavy_check_mark: ][#500-tc39] | [:heavy_check_mark:][#500-ecma402] | :x: | :x: | [:hourglass:][#500-sm] | [:heavy_check_mark:][#500-v8] (m90) | :heavy_check_mark: |
-|#429| [Normative: Do not allow duplicate variants within the `tlang` component of a `transformed_extensions`][#429] | [:x:][#429-tc39] | [:heavy_check_mark:][#429-ecma402] | [:heavy_check_mark:][#429-tests] | [:heavy_check_mark:][#429-mdn] | [:heavy_check_mark:][#429-sm] (83) | [:heavy_check_mark:][#429-v8] (m89) | [:white_check_mark:][#429-jsc] |
+|#429| [Normative: Do not allow duplicate variants within the `tlang` component of a `transformed_extensions`][#429] | [:heavy_check_mark: ][#429-tc39] | [:heavy_check_mark:][#429-ecma402] | [:heavy_check_mark:][#429-tests] | [:heavy_check_mark:][#429-mdn] | [:heavy_check_mark:][#429-sm] (83) | [:heavy_check_mark:][#429-v8] (m89) | [:white_check_mark:][#429-jsc] |
 
 #### Open PRs
 
@@ -92,8 +92,8 @@ Legend:
 [#351-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=9155
 [#351-jsc]: https://bugs.webkit.org/show_bug.cgi?id=209783
 [#429]: https://github.com/tc39/ecma402/pull/429
-[#429-tc39]: ?
-[#429-ecma402]: ?
+[#429-tc39]: https://github.com/tc39/ecma402/pull/429#issuecomment-767117281
+[#429-ecma402]: https://github.com/tc39/ecma402/pull/429#issuecomment-760490612
 [#429-tests]: https://github.com/tc39/test262/pull/2858
 [#429-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1670165
 [#429-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=11039
