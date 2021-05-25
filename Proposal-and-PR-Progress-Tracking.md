@@ -193,6 +193,8 @@ Legend:
 | ---------------------------------------------------------------------- | -------------------------------- | ----- | --- | -- | -- | -- | --------- | -------- |
 | [`Intl.Segmenter`][intl.segmenter] | Richard Gibson | [:heavy_check_mark:][segmenter-tests]  | [:hourglass:][segmenter-mdn] | [:hourglass:][segmenter-sm] | [:heavy_check_mark:][segmenter-v8] (m87) | [:white_check_mark:][segmenter-jsc] | |
 | [`Intl Locale Info`][localeinfo] | Frank Tang |[:x:][localeinfo-test262] | :x: | :x: | [:hourglass:][localeinfo-v8] | :x: |  |  |  |
+| [`Extend TimeZoneName Option`][extend-timezonename] | Frank Tang  | :x: | :x: | [:hourglass:][extend-timezonename-sm] | [:hourglass:][extend-timezonename-v8] | :x: |  |
+
 
 [intl.listformat]: https://github.com/tc39/proposal-intl-list-format
 [intl.relativetimeformat]: https://github.com/tc39/proposal-intl-relative-time
@@ -211,6 +213,10 @@ Legend:
 [localeinfo-spec]: https://tc39.es/proposal-intl-locale-info/
 [localeinfo-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=11638
 [localeinfo-test262]: https://github.com/tc39/test262/issues/2984
+[extend-timezonename]: https://github.com/tc39/proposal-intl-extend-timezonename
+[extend-timezonename-spec]: https://tc39.es/proposal-intl-extend-timezonename/
+[extend-timezonename-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=11661
+[extend-timezonename-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1710429
 
 ### Stage 2
 
@@ -222,7 +228,6 @@ Legend:
 | [`Intl.DurationFormat`][intl.durationformat] | Ujjwal Sharma, Younies Mahmoud | Michael Ficarra, Ron Buckton,Ross Kirsling | :hourglass: |  :x: | :x: | :x: |  [:hourglass:][intl.durationformat-v8] | [:hourglass:](https://bugs.webkit.org/show_bug.cgi?id=214794) | |
 | [`Intl Enumeration`][intl.enumeration] | Frank Tang | Shane Carr, Jordan Harband | [:hourglass:][intl.enumeration-spec] |  :x: | :x: | :x: | [:hourglass:][enum-v8] | [:hourglass:][enum-jsc] | |
 | [`Intl.DisplayNames v2`][displaynamesv2] | Frank Tang | Shane Carr, Ujjwal Sharma    | [:hourglass:][displaynamesv2-spec] | :x: | :x: | :x: | [:hourglass:][displaynamesv2-v8] | :x: |  |
-| [`Extend TimeZoneName Option`][extend-timezonename] | Frank Tang | Philip Chimento, Rick Button | [:hourglass:][extend-timezonename-spec] | :x: | :x: | :x: | [:hourglass:][extend-timezonename-v8] | :x: |  |
 
 
 [intl.numberfmt.v3]: https://github.com/tc39/proposal-intl-numberformat-v3
@@ -236,9 +241,6 @@ Legend:
 [displaynamesv2-spec]: https://tc39.es/intl-displaynames-v2/
 [displaynamesv2]: https://github.com/tc39/intl-displaynames-v2
 [displaynamesv2-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=11637
-[extend-timezonename]: https://github.com/tc39/proposal-intl-extend-timezonename
-[extend-timezonename-spec]: https://tc39.es/proposal-intl-extend-timezonename/
-[extend-timezonename-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=11661
 
 ### Stage 1
 
