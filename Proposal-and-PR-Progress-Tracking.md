@@ -193,7 +193,7 @@ Legend:
 | ---------------------------------------------------------------------- | -------------------------------- | ----- | --- | -- | -- | -- | --------- | -------- |
 | [`Intl.Segmenter`][intl.segmenter] | Richard Gibson | [:heavy_check_mark:][segmenter-tests]  | [:hourglass:][segmenter-mdn] | [:hourglass:][segmenter-sm] | [:heavy_check_mark:][segmenter-v8] (m87) | [:white_check_mark:][segmenter-jsc] | |
 | [`Intl Locale Info`][localeinfo] | Frank Tang |[:x:][localeinfo-test262] | :x: | :x: | [:hourglass:][localeinfo-v8] | :x: |  |  |  |
-| [`Extend TimeZoneName Option`][extend-timezonename] | Frank Tang  | [:hourglass:][extend-timezonename-test262]  | :x: | [:hourglass:][extend-timezonename-sm] | [:hourglass:][extend-timezonename-v8] | :x: |  |
+| [`Extend TimeZoneName Option`][extend-timezonename] | Frank Tang  | [:x:][extend-timezonename-test262]  | :x: | [:hourglass:][extend-timezonename-sm] | [:hourglass:][extend-timezonename-v8] | :x: |  |
 
 
 [intl.listformat]: https://github.com/tc39/proposal-intl-list-format
