@@ -193,7 +193,7 @@ Legend:
 | ---------------------------------------------------------------------- | -------------------------------- | ----- | --- | -- | -- | -- | --------- | -------- |
 | [`Intl.Segmenter`][intl.segmenter] | Richard Gibson | [:heavy_check_mark:][segmenter-tests]  | [:hourglass:][segmenter-mdn] | [:hourglass:][segmenter-sm] | [:heavy_check_mark:][segmenter-v8] (m87) | [:white_check_mark:][segmenter-jsc] | |
 | [`Intl Locale Info`][localeinfo] | Frank Tang |[:x:][localeinfo-test262] | :x: | :x: | [:hourglass:][localeinfo-v8] | :x: |  |  |  |
-| [`Extend TimeZoneName Option`][extend-timezonename] | Frank Tang  | :x: | :x: | [:hourglass:][extend-timezonename-sm] | [:hourglass:][extend-timezonename-v8] | :x: |  |
+| [`Extend TimeZoneName Option`][extend-timezonename] | Frank Tang  | [:hourglass:][extend-timezonename-test262]  | :x: | [:hourglass:][extend-timezonename-sm] | [:hourglass:][extend-timezonename-v8] | :x: |  |
 
 
 [intl.listformat]: https://github.com/tc39/proposal-intl-list-format
@@ -217,6 +217,7 @@ Legend:
 [extend-timezonename-spec]: https://tc39.es/proposal-intl-extend-timezonename/
 [extend-timezonename-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=11661
 [extend-timezonename-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1710429
+[extend-timezonename-test262]: https://github.com/tc39/test262/issues/2996 
 
 ### Stage 2
 
