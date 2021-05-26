@@ -194,7 +194,7 @@ Legend:
 | [`Intl.Segmenter`][intl.segmenter] | Richard Gibson | [:heavy_check_mark:][segmenter-tests]  | [:hourglass:][segmenter-mdn] | [:hourglass:][segmenter-sm] | [:heavy_check_mark:][segmenter-v8] (m87) | [:white_check_mark:][segmenter-jsc] | |
 | [`Intl Locale Info`][localeinfo] | Frank Tang |[:x:][localeinfo-test262] | :x: | :x: | [:hourglass:][localeinfo-v8] | :x: |  |  |  |
 | [`Extend TimeZoneName Option`][extend-timezonename] | Frank Tang  | [:x:][extend-timezonename-test262]  | :x: | [:hourglass:][extend-timezonename-sm] | [:hourglass:][extend-timezonename-v8] | :x: |  |
-| [`Intl.DisplayNames v2`][displaynamesv2] | Frank Tang | :x: | :x: | :x: | [:hourglass:][displaynamesv2-v8] | :x: |  |
+| [`Intl.DisplayNames v2`][displaynamesv2] | Frank Tang | [:x:][displaynamesv2-test262]  | :x: | :x: | [:hourglass:][displaynamesv2-v8] | :x: |  |
 
 
 [intl.listformat]: https://github.com/tc39/proposal-intl-list-format
@@ -222,7 +222,7 @@ Legend:
 [displaynamesv2-spec]: https://tc39.es/intl-displaynames-v2/
 [displaynamesv2]: https://github.com/tc39/intl-displaynames-v2
 [displaynamesv2-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=11637
-
+[displaynamesv2-test262]: https://github.com/tc39/test262/issues/2997
 
 ### Stage 2
 
