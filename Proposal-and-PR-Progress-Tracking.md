@@ -214,6 +214,7 @@ Legend:
 [localeinfo-spec]: https://tc39.es/proposal-intl-locale-info/
 [localeinfo-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=11638
 [localeinfo-test262]: https://github.com/tc39/test262/issues/2984
+[localeinfo-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1693576
 [extend-timezonename]: https://github.com/tc39/proposal-intl-extend-timezonename
 [extend-timezonename-spec]: https://tc39.es/proposal-intl-extend-timezonename/
 [extend-timezonename-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=11661
