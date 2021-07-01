@@ -193,7 +193,7 @@ Legend:
 | ---------------------------------------------------------------------- | -------------------------------- | ----- | --- | -- | -- | -- | --------- | -------- |
 | [`Intl.Segmenter`][intl.segmenter] | Richard Gibson | [:heavy_check_mark:][segmenter-tests]  | [:hourglass:][segmenter-mdn] | [:hourglass:][segmenter-sm] | [:heavy_check_mark:][segmenter-v8] (m87) | [:white_check_mark:][segmenter-jsc] | |
 | [`Intl Locale Info`][localeinfo] | Frank Tang |[:x:][localeinfo-test262] | :x: | [:hourglass:][localeinfo-sm] | [:hourglass:][localeinfo-v8] | :x: |  |  |  |
-| [`Extend TimeZoneName Option`][extend-timezonename] | Frank Tang  | [:x:][extend-timezonename-test262]  | :x: | [:hourglass:][extend-timezonename-sm] | [:hourglass:][extend-timezonename-v8] | :x: |  |
+| [`Extend TimeZoneName Option`][extend-timezonename] | Frank Tang  | [:x:][extend-timezonename-test262]  | :x: | [:heavy_check_mark:][extend-timezonename-sm] (91) | [:hourglass:][extend-timezonename-v8] | :x: |  |
 | [`Intl.DisplayNames v2`][displaynamesv2] | Frank Tang | [:x:][displaynamesv2-test262]  | :x: | [:hourglass:][displaynamesv2-sm] | [:hourglass:][displaynamesv2-v8] | :x: |  |
 
 
