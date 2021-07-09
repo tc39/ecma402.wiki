@@ -43,9 +43,9 @@ Legend:
 
 | PR | Title | TC39 | 402 | Tests | MDN | SM | V8 | JSC | Comments |
 |----|-------|------|-----|-------|-----|----|----|-----|----------|
-|#571| [Normative: Add hourCycle to opt before passing to FormatMatcher](#571) | [:x:](#571-tc39) | [:x:](#571-ecma402) | [:x:](#571-tests) | [:x:](#571-mdn) | [:x:](#571-sm) | [:x:](#571-v8) | [:x:](#571-jsc) |
-|#572| [Normative: Fix spec bugs in numberformat.html caused by Unified NumberFormat](#572) | [:x:](#572-tc39) | [:x:](#572-ecma402) | [:x:](#572-tests) | [:x:](#572-mdn) | [:x:](#572-sm) | [:x:](#572-v8) | [:x:](#572-jsc) |
-|#573| [Normative: Fix TimeZoneName issue in FormatDateTimePattern](#573) | [:x:](#573-tc39) | [:x:](#573-ecma402) | [:x:](#573-tests) | [:x:](#573-mdn) | [:x:](#573-sm) | [:x:](#573-v8) | [:x:](#573-jsc) |
+|#571| [Normative: Add hourCycle to opt before passing to FormatMatcher](https://github.com/tc39/ecma402/pull/571) | [:x:](#571-tc39) | [:x:](#571-ecma402) | [:x:](#571-tests) | [:x:](#571-mdn) | [:x:](#571-sm) | [:x:](#571-v8) | [:x:](#571-jsc) |
+|#572| [Normative: Fix spec bugs in numberformat.html caused by Unified NumberFormat](https://github.com/tc39/ecma402/pull/572) | [:x:](#572-tc39) | [:x:](#572-ecma402) | [:x:](#572-tests) | [:x:](#572-mdn) | [:x:](#572-sm) | [:x:](#572-v8) | [:x:](#572-jsc) |
+|#573| [Normative: Fix TimeZoneName issue in FormatDateTimePattern](https://github.com/tc39/ecma402/pull/573) | [:x:](#573-tc39) | [:x:](#573-ecma402) | [:x:](#573-tests) | [:x:](#573-mdn) | [:x:](#573-sm) | [:x:](#573-v8) | [:x:](#573-jsc) |
 
 [#175]: https://github.com/tc39/ecma402/pull/175
 [#175-tc39]: https://github.com/tc39/notes/blob/master/meetings/2019-10/october-1.md#ecma402-status-updates
