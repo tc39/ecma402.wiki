@@ -39,6 +39,7 @@ Legend:
 |#500| [Normative: Use OrdinaryHasInstance in normative optional steps][#500] | [:heavy_check_mark: ][#500-tc39] | [:heavy_check_mark:][#500-ecma402] | [:heavy_check_mark:][#500-tests] | :heavy_minus_sign: | [:heavy_check_mark:][#500-sm] (87) | [:heavy_check_mark:][#500-v8] (m90) | :heavy_check_mark: |
 |#429| [Normative: Do not allow duplicate variants within the `tlang` component of a `transformed_extensions`][#429] | [:heavy_check_mark: ][#429-tc39] | [:heavy_check_mark:][#429-ecma402] | [:heavy_check_mark:][#429-tests] | [:heavy_check_mark:][#429-mdn] | [:heavy_check_mark:][#429-sm] (83) | [:heavy_check_mark:][#429-v8] (m89) | [:heavy_check_mark:][#429-jsc] (14.1) |
 |#573| [Normative: Fix TimeZoneName issue in FormatDateTimePattern](https://github.com/tc39/ecma402/pull/573) | [:heavy_check_mark:](#573-tc39) | [:heavy_check_mark:](#573-ecma402) | [:x:](#573-tests) | [:x:](#573-mdn) | [:x:](#573-sm) | [:x:](#573-v8) | [:x:](#573-jsc) |
+|#577| [Normative: Add Lower case mapping definition in 6.1](https://github.com/tc39/ecma402/pull/577) | [:heavy_check_mark:](#577-tg1) | [:heavy_check_mark:](#577-tg2) | [:x:](#577-tests) | :heavy_minus_sign: | :heavy_minus_sign: | :heavy_minus_sign: | :heavy_minus_sign: |
 
 #### Open PRs
 
@@ -168,6 +169,9 @@ Legend:
 [#573-v8]: http://TODO
 [#573-sm]: http://TODO
 [#573-jsc]: http://TODO
+[#577-tg1]: https://github.com/tc39/ecma402/pull/577#issuecomment-884652312
+[#577-tg2]: https://github.com/tc39/ecma402/pull/577#issuecomment-854216625
+[#577-tests]: http://TODO
 
 ### Already in 2020 Edition
 
