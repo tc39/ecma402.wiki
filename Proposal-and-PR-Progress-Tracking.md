@@ -45,8 +45,8 @@ Legend:
 
 | PR | Title | TC39 | 402 | Tests | MDN | SM | V8 | JSC | Comments |
 |----|-------|------|-----|-------|-----|----|----|-----|----------|
-|#571| [Normative: Add hourCycle to opt before passing to FormatMatcher](https://github.com/tc39/ecma402/pull/571) | [:x:](#571-tc39) | [:x:](#571-ecma402) | [:x:](#571-tests) | [:x:](#571-mdn) | [:x:](#571-sm) | [:x:](#571-v8) | [:x:](#571-jsc) |
-|#572| [Normative: Fix spec bugs in numberformat.html caused by Unified NumberFormat](https://github.com/tc39/ecma402/pull/572) | [:x:](#572-tc39) | [:x:](#572-ecma402) | [:x:](#572-tests) | [:x:](#572-mdn) | [:x:](#572-sm) | [:x:](#572-v8) | [:x:](#572-jsc) |
+|#571| [Normative: Add hourCycle to opt before passing to FormatMatcher](https://github.com/tc39/ecma402/pull/571) | [:heavy_check_mark:](#571-tc39) | [:heavy_check_mark:](#571-ecma402) | [:x:](#571-tests) | [:x:](#571-mdn) | [:x:](#571-sm) | [:x:](#571-v8) | [:x:](#571-jsc) |
+|#572| [Normative: Fix spec bugs in numberformat.html caused by Unified NumberFormat](https://github.com/tc39/ecma402/pull/572) | [:heavy_check_mark:](#572-tc39) | [:heavy_check_mark:](#572-ecma402) | [:x:](#572-tests) | [:x:](#572-mdn) | [:x:](#572-sm) | [:x:](#572-v8) | [:x:](#572-jsc) |
 
 [#175]: https://github.com/tc39/ecma402/pull/175
 [#175-tc39]: https://github.com/tc39/notes/blob/master/meetings/2019-10/october-1.md#ecma402-status-updates
@@ -146,16 +146,16 @@ Legend:
 [#500-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1670055
 [#500-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=10981
 [#571]: https://github.com/tc39/ecma402/pull/571
-[#571-tc39]: http://TODO
-[#571-ecma402]: http://TODO
+[#571-tc39]: https://github.com/tc39/ecma402/pull/571#issuecomment-850448268
+[#571-ecma402]: https://github.com/tc39/ecma402/pull/571#issuecomment-854049058
 [#571-tests]: http://TODO
 [#571-mdn]: http://TODO
 [#571-v8]: http://TODO
 [#571-sm]: http://TODO
 [#571-jsc]: http://TODO
 [#572]: https://github.com/tc39/ecma402/pull/572
-[#572-tc39]: http://TODO
-[#572-ecma402]: http://TODO
+[#572-tc39]: https://github.com/tc39/ecma402/pull/572#issuecomment-884719784
+[#572-ecma402]: https://github.com/tc39/ecma402/pull/572#issuecomment-854216230
 [#572-tests]: http://TODO
 [#572-mdn]: http://TODO
 [#572-v8]: http://TODO
