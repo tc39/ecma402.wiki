@@ -38,6 +38,7 @@ Legend:
 |#346| [Normative: Add dayPeriod option][#346] | [:heavy_check_mark:][#346-tc39] | [:heavy_check_mark:][#346-ecma402] | [:heavy_check_mark:][#346-tests] | [:heavy_check_mark:](https://github.com/tc39/ecma402-mdn/issues/6) | [:heavy_check_mark:][#346-sm] (90) | [:heavy_check_mark:][#346-v8] (m92) | [:heavy_check_mark:][#346-jsc] (14.1) |
 |#500| [Normative: Use OrdinaryHasInstance in normative optional steps][#500] | [:heavy_check_mark: ][#500-tc39] | [:heavy_check_mark:][#500-ecma402] | [:heavy_check_mark:][#500-tests] | :heavy_minus_sign: | [:heavy_check_mark:][#500-sm] (87) | [:heavy_check_mark:][#500-v8] (m90) | :heavy_check_mark: |
 |#429| [Normative: Do not allow duplicate variants within the `tlang` component of a `transformed_extensions`][#429] | [:heavy_check_mark: ][#429-tc39] | [:heavy_check_mark:][#429-ecma402] | [:heavy_check_mark:][#429-tests] | [:heavy_check_mark:][#429-mdn] | [:heavy_check_mark:][#429-sm] (83) | [:heavy_check_mark:][#429-v8] (m89) | [:heavy_check_mark:][#429-jsc] (14.1) |
+|#573| [Normative: Fix TimeZoneName issue in FormatDateTimePattern](https://github.com/tc39/ecma402/pull/573) | [:heavy_check_mark:](#573-tc39) | [:heavy_check_mark:](#573-ecma402) | [:x:](#573-tests) | [:x:](#573-mdn) | [:x:](#573-sm) | [:x:](#573-v8) | [:x:](#573-jsc) |
 
 #### Open PRs
 
@@ -45,7 +46,6 @@ Legend:
 |----|-------|------|-----|-------|-----|----|----|-----|----------|
 |#571| [Normative: Add hourCycle to opt before passing to FormatMatcher](https://github.com/tc39/ecma402/pull/571) | [:x:](#571-tc39) | [:x:](#571-ecma402) | [:x:](#571-tests) | [:x:](#571-mdn) | [:x:](#571-sm) | [:x:](#571-v8) | [:x:](#571-jsc) |
 |#572| [Normative: Fix spec bugs in numberformat.html caused by Unified NumberFormat](https://github.com/tc39/ecma402/pull/572) | [:x:](#572-tc39) | [:x:](#572-ecma402) | [:x:](#572-tests) | [:x:](#572-mdn) | [:x:](#572-sm) | [:x:](#572-v8) | [:x:](#572-jsc) |
-|#573| [Normative: Fix TimeZoneName issue in FormatDateTimePattern](https://github.com/tc39/ecma402/pull/573) | [:x:](#573-tc39) | [:x:](#573-ecma402) | [:x:](#573-tests) | [:x:](#573-mdn) | [:x:](#573-sm) | [:x:](#573-v8) | [:x:](#573-jsc) |
 
 [#175]: https://github.com/tc39/ecma402/pull/175
 [#175-tc39]: https://github.com/tc39/notes/blob/master/meetings/2019-10/october-1.md#ecma402-status-updates
@@ -161,8 +161,8 @@ Legend:
 [#572-sm]: http://TODO
 [#572-jsc]: http://TODO
 [#573]: https://github.com/tc39/ecma402/pull/573
-[#573-tc39]: http://TODO
-[#573-ecma402]: http://TODO
+[#573-tc39]: https://github.com/tc39/ecma402/pull/573#issuecomment-854047479
+[#573-ecma402]: https://github.com/tc39/ecma402/pull/573#issuecomment-854047629
 [#573-tests]: http://TODO
 [#573-mdn]: http://TODO
 [#573-v8]: http://TODO
