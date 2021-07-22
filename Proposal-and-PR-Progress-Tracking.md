@@ -225,7 +225,7 @@ Legend:
 [extend-timezonename-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=11661
 [extend-timezonename-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1710429
 [extend-timezonename-jsc]: https://bugs.webkit.org/show_bug.cgi?id=227831
-[extend-timezonename-test262]: https://github.com/tc39/test262/issues/2996 
+[extend-timezonename-test262]: https://github.com/tc39/test262/issues/2996
 [displaynamesv2-spec]: https://tc39.es/intl-displaynames-v2/
 [displaynamesv2]: https://github.com/tc39/intl-displaynames-v2
 [displaynamesv2-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=11637
