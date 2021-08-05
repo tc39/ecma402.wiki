@@ -196,9 +196,9 @@ Legend:
 | Proposal                                                               | Champion                         | Tests | MDN | SM | V8 | JSC | Polyfills | Comments |
 | ---------------------------------------------------------------------- | -------------------------------- | ----- | --- | -- | -- | -- | --------- | -------- |
 | [`Intl.Segmenter`][intl.segmenter] | Richard Gibson | [:heavy_check_mark:][segmenter-tests]  | [:hourglass:][segmenter-mdn] | [:hourglass:][segmenter-sm] | [:heavy_check_mark:][segmenter-v8] (m87) | [:heavy_check_mark:][segmenter-jsc] (14.1) | :x: | |
-| [`Intl Locale Info`][localeinfo] | Frank Tang |[:x:][localeinfo-test262] | :x: | [:hourglass:][localeinfo-sm] | [:white_check_mark:][localeinfo-v8] | [:hourglass:][localeinfo-jsc] | :x: |  |
-| [`Extend TimeZoneName Option`][extend-timezonename] | Frank Tang  | [:x:][extend-timezonename-test262]  | :x: | [:heavy_check_mark:][extend-timezonename-sm] (91) | [:white_check_mark:][extend-timezonename-v8] | [:hourglass:][extend-timezonename-jsc] | :x: | |
-| [`Intl.DisplayNames v2`][displaynamesv2] | Frank Tang | [:x:][displaynamesv2-test262]  | :x: | [:heavy_check_mark:][displaynamesv2-sm] (91) | [:white_check_mark:][displaynamesv2-v8] | [:hourglass:][displaynamesv2-jsc] | :x: |  |
+| [`Intl Locale Info`][localeinfo] | Frank Tang |[:hourglass:][localeinfo-test262] | :x: | [:hourglass:][localeinfo-sm] | [:white_check_mark:][localeinfo-v8] | [:hourglass:][localeinfo-jsc] | :x: |  |
+| [`Extend TimeZoneName Option`][extend-timezonename] | Frank Tang  | [:heavy_check_mark:][extend-timezonename-test262]  | :x: | [:heavy_check_mark:][extend-timezonename-sm] (91) | [:white_check_mark:][extend-timezonename-v8] | [:hourglass:][extend-timezonename-jsc] | :x: | |
+| [`Intl.DisplayNames v2`][displaynamesv2] | Frank Tang | [:heavy_check_mark:][displaynamesv2-test262]  | :x: | [:heavy_check_mark:][displaynamesv2-sm] (91) | [:white_check_mark:][displaynamesv2-v8] | [:hourglass:][displaynamesv2-jsc] | :x: |  |
 | [`Intl Enumeration`][intl.enumeration] | Frank Tang |  :x: | :x: | :x: | [:hourglass:][enum-v8] | [:hourglass:][enum-jsc] | :x: |  |
 | [`Intl.NumberFormat V3`][intl.numberfmt.v3] | Shane Carr |  :x: | :x: | :x: | [:hourglass:][nfv3-v8] | [:hourglass:](https://bugs.webkit.org/show_bug.cgi?id=215438) |:x:  | |
 
