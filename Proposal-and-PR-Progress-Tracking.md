@@ -199,8 +199,8 @@ Legend:
 | [`Intl Locale Info`][localeinfo] | Frank Tang |[:hourglass:][localeinfo-test262] | :x: | [:hourglass:][localeinfo-sm] | [:white_check_mark:][localeinfo-v8] | [:hourglass:][localeinfo-jsc] | :x: |  |
 | [`Extend TimeZoneName Option`][extend-timezonename] | Frank Tang  | [:heavy_check_mark:][extend-timezonename-test262]  | :x: | [:heavy_check_mark:][extend-timezonename-sm] (91) | [:white_check_mark:][extend-timezonename-v8] | [:hourglass:][extend-timezonename-jsc] | :x: | |
 | [`Intl.DisplayNames v2`][displaynamesv2] | Frank Tang | [:heavy_check_mark:][displaynamesv2-test262]  | :x: | [:heavy_check_mark:][displaynamesv2-sm] (91) | [:white_check_mark:][displaynamesv2-v8] | [:hourglass:][displaynamesv2-jsc] | :x: |  |
-| [`Intl Enumeration`][intl.enumeration] | Frank Tang |  :x: | :x: | :x: | [:hourglass:][enum-v8] | [:hourglass:][enum-jsc] | :x: |  |
-| [`Intl.NumberFormat V3`][intl.numberfmt.v3] | Shane Carr |  :x: | :x: | :x: | [:hourglass:][nfv3-v8] | [:hourglass:](https://bugs.webkit.org/show_bug.cgi?id=215438) |:x:  | |
+| [`Intl Enumeration`][intl.enumeration] | Frank Tang |  [:x:][enum-262] | :x: | :x: | [:hourglass:][enum-v8] | [:hourglass:][enum-jsc] | :x: |  |
+| [`Intl.NumberFormat V3`][intl.numberfmt.v3] | Shane Carr |  [:x:][nfv3-262] | :x: | :x: | [:hourglass:][nfv3-v8] | [:hourglass:](https://bugs.webkit.org/show_bug.cgi?id=215438) |:x:  | |
 
 
 [intl.listformat]: https://github.com/tc39/proposal-intl-list-format
@@ -234,6 +234,13 @@ Legend:
 [displaynamesv2-test262]: https://github.com/tc39/test262/issues/2997
 [displaynamesv2-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1693575
 [displaynamesv2-jsc]: https://bugs.webkit.org/show_bug.cgi?id=227832
+[enum-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=10743
+[enum-jsc]: https://bugs.webkit.org/show_bug.cgi?id=214795
+[enum-262]: https://github.com/tc39/test262/issues/3131
+[intl.enumeration]: https://github.com/tc39/proposal-intl-enumeration
+[intl.enumeration-spec]: https://tc39.es/proposal-intl-enumeration
+[nfv3-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=10776
+[nfv3-262]: https://github.com/tc39/test262/issues/3132
 
 ### Stage 2
 
@@ -247,11 +254,7 @@ Legend:
 [intl.numberfmt.v3]: https://github.com/tc39/proposal-intl-numberformat-v3
 [intl.durationformat-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=11660
 [intl.durationformat]: https://github.com/tc39/proposal-intl-duration-format
-[nfv3-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=10776
-[enum-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=10743
-[enum-jsc]: https://bugs.webkit.org/show_bug.cgi?id=214795
-[intl.enumeration]: https://github.com/tc39/proposal-intl-enumeration
-[intl.enumeration-spec]: https://tc39.es/proposal-intl-enumeration
+
 
 ### Stage 1
 
