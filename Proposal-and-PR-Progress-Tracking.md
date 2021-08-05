@@ -199,6 +199,8 @@ Legend:
 | [`Intl Locale Info`][localeinfo] | Frank Tang |[:x:][localeinfo-test262] | :x: | [:hourglass:][localeinfo-sm] | [:hourglass:][localeinfo-v8] | [:hourglass:][localeinfo-jsc] |  |  |  |
 | [`Extend TimeZoneName Option`][extend-timezonename] | Frank Tang  | [:x:][extend-timezonename-test262]  | :x: | [:heavy_check_mark:][extend-timezonename-sm] (91) | [:hourglass:][extend-timezonename-v8] | [:hourglass:][extend-timezonename-jsc] |  |
 | [`Intl.DisplayNames v2`][displaynamesv2] | Frank Tang | [:x:][displaynamesv2-test262]  | :x: | [:heavy_check_mark:][displaynamesv2-sm] (91) | [:hourglass:][displaynamesv2-v8] | [:hourglass:][displaynamesv2-jsc] |  |
+| [`Intl Enumeration`][intl.enumeration] | Frank Tang |  :x: | :x: | :x: | [:hourglass:][enum-v8] | [:hourglass:][enum-jsc] | |  |
+| [`Intl.NumberFormat V3`][intl.numberfmt.v3] | Shane Carr |  :x: | :x: | :x: | [:hourglass:][nfv3-v8] | [:hourglass:](https://bugs.webkit.org/show_bug.cgi?id=215438) | | |
 
 
 [intl.listformat]: https://github.com/tc39/proposal-intl-list-format
@@ -239,9 +241,7 @@ Legend:
 
 | Proposal                           | Champion       | Stage 3 Reviewers | Spec | Tests | MDN | SM | V8 | JSC | Comments |
 | ---------------------------------- | -------------- | ---------------- | ---- | ----- | --- | -- | -- | --- | -------- |
-| [`Intl.NumberFormat V3`][intl.numberfmt.v3] | Shane Carr | USA, YSV (shadow), WH, SRV | :hourglass: |  :x: | :x: | :x: | [:hourglass:][nfv3-v8] | [:hourglass:](https://bugs.webkit.org/show_bug.cgi?id=215438) | |
 | [`Intl.DurationFormat`][intl.durationformat] | Ujjwal Sharma, Younies Mahmoud | Michael Ficarra, Ron Buckton,Ross Kirsling | :hourglass: |  :x: | :x: | :x: |  [:hourglass:][intl.durationformat-v8] | [:hourglass:](https://bugs.webkit.org/show_bug.cgi?id=214794) | |
-| [`Intl Enumeration`][intl.enumeration] | Frank Tang | Shane Carr, Jordan Harband | [:hourglass:][intl.enumeration-spec] |  :x: | :x: | :x: | [:hourglass:][enum-v8] | [:hourglass:][enum-jsc] | |
 
 
 [intl.numberfmt.v3]: https://github.com/tc39/proposal-intl-numberformat-v3
