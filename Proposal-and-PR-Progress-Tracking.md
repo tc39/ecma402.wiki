@@ -199,7 +199,7 @@ Legend:
 | [`Intl Locale Info`][localeinfo] | Frank Tang |[:heavy_check_mark:][localeinfo-test262] | :x: | [:hourglass:][localeinfo-sm] | [:white_check_mark:][localeinfo-v8] | [:white_check_mark:][localeinfo-jsc] | :x: |  |
 | [`Extend TimeZoneName Option`][extend-timezonename] | Frank Tang  | [:heavy_check_mark:][extend-timezonename-test262]  | :x: | [:heavy_check_mark:][extend-timezonename-sm] (91) | [:heavy_check_mark:][extend-timezonename-v8](m95)| [:white_check_mark:][extend-timezonename-jsc] | :x: | |
 | [`Intl.DisplayNames v2`][displaynamesv2] | Frank Tang | [:heavy_check_mark:][displaynamesv2-test262]  | :x: | [:heavy_check_mark:][displaynamesv2-sm] (91) | [:heavy_check_mark:][displaynamesv2-v8](m95) | [:white_check_mark:][displaynamesv2-jsc] | :x: |  |
-| [`Intl Enumeration`][intl.enumeration] | Frank Tang |  [:x:][enum-262] | :x: | :x: | [:white_check_mark:][enum-v8] | [:white_check_mark:][enum-jsc] | :x: |  |
+| [`Intl Enumeration`][intl.enumeration] | Frank Tang |  [:heavy_check_mark:][enum-262] | :x: | :x: | [:white_check_mark:][enum-v8] | [:white_check_mark:][enum-jsc] | :x: |  |
 | [`Intl.NumberFormat V3`][intl.numberfmt.v3] | Shane Carr |  [:x:][nfv3-262] | :x: | :x: | [:hourglass:][nfv3-v8] | [:hourglass:](https://bugs.webkit.org/show_bug.cgi?id=215438) |:x:  | |
 
 
