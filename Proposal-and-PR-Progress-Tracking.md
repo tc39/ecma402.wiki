@@ -201,6 +201,7 @@ Legend:
 | [`Intl.DisplayNames v2`][displaynamesv2] | Frank Tang | [:heavy_check_mark:][displaynamesv2-test262]  | :x: | [:heavy_check_mark:][displaynamesv2-sm] (91) | [:heavy_check_mark:][displaynamesv2-v8](m95) | [:white_check_mark:][displaynamesv2-jsc] | :x: |  |
 | [`Intl Enumeration`][intl.enumeration] | Frank Tang |  [:heavy_check_mark:][enum-262] | :x: | :x: | [:white_check_mark:][enum-v8] | [:white_check_mark:][enum-jsc] | :x: |  |
 | [`Intl.NumberFormat V3`][intl.numberfmt.v3] | Shane Carr | [:hourglass:][nfv3-262] | :x: | :x: | [:hourglass:][nfv3-v8] | [:hourglass:](https://bugs.webkit.org/show_bug.cgi?id=215438) |:x:  | |
+| [`Intl.DurationFormat`][intl.durationformat] | Ujjwal Sharma | :x: | :x: | :x: | [:hourglass:][intl.durationformat-v8] | [:hourglass:](https://bugs.webkit.org/show_bug.cgi?id=214794) |:x:  | |
 
 
 [intl.listformat]: https://github.com/tc39/proposal-intl-list-format
@@ -249,7 +250,7 @@ Legend:
 
 | Proposal                           | Champion       | Stage 3 Reviewers | Spec | Tests | MDN | SM | V8 | JSC | Comments |
 | ---------------------------------- | -------------- | ---------------- | ---- | ----- | --- | -- | -- | --- | -------- |
-| [`Intl.DurationFormat`][intl.durationformat] | Ujjwal Sharma, Younies Mahmoud | Michael Ficarra, Ron Buckton,Ross Kirsling | :hourglass: |  :x: | :x: | :x: |  [:hourglass:][intl.durationformat-v8] | [:hourglass:](https://bugs.webkit.org/show_bug.cgi?id=214794) | |
+|  |  || | | |  |  || |
 
 
 [intl.numberfmt.v3]: https://github.com/tc39/proposal-intl-numberformat-v3
