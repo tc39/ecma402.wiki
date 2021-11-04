@@ -196,11 +196,11 @@ Legend:
 | Proposal                                                               | Champion                         | Tests | MDN | SM | V8 | JSC | Polyfills | Comments |
 | ---------------------------------------------------------------------- | -------------------------------- | ----- | --- | -- | -- | -- | --------- | -------- |
 | [`Intl.Segmenter`][intl.segmenter] | Richard Gibson | [:heavy_check_mark:][segmenter-tests]  | [:hourglass:][segmenter-mdn] | [:hourglass:][segmenter-sm] | [:heavy_check_mark:][segmenter-v8] (m87) | [:heavy_check_mark:][segmenter-jsc] (14.1) | :x: | |
-| [`Intl Locale Info`][localeinfo] | Frank Tang |[:heavy_check_mark:][localeinfo-test262] | [:heavy_check_mark:][localeinfo-mdn]  | [:hourglass:][localeinfo-sm] | [:white_check_mark:][localeinfo-v8] | [:white_check_mark:][localeinfo-jsc] | :x: |  |
+| [`Intl Locale Info`][localeinfo] | Frank Tang |[:heavy_check_mark:][localeinfo-test262] | [:heavy_check_mark:][localeinfo-mdn]  | [:white_check_mark:][localeinfo-sm] | [:white_check_mark:][localeinfo-v8] | [:white_check_mark:][localeinfo-jsc] | :x: |  |
 | [`Extend TimeZoneName Option`][extend-timezonename] | Frank Tang  | [:heavy_check_mark:][extend-timezonename-test262]  | :x: | [:heavy_check_mark:][extend-timezonename-sm] (91) | [:heavy_check_mark:][extend-timezonename-v8](m95)| [:white_check_mark:][extend-timezonename-jsc] | :x: | |
 | [`Intl.DisplayNames v2`][displaynamesv2] | Frank Tang | [:heavy_check_mark:][displaynamesv2-test262]  | :x: | [:heavy_check_mark:][displaynamesv2-sm] (91) | [:heavy_check_mark:][displaynamesv2-v8](m95) | [:white_check_mark:][displaynamesv2-jsc] | :x: |  |
-| [`Intl Enumeration`][intl.enumeration] | Frank Tang |  [:heavy_check_mark:][enum-262] | :x: | :x: | [:white_check_mark:][enum-v8] | [:white_check_mark:][enum-jsc] | :x: |  |
-| [`Intl.NumberFormat V3`][intl.numberfmt.v3] | Shane Carr | [:hourglass:][nfv3-262] | :x: | :x: | [:hourglass:][nfv3-v8] | [:hourglass:](https://bugs.webkit.org/show_bug.cgi?id=215438) |:x:  | |
+| [`Intl Enumeration`][intl.enumeration] | Frank Tang |  [:heavy_check_mark:][enum-262] | :x: | [:heavy_check_mark:][enum-sm] | [:white_check_mark:][enum-v8] | [:white_check_mark:][enum-jsc] | :x: |  |
+| [`Intl.NumberFormat V3`][intl.numberfmt.v3] | Shane Carr | [:hourglass:][nfv3-262] | :x: | [:heavy_check_mark:][nfv3-sm] | [:hourglass:][nfv3-v8] | [:hourglass:](https://bugs.webkit.org/show_bug.cgi?id=215438) |:x:  | |
 | [`Intl.DurationFormat`][intl.durationformat] | Ujjwal Sharma, Younies Mahmoud | :x: | :x: | :x: | [:hourglass:][intl.durationformat-v8] | [:hourglass:](https://bugs.webkit.org/show_bug.cgi?id=214794) |:x:  | |
 
 
@@ -238,11 +238,13 @@ Legend:
 [displaynamesv2-jsc]: https://bugs.webkit.org/show_bug.cgi?id=227832
 [enum-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=10743
 [enum-jsc]: https://bugs.webkit.org/show_bug.cgi?id=214795
+[enum-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1670033
 [enum-262]: https://github.com/tc39/test262/issues/3131
 [intl.enumeration]: https://github.com/tc39/proposal-intl-enumeration
 [intl.enumeration-spec]: https://tc39.es/proposal-intl-enumeration
 [nfv3-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=10776
 [nfv3-262]: https://github.com/tc39/test262/issues/3132
+[nfv3-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1648137
 
 ### Stage 2
 
