@@ -203,7 +203,7 @@ Legend:
 | ---------------------------------------------------------------------- | -------------------------------- | ----- | --- | -- | -- | -- | --------- | -------- |
 |[`Intl Locale Info`][localeinfo] | Frank Tang |[:heavy_check_mark:][localeinfo-test262] | [:heavy_check_mark:][localeinfo-mdn]  | [:white_check_mark:][localeinfo-sm] | [:white_check_mark:][localeinfo-v8] | [:white_check_mark:][localeinfo-jsc] | :x: |  |
 | [`Extend TimeZoneName Option`][extend-timezonename] | Frank Tang  | [:heavy_check_mark:][extend-timezonename-test262]  |:heavy_check_mark: | [:heavy_check_mark:][extend-timezonename-sm] (91) | [:heavy_check_mark:][extend-timezonename-v8](m95)| [:white_check_mark:][extend-timezonename-jsc] | :x: | |
-| [`Intl.DisplayNames v2`][displaynamesv2] | Frank Tang | [:heavy_check_mark:][displaynamesv2-test262]  | :x: | [:heavy_check_mark:][displaynamesv2-sm] (91) | [:heavy_check_mark:][displaynamesv2-v8](m95) | [:white_check_mark:][displaynamesv2-jsc] | :x: |  |
+| [`Intl.DisplayNames v2`][displaynamesv2] | Frank Tang | [:heavy_check_mark:][displaynamesv2-test262]  | [:hourglass:][displaynamesv2-mdn]  | [:heavy_check_mark:][displaynamesv2-sm] (91) | [:heavy_check_mark:][displaynamesv2-v8](m95) | [:white_check_mark:][displaynamesv2-jsc] | :x: |  |
 | [`Intl Enumeration`][intl.enumeration] | Frank Tang |  [:heavy_check_mark:][enum-262] | :x: | [:heavy_check_mark:][enum-sm] | [:white_check_mark:][enum-v8] | [:white_check_mark:][enum-jsc] | :x: |  |
 | [`Intl.NumberFormat V3`][intl.numberfmt.v3] | Shane Carr | [:hourglass:][nfv3-262] | :x: | [:heavy_check_mark:][nfv3-sm] | [:hourglass:][nfv3-v8] | [:hourglass:](https://bugs.webkit.org/show_bug.cgi?id=215438) |:x:  | |
 | [`Intl.DurationFormat`][intl.durationformat] | Ujjwal Sharma, Younies Mahmoud | [:x:][intl.durationformat-test262]  | [:x:][intl.durationformat-mdn] | [:hourglass:](https://bugzilla.mozilla.org/show_bug.cgi?id=1648139) | [:hourglass:][intl.durationformat-v8] | [:hourglass:](https://bugs.webkit.org/show_bug.cgi?id=214794) |:x:  | |
@@ -241,6 +241,7 @@ Legend:
 [displaynamesv2-test262]: https://github.com/tc39/test262/issues/2997
 [displaynamesv2-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1693575
 [displaynamesv2-jsc]: https://bugs.webkit.org/show_bug.cgi?id=227832
+[displaynamesv2-mdn]: https://github.com/tc39/ecma402-mdn/issues/23
 [enum-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=10743
 [enum-jsc]: https://bugs.webkit.org/show_bug.cgi?id=214795
 [enum-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1670033
