@@ -206,7 +206,7 @@ Legend:
 | [`Intl.DisplayNames v2`][displaynamesv2] | Frank Tang | [:heavy_check_mark:][displaynamesv2-test262]  | :x: | [:heavy_check_mark:][displaynamesv2-sm] (91) | [:heavy_check_mark:][displaynamesv2-v8](m95) | [:white_check_mark:][displaynamesv2-jsc] | :x: |  |
 | [`Intl Enumeration`][intl.enumeration] | Frank Tang |  [:heavy_check_mark:][enum-262] | :x: | [:heavy_check_mark:][enum-sm] | [:white_check_mark:][enum-v8] | [:white_check_mark:][enum-jsc] | :x: |  |
 | [`Intl.NumberFormat V3`][intl.numberfmt.v3] | Shane Carr | [:hourglass:][nfv3-262] | :x: | [:heavy_check_mark:][nfv3-sm] | [:hourglass:][nfv3-v8] | [:hourglass:](https://bugs.webkit.org/show_bug.cgi?id=215438) |:x:  | |
-| [`Intl.DurationFormat`][intl.durationformat] | Ujjwal Sharma, Younies Mahmoud | :x: | :x: | [:hourglass:](https://bugzilla.mozilla.org/show_bug.cgi?id=1648139) | [:hourglass:][intl.durationformat-v8] | [:hourglass:](https://bugs.webkit.org/show_bug.cgi?id=214794) |:x:  | |
+| [`Intl.DurationFormat`][intl.durationformat] | Ujjwal Sharma, Younies Mahmoud | [:x:][intl.durationformat-test262]  | [:x:][intl.durationformat-mdn] | [:hourglass:](https://bugzilla.mozilla.org/show_bug.cgi?id=1648139) | [:hourglass:][intl.durationformat-v8] | [:hourglass:](https://bugs.webkit.org/show_bug.cgi?id=214794) |:x:  | |
 
 
 [intl.listformat]: https://github.com/tc39/proposal-intl-list-format
@@ -263,6 +263,8 @@ Legend:
 [intl.numberfmt.v3]: https://github.com/tc39/proposal-intl-numberformat-v3
 [intl.durationformat-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=11660
 [intl.durationformat]: https://github.com/tc39/proposal-intl-duration-format
+[intl.durationformat-mdn]: https://github.com/tc39/ecma402-mdn/issues/22
+[intl.durationformat-test262]: https://github.com/tc39/test262/issues/3305
 
 
 ### Stage 1
