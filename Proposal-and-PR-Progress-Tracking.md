@@ -276,8 +276,11 @@ Legend:
 | [`Smart Unit Preferences`][smartunit] | Younies Mahmoud | :x: |  |
 | [`eraDisplay option for Intl.DateTimeFormat`][eradisplay] | Louis-Aime | :x: |  |
 | [`Intl.LocaleMatcher`][localematcher] | Long Ho | :x: |  |
+| [`Intl.Segmenter v2`][segmenter-v2] | Frank Yung-fong Tang | [:heavy_check_mark:][segmenter-v2-spec] |  |
 
 
 [smartunit]: https://github.com/tc39/proposal-smart-unit-preferences
 [eradisplay]: https://github.com/tc39/proposal-intl-eradisplay
 [localematcher]: https://github.com/tc39/proposal-intl-localematcher
+[segmenter-v2]: https://github.com/FrankYFTang/proposal-intl-segmenter-v2
+[segmenter-v2-spec]: https://tc39-transfer.github.io/proposal-intl-segmenter-v2
