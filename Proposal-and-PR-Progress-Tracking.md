@@ -279,8 +279,9 @@ Legend:
 | [`eraDisplay option for Intl.DateTimeFormat`][eradisplay] | Louis-Aime | :x: |  |
 | [`Intl.LocaleMatcher`][localematcher] | Long Ho | :x: |  |
 | [`Intl.Segmenter v2`][segmenter-v2] | Frank Yung-fong Tang | [:heavy_check_mark:][segmenter-v2-spec] |  |
+| [`Intl.MessageFormat`][messageformat] | Eemeli Aro & Dan Minor| :x: |  |
 
-
+[messageformat]: https://github.com/dminor/proposal-intl-messageformat
 [smartunit]: https://github.com/tc39/proposal-smart-unit-preferences
 [eradisplay]: https://github.com/tc39/proposal-intl-eradisplay
 [localematcher]: https://github.com/tc39/proposal-intl-localematcher
