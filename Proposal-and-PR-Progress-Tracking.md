@@ -198,16 +198,16 @@ Legend:
 | Proposal                                                               | Champion                         | Tests | MDN | SM | V8 | JSC | Polyfills | Comments |
 | ---------------------------------------------------------------------- | -------------------------------- | ----- | --- | -- | -- | -- | --------- | -------- |
 [`Intl.Segmenter`][intl.segmenter] | Richard Gibson | [:heavy_check_mark:][segmenter-tests]  | [:heavy_check_mark:][segmenter-mdn] | [:hourglass:][segmenter-sm] | [:heavy_check_mark:][segmenter-v8] (m87) | [:heavy_check_mark:][segmenter-jsc] (14.1) | :x: | MERGED |
-| [`Extend TimeZoneName Option`][extend-timezonename] | Frank Tang  | [:heavy_check_mark:][extend-timezonename-test262]  |:heavy_check_mark: | [:heavy_check_mark:][extend-timezonename-sm] (91) | [:heavy_check_mark:][extend-timezonename-v8](m95)| [:white_check_mark:][extend-timezonename-jsc] | :x: | |
-| [`Intl.DisplayNames v2`][displaynamesv2] | Frank Tang | [:heavy_check_mark:][displaynamesv2-test262]  |  [:heavy_check_mark:][displaynamesv2-mdn]  | [:heavy_check_mark:][displaynamesv2-sm] (91) | [:heavy_check_mark:][displaynamesv2-v8](m95) | [:white_check_mark:][displaynamesv2-jsc] | :x: |  |
+| [`Extend TimeZoneName Option`][extend-timezonename] | Frank Tang  | [:heavy_check_mark:][extend-timezonename-test262]  |:heavy_check_mark: | [:heavy_check_mark:][extend-timezonename-sm] (91) | [:heavy_check_mark:][extend-timezonename-v8](m95)| [:heavy_check_mark:][extend-timezonename-jsc] (15.4) | :x: | |
+| [`Intl.DisplayNames v2`][displaynamesv2] | Frank Tang | [:heavy_check_mark:][displaynamesv2-test262]  |  [:heavy_check_mark:][displaynamesv2-mdn]  | [:heavy_check_mark:][displaynamesv2-sm] (91) | [:heavy_check_mark:][displaynamesv2-v8](m95) | [:heavy_check_mark:][displaynamesv2-jsc] (15.4) | :x: |  |
 
 ### Stage 3
 
 | Proposal                                                               | Champion                         | Tests | MDN | SM | V8 | JSC | Polyfills | Comments |
 | ---------------------------------------------------------------------- | -------------------------------- | ----- | --- | -- | -- | -- | --------- | -------- |
-|[`Intl Locale Info`][localeinfo] | Frank Tang |[:heavy_check_mark:][localeinfo-test262] | [:heavy_check_mark:][localeinfo-mdn]  | [:white_check_mark:][localeinfo-sm] | [:heavy_check_mark:][localeinfo-v8](m99) | [:white_check_mark:][localeinfo-jsc] | :x: |  |
-| [`Intl Enumeration`][intl.enumeration] | Frank Tang |  [:heavy_check_mark:][enum-262] | :heavy_check_mark: | [:heavy_check_mark:][enum-sm] | [:heavy_check_mark:][enum-v8](m99) | [:white_check_mark:][enum-jsc] | :x: |  |
-| [`Intl.NumberFormat V3`][intl.numberfmt.v3] | Shane Carr | [:heavy_check_mark:][nfv3-262] | [:heavy_check_mark:][intl.numberfmt.v3]| [:heavy_check_mark:][nfv3-sm] | [:hourglass:][nfv3-v8] | [:white_check_mark:](https://bugs.webkit.org/show_bug.cgi?id=215438) |:x:  | |
+|[`Intl Locale Info`][localeinfo] | Frank Tang |[:heavy_check_mark:][localeinfo-test262] | [:heavy_check_mark:][localeinfo-mdn]  | [:white_check_mark:][localeinfo-sm] | [:heavy_check_mark:][localeinfo-v8](m99) | [:heavy_check_mark:][localeinfo-jsc] (15.4) | :x: |  |
+| [`Intl Enumeration`][intl.enumeration] | Frank Tang |  [:heavy_check_mark:][enum-262] | :heavy_check_mark: | [:heavy_check_mark:][enum-sm] | [:heavy_check_mark:][enum-v8](m99) | [:heavy_check_mark:][enum-jsc] (15.4) | :x: |  |
+| [`Intl.NumberFormat V3`][intl.numberfmt.v3] | Shane Carr | [:heavy_check_mark:][nfv3-262] | [:heavy_check_mark:][intl.numberfmt.v3]| [:heavy_check_mark:][nfv3-sm] | [:hourglass:][nfv3-v8] | [:heavy_check_mark:](https://bugs.webkit.org/show_bug.cgi?id=215438) (15.4) |:x:  | |
 | [`Intl.DurationFormat`][intl.durationformat] | Ujjwal Sharma, Younies Mahmoud | [:hourglass:][intl.durationformat-test262]  |  [:hourglass:][intl.durationformat-mdn] | [:hourglass:](https://bugzilla.mozilla.org/show_bug.cgi?id=1648139) | [:hourglass:][intl.durationformat-v8] | [:hourglass:](https://bugs.webkit.org/show_bug.cgi?id=214794) |:x:  | |
 
 
