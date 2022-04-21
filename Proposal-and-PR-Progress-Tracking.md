@@ -283,6 +283,7 @@ Legend:
 | [`Intl.LocaleMatcher`][localematcher] | Long Ho | :x: |  |
 | [`Intl.Segmenter v2`][segmenter-v2] | Frank Yung-fong Tang | [:heavy_check_mark:][segmenter-v2-spec] |  |
 | [`Intl.MessageFormat`][messageformat] | Eemeli Aro & Dan Minor| :x: |  |
+| [`Unit Conversion`][unitconversion] | Younies Mahmoud | :x: |  |
 
 [messageformat]: https://github.com/dminor/proposal-intl-messageformat
 [smartunit]: https://github.com/tc39/proposal-smart-unit-preferences
@@ -290,3 +291,4 @@ Legend:
 [localematcher]: https://github.com/tc39/proposal-intl-localematcher
 [segmenter-v2]: https://github.com/FrankYFTang/proposal-intl-segmenter-v2
 [segmenter-v2-spec]: https://tc39-transfer.github.io/proposal-intl-segmenter-v2
+[unitconversion]: https://github.com/younies/unit-conversion-proposal
