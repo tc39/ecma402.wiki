@@ -51,7 +51,6 @@ Legend:
 
 | PR | Title | TC39 | 402 | Tests | MDN | SM | V8 | JSC | Comments |
 |----|-------|------|-----|-------|-----|----|----|-----|----------|
-|#615| [Normative: Use ListFormat for Array.prototype.toLocaleString #615](https://github.com/tc39/ecma402/pull/615) |:x:|:x:|:x:|:x: |:x:|:x:|:x:|:x:|
 
 
 [#175]: https://github.com/tc39/ecma402/pull/175
