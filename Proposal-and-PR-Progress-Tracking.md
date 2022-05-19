@@ -43,14 +43,15 @@ Legend:
 |#571| [Normative: Add hourCycle to opt before passing to FormatMatcher](https://github.com/tc39/ecma402/pull/571) | [:heavy_check_mark:](#571-tc39) | [:heavy_check_mark:](#571-ecma402) | [:x:](#571-tests) | [:x:](#571-mdn) | [:x:](#571-sm) | [:x:](#571-v8) | [:x:](#571-jsc) |
 |#572| [Normative: Fix spec bugs in numberformat.html caused by Unified NumberFormat](https://github.com/tc39/ecma402/pull/572) | [:heavy_check_mark:](#572-tc39) | [:heavy_check_mark:](#572-ecma402) | [:x:](#572-tests) | [:x:](#572-mdn) | [:x:](#572-sm) | [:x:](#572-v8) | [:x:](#572-jsc) |
 |#614 | [Normative: Add new numbering system "tnsa"](https://github.com/tc39/ecma402/pull/614) |:x:|:x:|:x:|:x: |:x:|:x:|:x:|:x:|
-|#647 | [Normative: Disallow '_' for calendar , referring to UTS35 #647](https://github.com/tc39/ecma402/pull/647) |:x:|:x:|:x:|:x: |:x:|:x:|:x:|:x:|
+
+
 
 
 #### Open PRs
 
 | PR | Title | TC39 | 402 | Tests | MDN | SM | V8 | JSC | Comments |
 |----|-------|------|-----|-------|-----|----|----|-----|----------|
-
+|#615| [Normative: Use ListFormat for Array.prototype.toLocaleString #615](https://github.com/tc39/ecma402/pull/615) |:x:|:x:|:x:|:x: |:x:|:x:|:x:|:x:|
 
 
 [#175]: https://github.com/tc39/ecma402/pull/175
