@@ -178,7 +178,8 @@ Legend:
 [#577-tg2]: https://github.com/tc39/ecma402/pull/577#issuecomment-854216625
 [#577-tests]: http://TODO
 [#614-mdn]: https://github.com/mdn/content/pull/17344
-[#614-test262]: http://TODO
+[#614-test262]: https://github.com/tc39/test262/pull/3572/files
+
 ### Finished Proposals
 - [2020 Edition](https://github.com/tc39/ecma402/wiki/Finished-Proposals-&-Issues#2020-edition)
 - [2021 Edition](https://github.com/tc39/ecma402/wiki/Finished-Proposals-&-Issues#2021-edition)
