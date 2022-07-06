@@ -42,7 +42,7 @@ Legend:
 |#577| [Normative: Add Lower case mapping definition in 6.1](https://github.com/tc39/ecma402/pull/577) | [:heavy_check_mark:](#577-tg1) | [:heavy_check_mark:](#577-tg2) | [:x:](#577-tests) | :heavy_minus_sign: | :heavy_minus_sign: | :heavy_minus_sign: | :heavy_minus_sign: |
 |#571| [Normative: Add hourCycle to opt before passing to FormatMatcher](https://github.com/tc39/ecma402/pull/571) | [:heavy_check_mark:](#571-tc39) | [:heavy_check_mark:](#571-ecma402) | [:x:](#571-tests) | [:x:](#571-mdn) | [:x:](#571-sm) | [:x:](#571-v8) | [:x:](#571-jsc) |
 |#572| [Normative: Fix spec bugs in numberformat.html caused by Unified NumberFormat](https://github.com/tc39/ecma402/pull/572) | [:heavy_check_mark:](#572-tc39) | [:heavy_check_mark:](#572-ecma402) | [:x:](#572-tests) | [:x:](#572-mdn) | [:x:](#572-sm) | [:x:](#572-v8) | [:x:](#572-jsc) |
-|#614 | [Normative: Add new numbering system "tnsa"](https://github.com/tc39/ecma402/pull/614) |:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:)|:heavy_check_mark: |:x:|:x:|:x:|:x:|
+|#614 | [Normative: Add new numbering system "tnsa"](https://github.com/tc39/ecma402/pull/614) |:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark: |:x:|:x:|:x:|:x:|
 
 
 
