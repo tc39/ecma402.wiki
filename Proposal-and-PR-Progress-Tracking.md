@@ -43,7 +43,8 @@ Legend:
 |#571| [Normative: Add hourCycle to opt before passing to FormatMatcher](https://github.com/tc39/ecma402/pull/571) | [:heavy_check_mark:](#571-tc39) | [:heavy_check_mark:](#571-ecma402) | [:x:](#571-tests) | :heavy_minus_sign: | [:x:](#571-sm) | [:x:](#571-v8) | [:x:](#571-jsc) |
 |#572| [Normative: Fix spec bugs in numberformat.html caused by Unified NumberFormat](https://github.com/tc39/ecma402/pull/572) | [:heavy_check_mark:](#572-tc39) | [:heavy_check_mark:](#572-ecma402) | [:x:](#572-tests) | :heavy_minus_sign:  | [:x:](#572-sm) | [:x:](#572-v8) | [:x:](#572-jsc) |
 |#614 | [Normative: Add new numbering system "tnsa"](https://github.com/tc39/ecma402/pull/614) |:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark: |:x:|:x:|:x:|:x:|
-
+|#622 | [Normative: add intl-displaynames-v2](https://github.com/tc39/ecma402/pull/622#)|:heavy_check_mark:|:heavy_check_mark:|:x:|:x:|:x:|:x:|:x:
+|#647 | [Normative: Disallow '_' for calendar , referring to UTS35](https://github.com/tc39/ecma402/pull/647#)|:heavy_check_mark:|:heavy_check_mark:|:x:|:x:|:x:|:x:|:x:|
 
 
 
@@ -179,6 +180,12 @@ Legend:
 [#577-tests]: http://TODO
 [#614-mdn]: https://github.com/mdn/content/pull/17344
 [#614-test262]: https://github.com/tc39/test262/pull/3572/files
+[#622-ecma402]: https://github.com/tc39/ecma402/pull/647#issuecomment-1067698358
+[#622-mdn]: http://TODO
+[#622-tests]: http://TODO
+[#647-ecma402]: https://github.com/tc39/ecma402/pull/647
+[#647-mdn]: http://TODO
+[#647-tests]: http://TODO
 
 ### Finished Proposals
 - [2020 Edition](https://github.com/tc39/ecma402/wiki/Finished-Proposals-&-Issues#2020-edition)
