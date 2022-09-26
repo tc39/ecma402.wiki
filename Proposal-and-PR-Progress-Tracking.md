@@ -212,7 +212,7 @@ Legend:
 |[`Intl Locale Info`][localeinfo] | Frank Tang |[:heavy_check_mark:][localeinfo-test262] | [:heavy_check_mark:][localeinfo-mdn]  | [:white_check_mark:][localeinfo-sm] | [:heavy_check_mark:][localeinfo-v8](m99) | [:heavy_check_mark:][localeinfo-jsc] (15.4) | :x: |  |
 | [`Intl Enumeration`][intl.enumeration] | Frank Tang |  [:heavy_check_mark:][enum-262] | :heavy_check_mark: | [:heavy_check_mark:][enum-sm] | [:heavy_check_mark:][enum-v8](m99) | [:heavy_check_mark:][enum-jsc] (15.4) | [:heavy_check_mark:](https://github.com/formatjs/formatjs/tree/main/packages/intl-enumerator) |  |
 | [`Intl.NumberFormat V3`][intl.numberfmt.v3] | Shane Carr | [:heavy_check_mark:][nfv3-262] | [:heavy_check_mark:][intl.numberfmt.v3]| [:heavy_check_mark:][nfv3-sm] | [:heavy_check_mark:][nfv3-v8] (m106)| [:heavy_check_mark:](https://bugs.webkit.org/show_bug.cgi?id=215438) (15.4) |:x:  | |
-| [`Intl.DurationFormat`][intl.durationformat] | Ujjwal Sharma, Younies Mahmoud | [:hourglass:][intl.durationformat-test262]  |  [:hourglass:][intl.durationformat-mdn] | [:hourglass:](https://bugzilla.mozilla.org/show_bug.cgi?id=1648139) | [:hourglass:][intl.durationformat-v8] | [:hourglass:](https://bugs.webkit.org/show_bug.cgi?id=214794) |:x:  | |
+| [`Intl.DurationFormat`][intl.durationformat] | Ujjwal Sharma, Younies Mahmoud | [:hourglass:][intl.durationformat-test262]  |  [:hourglass:][intl.durationformat-mdn] | [:hourglass:](https://bugzilla.mozilla.org/show_bug.cgi?id=1648139) | [:hourglass:][intl.durationformat-v8] | [:white_check_mark:](https://bugs.webkit.org/show_bug.cgi?id=214794) |:x:  | |
 
 
 [intl.listformat]: https://github.com/tc39/proposal-intl-list-format
