@@ -45,7 +45,8 @@ Legend:
 |#614 | [Normative: Add new numbering system "tnsa"](https://github.com/tc39/ecma402/pull/614) |:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark: |:x:|:heavy_check_mark: (m103)|:x:|
 |#622 | [Normative: add intl-displaynames-v2](https://github.com/tc39/ecma402/pull/622#)|:heavy_check_mark:|:heavy_check_mark:|:x:|:x:|:x:|:heavy_check_mark:(m95)|:x:|
 |#647 | [Normative: Disallow '_' for calendar , referring to UTS35](https://github.com/tc39/ecma402/pull/647#)|:heavy_check_mark:|:heavy_check_mark:|:x:|:x:|:x:|:heavy_check_mark:|:x:|
-
+|#701 | [Normative: Remove order check in PartitionDateTimeRangePattern](https://github.com/tc39/ecma402/pull/701)|:heavy_check_mark:|:heavy_check_mark:|| || ||
+|#701 | [Normative: Remove order check in PartitionDateTimeRangePattern](https://github.com/tc39/ecma402/pull/701)|:heavy_check_mark:|:heavy_check_mark:|| || ||
 
 
 #### Open PRs
