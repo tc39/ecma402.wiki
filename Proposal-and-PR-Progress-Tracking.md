@@ -43,8 +43,8 @@ Legend:
 |#571| [Normative: Add hourCycle to opt before passing to FormatMatcher](https://github.com/tc39/ecma402/pull/571) | [:heavy_check_mark:](#571-tc39) | [:heavy_check_mark:](#571-ecma402) | [:x:](#571-tests) | :heavy_minus_sign: | [:x:](#571-sm) | [:x:](#571-v8) | [:x:](#571-jsc) |
 |#572| [Normative: Fix spec bugs in numberformat.html caused by Unified NumberFormat](https://github.com/tc39/ecma402/pull/572) | [:heavy_check_mark:](#572-tc39) | [:heavy_check_mark:](#572-ecma402) | [:x:](#572-tests) | :heavy_minus_sign:  | [:x:](#572-sm) | [:heavy_check_mark:](#572-v8) | [:x:](#572-jsc) |
 |#614 | [Normative: Add new numbering system "tnsa"](https://github.com/tc39/ecma402/pull/614) |:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark: |:x:|:heavy_check_mark: (m103)|:heavy_check_mark:|
-|#622 | [Normative: add intl-displaynames-v2](https://github.com/tc39/ecma402/pull/622#)|:heavy_check_mark:|:heavy_check_mark:|:x:|:x:|:x:|:heavy_check_mark:(m95)|:x:|
-|#647 | [Normative: Disallow '_' for calendar , referring to UTS35](https://github.com/tc39/ecma402/pull/647#)|:heavy_check_mark:|:heavy_check_mark:|:x:|:x:|:x:|:heavy_check_mark:|:x:|
+|#622 | [Normative: add intl-displaynames-v2](https://github.com/tc39/ecma402/pull/622#)|:heavy_check_mark:|:heavy_check_mark:|:x:|:x:|:x:|:heavy_check_mark:(m95)|:heavy_check_mark:(15.4)|
+|#647 | [Normative: Disallow '_' for calendar , referring to UTS35](https://github.com/tc39/ecma402/pull/647#)|:heavy_check_mark:|:heavy_check_mark:|:x:|:x:|:x:|:heavy_check_mark:|:heavy_check_mark:|
 |#701 | [Normative: Remove order check in PartitionDateTimeRangePattern](https://github.com/tc39/ecma402/pull/701)|:heavy_check_mark:|:heavy_check_mark:|| || ||
 |#701 | [Normative: Remove order check in PartitionDateTimeRangePattern](https://github.com/tc39/ecma402/pull/701)|:heavy_check_mark:|:heavy_check_mark:|| || ||
 
