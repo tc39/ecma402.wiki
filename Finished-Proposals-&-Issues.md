@@ -18,4 +18,12 @@
 | [Intl.DisplayNames][proposal-intl-displaynames]                        | Frank Tang                       | [:heavy_check_mark:](https://github.com/tc39/test262/tree/master/test/intl402/DisplayNames) | [:heavy_check_mark:](https://github.com/tc39/ecma402-mdn/issues/1) | [:heavy_check_mark:](https://bugzilla.mozilla.org/show_bug.cgi?id=1654116) (FF86) | [:heavy_check_mark:](https://bugs.chromium.org/p/v8/issues/detail?id=8703) (m81) | [:heavy_check_mark:](https://bugs.webkit.org/show_bug.cgi?id=209779) (14.1) | [:heavy_check_mark:](https://www.npmjs.com/package/@formatjs/intl-displaynames) | MERGED |
 | [`DateTimeFormat` `formatRange`][formatrange]                 | Felipe Balbontin               | [:heavy_check_mark:](https://github.com/tc39/test262/tree/master/test/intl402/DateTimeFormat) | [:heavy_check_mark:](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/DateTimeFormat) | [:heavy_check_mark:](https://bugzilla.mozilla.org/show_bug.cgi?id=1653024) (91) | [:heavy_check_mark:](https://bugs.chromium.org/p/v8/issues/detail?id=7729) (m76) | [:heavy_check_mark:](https://bugs.webkit.org/show_bug.cgi?id=213822) (14.1) | [:heavy_check_mark:](https://www.npmjs.com/package/@formatjs/intl-datetimeformat) | MERGED |
 
+## 2022 Edition 
+
+| Proposal                                                               | Champion                         | Tests | MDN | SM | V8 | JSC | Polyfills | Comments |
+| ---------------------------------------------------------------------- | -------------------------------- | ----- | --- | -- | -- | -- | --------- | -------- |
+[`Intl.Segmenter`][intl.segmenter] | Richard Gibson | [:heavy_check_mark:][segmenter-tests]  | [:heavy_check_mark:][segmenter-mdn] | [:hourglass:][segmenter-sm] | [:heavy_check_mark:][segmenter-v8] (m87) | [:heavy_check_mark:][segmenter-jsc] (14.1) | :x: | MERGED |
+| [`Extend TimeZoneName Option`][extend-timezonename] | Frank Tang  | [:heavy_check_mark:][extend-timezonename-test262]  |:heavy_check_mark: | [:heavy_check_mark:][extend-timezonename-sm] (91) | [:heavy_check_mark:][extend-timezonename-v8](m95)| [:heavy_check_mark:][extend-timezonename-jsc] (15.4) | :x: | MERGED |
+| [`Intl.DisplayNames v2`][displaynamesv2] | Frank Tang | [:heavy_check_mark:][displaynamesv2-test262]  |  [:heavy_check_mark:][displaynamesv2-mdn]  | [:heavy_check_mark:][displaynamesv2-sm] (91) | [:heavy_check_mark:][displaynamesv2-v8](m95) | [:heavy_check_mark:][displaynamesv2-jsc] (15.4) | :x: | MERGED |
+
 
