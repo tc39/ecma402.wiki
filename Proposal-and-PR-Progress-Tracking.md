@@ -286,7 +286,10 @@ Legend:
 | [`Intl.Segmenter v2`][segmenter-v2] | Frank Yung-fong Tang | [:heavy_check_mark:][segmenter-v2-spec] |  |
 | [`Intl.MessageFormat`][messageformat] | Eemeli Aro & Dan Minor| :x: |  |
 | [`Unit Conversion`][unitconversion] | Younies Mahmoud | :x: |  |
+| [`Intl.MessageFormat.parseResource`][messageformat] | Eemeli Aro| :x: |  |
 
+
+[messageresource]: https://github.com/tc39/proposal-intl-message-resource
 [messageformat]: https://github.com/dminor/proposal-intl-messageformat
 [smartunit]: https://github.com/tc39/proposal-smart-unit-preferences
 [eradisplay]: https://github.com/tc39/proposal-intl-eradisplay
