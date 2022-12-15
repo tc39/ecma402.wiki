@@ -258,7 +258,7 @@ Legend:
 | Proposal                           | Champion       | Stage 3 Reviewers | Spec | Tests | MDN | SM | V8 | JSC | Comments |
 | ---------------------------------- | -------------- | ---------------- | ---- | ----- | --- | -- | -- | --- | -------- |
 |  |  || | | |  |  || |
-
+| [`eraDisplay option for Intl.DateTimeFormat`][eradisplay] | Louis-Aime | EAO and DLM|  ⌛ |  :x:|  :x:|  :x: | :x:|  :x:| |
 
 [intl.numberfmt.v3]: https://github.com/tc39/proposal-intl-numberformat-v3
 [intl.numberfmt.v3-mdn]: https://github.com/tc39/ecma402-mdn/issues/24
@@ -273,7 +273,6 @@ Legend:
 | Proposal                           | Champion       | Spec | Comments |
 | ---------------------------------- | -------------- | ---- | -------- |
 | [`Smart Unit Preferences`][smartunit] | Younies Mahmoud | :x: |  |
-| [`eraDisplay option for Intl.DateTimeFormat`][eradisplay] | Louis-Aime | :x: |  |
 | [`Intl.LocaleMatcher`][localematcher] | Long Ho | :x: |  |
 | [`Intl.Segmenter v2`][segmenter-v2] | Frank Yung-fong Tang | [:heavy_check_mark:][segmenter-v2-spec] |  |
 | [`Intl.MessageFormat`][messageformat] | Eemeli Aro & Dan Minor| :x: |  |
