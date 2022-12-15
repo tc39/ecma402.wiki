@@ -54,6 +54,10 @@ Legend:
 
 | PR | Title | TC39 | 402 | Tests | MDN | SM | V8 | JSC | Comments |
 |----|-------|------|-----|-------|-----|----|----|-----|----------|
+|#733|[Normative: support fractionalSecondDigits to be 0](https://github.com/tc39/ecma402/pull/733)|||||||| [Current Status](https://github.com/tc39/ecma402/pull/733#issuecomment-1343368312)|
+|#729| [Normative: Correct Gregorian calendar BC(E) era to signed years less than 1 AD ](https://github.com/tc39/ecma402/pull/729)||:heavy_check_mark:||||||||
+|#724|[Normative: Canonicalise "GMT" to "UTC"](https://github.com/tc39/ecma402/pull/724)|||||||
+|#715|[Normative: Updates on fractionalSecondDigits in preparation for Temporal](https://github.com/tc39/ecma402/pull/715#top) |||||||| [Current Status](https://github.com/tc39/ecma402/pull/715#issuecomment-1343369191)|
 
 
 [#175]: https://github.com/tc39/ecma402/pull/175
