@@ -45,8 +45,9 @@ Legend:
 |#614 | [Normative: Add new numbering system "tnsa"](https://github.com/tc39/ecma402/pull/614) |:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark: |:x:|:heavy_check_mark: (m103)|:heavy_check_mark:|
 |#622 | [Normative: add intl-displaynames-v2](https://github.com/tc39/ecma402/pull/622#)|:heavy_check_mark:|:heavy_check_mark:|:x:|:x:|:x:|:heavy_check_mark:(m95)|:heavy_check_mark:(15.4)|
 |#647 | [Normative: Disallow '_' for calendar , referring to UTS35](https://github.com/tc39/ecma402/pull/647#)|:heavy_check_mark:|:heavy_check_mark:|:x:|:x:|:x:|:heavy_check_mark:|:heavy_check_mark:|
-|#701 | [Normative: Remove order check in PartitionDateTimeRangePattern](https://github.com/tc39/ecma402/pull/701)|:heavy_check_mark:|:heavy_check_mark:|| || ||
-|#701 | [Normative: Remove order check in PartitionDateTimeRangePattern](https://github.com/tc39/ecma402/pull/701)|:heavy_check_mark:|:heavy_check_mark:|| || ||
+|#701 | [Normative: Remove order check in PartitionDateTimeRangePattern](https://github.com/tc39/ecma402/pull/701)|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:| || ||
+|#708 | [Normative: Add "microsecond" and "nanosecond" to IsSanctionedSingleUnitIdentifier ](https://github.com/tc39/ecma402/pull/708) |:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:| || ||
+
 
 
 #### Open PRs
