@@ -47,8 +47,7 @@ Legend:
 |#647 | [Normative: Disallow '_' for calendar , referring to UTS35](https://github.com/tc39/ecma402/pull/647#)|:heavy_check_mark:|:heavy_check_mark:|:x:|:x:|:x:|:heavy_check_mark:|:heavy_check_mark:|
 |#701 | [Normative: Remove order check in PartitionDateTimeRangePattern](https://github.com/tc39/ecma402/pull/701)|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:| || ||
 |#708 | [Normative: Add "microsecond" and "nanosecond" to IsSanctionedSingleUnitIdentifier ](https://github.com/tc39/ecma402/pull/708) |:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:| || ||
-
-
+                 
 
 #### Open PRs
 
@@ -58,7 +57,6 @@ Legend:
 |#729| [Normative: Correct Gregorian calendar BC(E) era to signed years less than 1 AD ](https://github.com/tc39/ecma402/pull/729)||:heavy_check_mark:||||||||
 |#724|[Normative: Canonicalise "GMT" to "UTC"](https://github.com/tc39/ecma402/pull/724)|||||||
 |#715|[Normative: Updates on fractionalSecondDigits in preparation for Temporal](https://github.com/tc39/ecma402/pull/715#top) |||||||| [Current Status](https://github.com/tc39/ecma402/pull/715#issuecomment-1343369191)|
-
 
 [#175]: https://github.com/tc39/ecma402/pull/175
 [#175-tc39]: https://github.com/tc39/notes/blob/master/meetings/2019-10/october-1.md#ecma402-status-updates
@@ -73,7 +71,7 @@ Legend:
 [#236-mdn]: https://bugzilla.mozilla.org/show_bug.cgi?id=1543677#c7
 [#236-tests]: https://github.com/tc39/test262/pull/2126
 [#236-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1543677
-[#236-v8]:  https://chromium-review.googlesource.com/c/v8/v8/+/1575019
+[#236-v8]: https://chromium-review.googlesource.com/c/v8/v8/+/1575019
 [#236-jsc]: https://bugs.webkit.org/show_bug.cgi?id=209782
 [#346]: https://github.com/tc39/ecma402/pull/346
 [#346-tc39]: https://github.com/tc39/tc39-notes/blob/master/meetings/2019-06/june-4.md#8ii-ecma-402-internationalization-status-updates
@@ -94,13 +92,13 @@ Legend:
 [#349-ecma402]: https://github.com/tc39/ecma402/blob/master/meetings/notes-2019-06-13.md#normative-allow-calendar-to-determine-choice-of-pattern
 [#349-tests]: https://github.com/tc39/test262/issues/2333
 [#349-mdn]: https://github.com/tc39/ecma402/blob/master/meetings/notes-2019-09-05.md#normative-allow-calendar-to-determine-choice-of-pattern-349
-[#349-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1591664 (Firefox 73)
+[#349-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1591664 "Firefox 73"
 [#349-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=9155
 [#349-jsc]: https://bugs.webkit.org/show_bug.cgi?id=209783
 [#351]: https://github.com/tc39/ecma402/pull/351
 [#351-tc39]: https://github.com/tc39/notes/blob/master/meetings/2019-10/october-1.md#ecma402-status-updates
 [#351-ecma402]: https://github.com/tc39/ecma402/blob/master/meetings/notes-2019-06-13.md#normative-permit-relatedyear-and-yearname-in-output
-[#351-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1591664 (Firefox 73)
+[#351-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1591664 "Firefox 73"
 [#351-tests]: https://github.com/tc39/test262/issues/2332
 [#351-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=9155
 [#351-jsc]: https://bugs.webkit.org/show_bug.cgi?id=209783
@@ -194,24 +192,24 @@ Legend:
 [#647-tests]: http://TODO
 
 ### Finished Proposals
+
 - [2020 Edition](https://github.com/tc39/ecma402/wiki/Finished-Proposals-&-Issues#2020-edition)
 - [2021 Edition](https://github.com/tc39/ecma402/wiki/Finished-Proposals-&-Issues#2021-edition)
 - [2022 Edition](https://github.com/tc39/ecma402/wiki/Finished-Proposals-&-Issues#2022-edition)
 
 ### Stage 4 (For 2023 Edition)
 
-| Proposal                                                               | Champion                         | Tests | MDN | SM | V8 | JSC | Polyfills | Comments |
-| ---------------------------------------------------------------------- | -------------------------------- | ----- | --- | -- | -- | -- | --------- | -------- |
-| [`Intl Enumeration`][intl.enumeration] | Frank Tang |  [:heavy_check_mark:][enum-262] | :heavy_check_mark: | [:heavy_check_mark:][enum-sm] | [:heavy_check_mark:][enum-v8](m99) | [:heavy_check_mark:][enum-jsc] (15.4) | [:heavy_check_mark:](https://github.com/formatjs/formatjs/tree/main/packages/intl-enumerator) |  |
+| Proposal                               | Champion   | Tests                          | MDN                | SM                            | V8                                 | JSC                                   | Polyfills                                                                                     | Comments |
+| -------------------------------------- | ---------- | ------------------------------ | ------------------ | ----------------------------- | ---------------------------------- | ------------------------------------- | --------------------------------------------------------------------------------------------- | -------- |
+| [`Intl Enumeration`][intl.enumeration] | Frank Tang | [:heavy_check_mark:][enum-262] | :heavy_check_mark: | [:heavy_check_mark:][enum-sm] | [:heavy_check_mark:][enum-v8](m99) | [:heavy_check_mark:][enum-jsc] (15.4) | [:heavy_check_mark:](https://github.com/formatjs/formatjs/tree/main/packages/intl-enumerator) |          |
 
 ### Stage 3
 
-| Proposal                                                               | Champion                         | Tests | MDN | SM | V8 | JSC | Polyfills | Comments |
-| ---------------------------------------------------------------------- | -------------------------------- | ----- | --- | -- | -- | -- | --------- | -------- |
-|[`Intl Locale Info`][localeinfo] | Frank Tang |[:heavy_check_mark:][localeinfo-test262] | [:heavy_check_mark:][localeinfo-mdn]  | [:white_check_mark:][localeinfo-sm] | [:heavy_check_mark:][localeinfo-v8](m99) | [:heavy_check_mark:][localeinfo-jsc] (15.4) | :x: |  |
-| [`Intl.NumberFormat V3`][intl.numberfmt.v3] | Shane Carr | [:heavy_check_mark:][nfv3-262] | [:heavy_check_mark:][intl.numberfmt.v3]| [:heavy_check_mark:][nfv3-sm] | [:heavy_check_mark:][nfv3-v8] (m106)| [:heavy_check_mark:](https://bugs.webkit.org/show_bug.cgi?id=215438) (15.4) |:x:  | |
-| [`Intl.DurationFormat`][intl.durationformat] | Ujjwal Sharma, Younies Mahmoud | [:hourglass:][intl.durationformat-test262]  |  [:hourglass:][intl.durationformat-mdn] | [:hourglass:](https://bugzilla.mozilla.org/show_bug.cgi?id=1648139) | [:hourglass:][intl.durationformat-v8] | [:white_check_mark:](https://bugs.webkit.org/show_bug.cgi?id=214794) |:x:  | |
-
+| Proposal                                     | Champion                       | Tests                                      | MDN                                     | SM                                                                  | V8                                       | JSC                                                                         | Polyfills | Comments |
+| -------------------------------------------- | ------------------------------ | ------------------------------------------ | --------------------------------------- | ------------------------------------------------------------------- | ---------------------------------------- | --------------------------------------------------------------------------- | --------- | -------- |
+| [`Intl Locale Info`][localeinfo]             | Frank Tang                     | [:heavy_check_mark:][localeinfo-test262]   | [:heavy_check_mark:][localeinfo-mdn]    | [:white_check_mark:][localeinfo-sm]                                 | [:heavy_check_mark:][localeinfo-v8](m99) | [:heavy_check_mark:][localeinfo-jsc] (15.4)                                 | :x:       |          |
+| [`Intl.NumberFormat V3`][intl.numberfmt.v3]  | Shane Carr                     | [:heavy_check_mark:][nfv3-262]             | [:heavy_check_mark:][intl.numberfmt.v3] | [:heavy_check_mark:][nfv3-sm]                                       | [:heavy_check_mark:][nfv3-v8] (m106)     | [:heavy_check_mark:](https://bugs.webkit.org/show_bug.cgi?id=215438) (15.4) | :x:       |          |
+| [`Intl.DurationFormat`][intl.durationformat] | Ujjwal Sharma, Younies Mahmoud | [:hourglass:][intl.durationformat-test262] | [:hourglass:][intl.durationformat-mdn]  | [:hourglass:](https://bugzilla.mozilla.org/show_bug.cgi?id=1648139) | [:hourglass:][intl.durationformat-v8]    | [:white_check_mark:](https://bugs.webkit.org/show_bug.cgi?id=214794)        | :x:       |          |
 
 [intl.listformat]: https://github.com/tc39/proposal-intl-list-format
 [intl.relativetimeformat]: https://github.com/tc39/proposal-intl-relative-time
@@ -258,12 +256,12 @@ Legend:
 
 ### Stage 2
 
-*Note: Tests, MDN, SM, V8, and JSC are not required for Stage 2 proposals; however, they may be written as an early proof-of-concept.*
+_Note: Tests, MDN, SM, V8, and JSC are not required for Stage 2 proposals; however, they may be written as an early proof-of-concept._
 
-| Proposal                           | Champion       | Stage 3 Reviewers | Spec | Tests | MDN | SM | V8 | JSC | Comments |
-| ---------------------------------- | -------------- | ---------------- | ---- | ----- | --- | -- | -- | --- | -------- |
-|  |  || | | |  |  || |
-| [`eraDisplay option for Intl.DateTimeFormat`][eradisplay] | Louis-Aime | EAO and DLM|  ⌛ |  :x:|  :x:|  :x: | :x:|  :x:| |
+| Proposal                                                  | Champion   | Stage 3 Reviewers | Spec | Tests | MDN | SM  | V8  | JSC | Comments |
+| --------------------------------------------------------- | ---------- | ----------------- | ---- | ----- | --- | --- | --- | --- | -------- |
+|                                                           |            |                   |      |       |     |     |     |     |          |
+| [`eraDisplay option for Intl.DateTimeFormat`][eradisplay] | Louis-Aime | EAO and DLM       | ⌛   | :x:   | :x: | :x: | :x: | :x: |          |
 
 [intl.numberfmt.v3]: https://github.com/tc39/proposal-intl-numberformat-v3
 [intl.numberfmt.v3-mdn]: https://github.com/tc39/ecma402-mdn/issues/24
@@ -272,18 +270,16 @@ Legend:
 [intl.durationformat-mdn]: https://github.com/tc39/ecma402-mdn/issues/22
 [intl.durationformat-test262]: https://github.com/tc39/test262/issues/3305
 
-
 ### Stage 1
 
-| Proposal                           | Champion       | Spec | Comments |
-| ---------------------------------- | -------------- | ---- | -------- |
-| [`Smart Unit Preferences`][smartunit] | Younies Mahmoud | :x: |  |
-| [`Intl.LocaleMatcher`][localematcher] | Long Ho | :x: |  |
-| [`Intl.Segmenter v2`][segmenter-v2] | Frank Yung-fong Tang | [:heavy_check_mark:][segmenter-v2-spec] |  |
-| [`Intl.MessageFormat`][messageformat] | Eemeli Aro & Dan Minor| :x: |  |
-| [`Unit Conversion`][unitconversion] | Younies Mahmoud | :x: |  |
-| [`Intl.MessageFormat.parseResource`][messageformat] | Eemeli Aro| :x: |  |
-
+| Proposal                                            | Champion               | Spec                                    | Comments |
+| --------------------------------------------------- | ---------------------- | --------------------------------------- | -------- |
+| [`Smart Unit Preferences`][smartunit]               | Younies Mahmoud        | :x:                                     |          |
+| [`Intl.LocaleMatcher`][localematcher]               | Long Ho                | :x:                                     |          |
+| [`Intl.Segmenter v2`][segmenter-v2]                 | Frank Yung-fong Tang   | [:heavy_check_mark:][segmenter-v2-spec] |          |
+| [`Intl.MessageFormat`][messageformat]               | Eemeli Aro & Dan Minor | :x:                                     |          |
+| [`Unit Conversion`][unitconversion]                 | Younies Mahmoud        | :x:                                     |          |
+| [`Intl.MessageFormat.parseResource`][messageformat] | Eemeli Aro             | :x:                                     |          |
 
 [messageresource]: https://github.com/tc39/proposal-intl-message-resource
 [messageformat]: https://github.com/dminor/proposal-intl-messageformat
