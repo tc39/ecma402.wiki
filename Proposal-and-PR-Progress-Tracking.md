@@ -54,9 +54,10 @@ Legend:
 
 | PR | Title | TC39 | 402 | Tests | MDN | SM | V8 | JSC | Comments |
 |----|-------|------|-----|-------|-----|----|----|-----|----------|
-|#715|[Normative: Updates on fractionalSecondDigits in preparation for Temporal](https://github.com/tc39/ecma402/pull/715#top) |||||||| [Current Status](https://github.com/tc39/ecma402/pull/715#issuecomment-1343369191)|
+|#709| [Normative: Read date-time options only once when creating DateTimeFormat objects](https://github.com/tc39/ecma402/pull/709)|||||||
+|#715| [Normative: Updates on fractionalSecondDigits in preparation for Temporal](https://github.com/tc39/ecma402/pull/715#top) |||||||| [Current Status](https://github.com/tc39/ecma402/pull/715#issuecomment-1343369191)|
 |#729| [Normative: Correct Gregorian calendar BC(E) era to signed years less than 1 AD ](https://github.com/tc39/ecma402/pull/729)||:heavy_check_mark:||||||||
-|#733|[Normative: support fractionalSecondDigits to be 0](https://github.com/tc39/ecma402/pull/733)|||||||| [Current Status](https://github.com/tc39/ecma402/pull/733#issuecomment-1343368312)|
+|#733| [Normative: support fractionalSecondDigits to be 0](https://github.com/tc39/ecma402/pull/733)|||||||| [Current Status](https://github.com/tc39/ecma402/pull/733#issuecomment-1343368312)|
 
 [#175]: https://github.com/tc39/ecma402/pull/175
 [#175-tc39]: https://github.com/tc39/notes/blob/master/meetings/2019-10/october-1.md#ecma402-status-updates
