@@ -42,21 +42,21 @@ Legend:
 |#577| [Normative: Add Lower case mapping definition in 6.1](https://github.com/tc39/ecma402/pull/577) | [:heavy_check_mark:](#577-tg1) | [:heavy_check_mark:](#577-tg2) | :heavy_minus_sign: | :heavy_minus_sign: | :heavy_minus_sign: | :heavy_minus_sign: | :heavy_minus_sign: |
 |#571| [Normative: Add hourCycle to opt before passing to FormatMatcher](https://github.com/tc39/ecma402/pull/571) | [:heavy_check_mark:](#571-tc39) | [:heavy_check_mark:](#571-ecma402) | [:x:](#571-tests) | :heavy_minus_sign: | [:x:](#571-sm) | [:x:](#571-v8) | [:x:](#571-jsc) |
 |#572| [Normative: Fix spec bugs in numberformat.html caused by Unified NumberFormat](https://github.com/tc39/ecma402/pull/572) | [:heavy_check_mark:](#572-tc39) | [:heavy_check_mark:](#572-ecma402) | [:x:](#572-tests) | :heavy_minus_sign:  | [:x:](#572-sm) | [:heavy_check_mark:](#572-v8) | [:x:](#572-jsc) |
-|#614 | [Normative: Add new numbering system "tnsa"](https://github.com/tc39/ecma402/pull/614) |:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark: |:x:|:heavy_check_mark: (m103)|:heavy_check_mark:|
-|#622 | [Normative: add intl-displaynames-v2](https://github.com/tc39/ecma402/pull/622#)|:heavy_check_mark:|:heavy_check_mark:|:x:|:x:|:x:|:heavy_check_mark:(m95)|:heavy_check_mark:(15.4)|
-|#647 | [Normative: Disallow '_' for calendar , referring to UTS35](https://github.com/tc39/ecma402/pull/647#)|:heavy_check_mark:|:heavy_check_mark:|:x:|:x:|:x:|:heavy_check_mark:|:heavy_check_mark:|
-|#701 | [Normative: Remove order check in PartitionDateTimeRangePattern](https://github.com/tc39/ecma402/pull/701)|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:| || ||
-|#708 | [Normative: Add "microsecond" and "nanosecond" to IsSanctionedSingleUnitIdentifier ](https://github.com/tc39/ecma402/pull/708) |:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:| || ||
-                 
+|#614| [Normative: Add new numbering system "tnsa"](https://github.com/tc39/ecma402/pull/614) |:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark: |:x:|:heavy_check_mark: (m103)|:heavy_check_mark:|
+|#622| [Normative: add intl-displaynames-v2](https://github.com/tc39/ecma402/pull/622#)|:heavy_check_mark:|:heavy_check_mark:|:x:|:x:|:x:|:heavy_check_mark:(m95)|:heavy_check_mark:(15.4)|
+|#647| [Normative: Disallow '_' for calendar , referring to UTS35](https://github.com/tc39/ecma402/pull/647#)|:heavy_check_mark:|:heavy_check_mark:|:x:|:x:|:x:|:heavy_check_mark:|:heavy_check_mark:|
+|#701| [Normative: Remove order check in PartitionDateTimeRangePattern](https://github.com/tc39/ecma402/pull/701)|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:| || ||
+|#708| [Normative: Add "microsecond" and "nanosecond" to IsSanctionedSingleUnitIdentifier ](https://github.com/tc39/ecma402/pull/708) |:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:| || ||
+|#714| [Normative: Add new numbering systems "kawi" and "nagm"](https://github.com/tc39/ecma402/pull/714)|||||||
+|#724| [Normative: Canonicalise "GMT" to "UTC"](https://github.com/tc39/ecma402/pull/724)|||||||
 
 #### Open PRs
 
 | PR | Title | TC39 | 402 | Tests | MDN | SM | V8 | JSC | Comments |
 |----|-------|------|-----|-------|-----|----|----|-----|----------|
-|#733|[Normative: support fractionalSecondDigits to be 0](https://github.com/tc39/ecma402/pull/733)|||||||| [Current Status](https://github.com/tc39/ecma402/pull/733#issuecomment-1343368312)|
-|#729| [Normative: Correct Gregorian calendar BC(E) era to signed years less than 1 AD ](https://github.com/tc39/ecma402/pull/729)||:heavy_check_mark:||||||||
-|#724|[Normative: Canonicalise "GMT" to "UTC"](https://github.com/tc39/ecma402/pull/724)|||||||
 |#715|[Normative: Updates on fractionalSecondDigits in preparation for Temporal](https://github.com/tc39/ecma402/pull/715#top) |||||||| [Current Status](https://github.com/tc39/ecma402/pull/715#issuecomment-1343369191)|
+|#729| [Normative: Correct Gregorian calendar BC(E) era to signed years less than 1 AD ](https://github.com/tc39/ecma402/pull/729)||:heavy_check_mark:||||||||
+|#733|[Normative: support fractionalSecondDigits to be 0](https://github.com/tc39/ecma402/pull/733)|||||||| [Current Status](https://github.com/tc39/ecma402/pull/733#issuecomment-1343368312)|
 
 [#175]: https://github.com/tc39/ecma402/pull/175
 [#175-tc39]: https://github.com/tc39/notes/blob/master/meetings/2019-10/october-1.md#ecma402-status-updates
@@ -260,7 +260,7 @@ _Note: Tests, MDN, SM, V8, and JSC are not required for Stage 2 proposals; howev
 
 | Proposal                                                  | Champion   | Stage 3 Reviewers | Spec | Tests | MDN | SM  | V8  | JSC | Comments |
 | --------------------------------------------------------- | ---------- | ----------------- | ---- | ----- | --- | --- | --- | --- | -------- |
-| [`eraDisplay option for Intl.DateTimeFormat`][eradisplay] | Louis-Aime | EAO and DLM       | ⌛   | :x:   | :x: | :x: | :x: | :x: |          
+| [`eraDisplay option for Intl.DateTimeFormat`][eradisplay] | Louis-Aime | EAO and DLM       | ⌛   | :x:   | :x: | :x: | :x: | :x: |
 
 [intl.numberfmt.v3]: https://github.com/tc39/proposal-intl-numberformat-v3
 [intl.numberfmt.v3-mdn]: https://github.com/tc39/ecma402-mdn/issues/24
