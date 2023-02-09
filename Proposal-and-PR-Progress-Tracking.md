@@ -262,6 +262,8 @@ _Note: Tests, MDN, SM, V8, and JSC are not required for Stage 2 proposals; howev
 | Proposal                                                  | Champion   | Stage 3 Reviewers | Spec | Tests | MDN | SM  | V8  | JSC | Comments |
 | --------------------------------------------------------- | ---------- | ----------------- | ---- | ----- | --- | --- | --- | --- | -------- |
 | [`eraDisplay option for Intl.DateTimeFormat`][eradisplay] | Louis-Aime | EAO and DLM       | ⌛   | :x:   | :x: | :x: | :x: | :x: |
+| [`Intl Era and MonthCode Proposal`](https://github.com/FrankYFTang/proposal-intl-era-monthcode)  | Frank Yung-Fong Tang           |[:heavy_check_mark:](https://github.com/tc39/proposal-intl-era-monthcode/blob/main/spec.emu)                                    |          |
+
 
 [intl.numberfmt.v3]: https://github.com/tc39/proposal-intl-numberformat-v3
 [intl.numberfmt.v3-mdn]: https://github.com/tc39/ecma402-mdn/issues/24
@@ -280,7 +282,6 @@ _Note: Tests, MDN, SM, V8, and JSC are not required for Stage 2 proposals; howev
 | [`Intl.MessageFormat`][messageformat]               | Eemeli Aro & Dan Minor | :x:                                     |          |
 | [`Unit Conversion`][unitconversion]                 | Younies Mahmoud        | :x:                                     |          |
 | [`Intl.MessageFormat.parseResource`][messageformat] | Eemeli Aro             | :x:                                     |          |
-| [`Intl Era and MonthCode Proposal`](https://github.com/FrankYFTang/proposal-intl-era-monthcode)  | Frank Yung-Fong Tang           |[:heavy_check_mark:](https://github.com/tc39/proposal-intl-era-monthcode/blob/main/spec.emu)                                    |          |
 
 [messageresource]: https://github.com/tc39/proposal-intl-message-resource
 [messageformat]: https://github.com/dminor/proposal-intl-messageformat
