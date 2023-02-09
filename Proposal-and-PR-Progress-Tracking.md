@@ -49,15 +49,17 @@ Legend:
 |#708| [Normative: Add "microsecond" and "nanosecond" to IsSanctionedSingleUnitIdentifier ](https://github.com/tc39/ecma402/pull/708) |:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:| || ||
 |#714| [Normative: Add new numbering systems "kawi" and "nagm"](https://github.com/tc39/ecma402/pull/714)|||||||
 |#724| [Normative: Canonicalise "GMT" to "UTC"](https://github.com/tc39/ecma402/pull/724)|||||||
+|#729| [Normative: Correct Gregorian calendar BC(E) era to signed years less than 1 AD ](https://github.com/tc39/ecma402/pull/729)|:heavy_check_mark:|:heavy_check_mark:|[:heavy_check_mark:][#729-test]|||||||
+
+
+[#729-test]: https://github.com/tc39/test262/pull/3722
 
 #### Open PRs
 
 | PR | Title | TC39 | 402 | Tests | MDN | SM | V8 | JSC | Comments |
 |----|-------|------|-----|-------|-----|----|----|-----|----------|
 |#709| [Normative: Read date-time options only once when creating DateTimeFormat objects](https://github.com/tc39/ecma402/pull/709)|||||||
-|#715| [Normative: Updates on fractionalSecondDigits in preparation for Temporal](https://github.com/tc39/ecma402/pull/715#top) |||||||| [Current Status](https://github.com/tc39/ecma402/pull/715#issuecomment-1343369191)|
-|#729| [Normative: Correct Gregorian calendar BC(E) era to signed years less than 1 AD ](https://github.com/tc39/ecma402/pull/729)||:heavy_check_mark:||||||||
-|#733| [Normative: support fractionalSecondDigits to be 0](https://github.com/tc39/ecma402/pull/733)|||||||| [Current Status](https://github.com/tc39/ecma402/pull/733#issuecomment-1343368312)|
+
 
 [#175]: https://github.com/tc39/ecma402/pull/175
 [#175-tc39]: https://github.com/tc39/notes/blob/master/meetings/2019-10/october-1.md#ecma402-status-updates
