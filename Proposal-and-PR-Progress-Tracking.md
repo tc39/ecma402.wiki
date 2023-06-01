@@ -289,6 +289,7 @@ _Note: Tests, MDN, SM, V8, and JSC are not required for Stage 2 proposals; howev
 | [`Intl.MessageFormat`][messageformat]               | Eemeli Aro & Dan Minor | :x:                                     |          |
 | [`Unit Conversion`][unitconversion]                 | Younies Mahmoud        | :x:                                     |          |
 | [`Intl.MessageFormat.parseResource`][messageformat] | Eemeli Aro             | :x:                                     |          |
+| [Intl.ZonedDateTimeFormat][intl.zoneddatetimeformat]| Frank Yung-Fong Tang | [:heavy_check_mark:][intl.zoneddatetimeformat-spec]                                     |          |
 
 [messageresource]: https://github.com/tc39/proposal-intl-message-resource
 [messageformat]: https://github.com/dminor/proposal-intl-messageformat
@@ -298,3 +299,6 @@ _Note: Tests, MDN, SM, V8, and JSC are not required for Stage 2 proposals; howev
 [segmenter-v2]: https://github.com/FrankYFTang/proposal-intl-segmenter-v2
 [segmenter-v2-spec]: https://tc39-transfer.github.io/proposal-intl-segmenter-v2
 [unitconversion]: https://github.com/younies/unit-conversion-proposal
+[intl.zoneddatetimeformat]: https://github.com/FrankYFTang/intl-zoneddatetimeformat
+[intl.zoneddatetimeformat-spec]: https://frankyftang.github.io/intl-zoneddatetimeformat/
+
