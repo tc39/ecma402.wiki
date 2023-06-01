@@ -59,6 +59,11 @@ Legend:
 | PR | Title | TC39 | 402 | Tests | MDN | SM | V8 | JSC | Comments |
 |----|-------|------|-----|-------|-----|----|----|-----|----------|
 |#709| [Normative: Read date-time options only once when creating DateTimeFormat objects](https://github.com/tc39/ecma402/pull/709)|||||||
+|#758| [Normative: Change the hourCycle default logic](https://github.com/tc39/ecma402/pull/758)|||||||
+|#768| [Normative: Reorder NF resolved option "roundingPriority"](https://github.com/tc39/ecma402/pull/768)|||||||
+|#783| [Normative: Added support for sentence break suppressions to Intl.Segmenter](https://github.com/tc39/ecma402/pull/783)|||||||
+|#786| [Normative: raised maximum fractional digits from 20 to 100](https://github.com/tc39/ecma402/pull/786)|||||||
+|#788| [Normative: Allow UTC offset time zones](https://github.com/tc39/ecma402/pull/788)|||||||
 
 
 [#175]: https://github.com/tc39/ecma402/pull/175
