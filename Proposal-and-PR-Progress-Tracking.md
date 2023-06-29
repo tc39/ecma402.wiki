@@ -270,6 +270,7 @@ _Note: Tests, MDN, SM, V8, and JSC are not required for Stage 2 proposals; howev
 | --------------------------------------------------------- | ---------- | ----------------- | ---- | ----- | --- | --- | --- | --- | -------- |
 | [`eraDisplay option for Intl.DateTimeFormat`][eradisplay] | Louis-Aime | EAO and DLM       | ⌛   | :x:   | :x: | :x: | :x: | :x: |
 | [`Intl Era and MonthCode Proposal`](https://github.com/FrankYFTang/proposal-intl-era-monthcode)  | Frank Yung-Fong Tang           |[:heavy_check_mark:](https://github.com/tc39/proposal-intl-era-monthcode/blob/main/spec.emu)                                    |          |
+| [`Time Zone Canonicalization`](https://github.com/tc39/proposal-canonical-tz) | Justin Grant, Richard Gibson | PFC, DLM, JHD  | [:heavy_check_mark:](https://tc39.es/proposal-canonical-tz/#sec-canonical-tz-intl) | [:heavy_check_mark:](https://github.com/tc39/test262/pull/3837) | :x: | :x: | :x: | :x: | Asking for Stage 3 in July 2023 |
 
 
 [intl.numberfmt.v3]: https://github.com/tc39/proposal-intl-numberformat-v3
