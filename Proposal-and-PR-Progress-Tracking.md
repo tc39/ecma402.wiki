@@ -58,11 +58,11 @@ Legend:
 
 | PR | Title | TC39 | 402 | Tests | MDN | SM | V8 | JSC | Comments |
 |----|-------|------|-----|-------|-----|----|----|-----|----------|
-|#709| [Normative: Read date-time options only once when creating DateTimeFormat objects](https://github.com/tc39/ecma402/pull/709)|||||||
+|#709| [Normative: Read date-time options only once when creating DateTimeFormat objects](https://github.com/tc39/ecma402/pull/709)|:heavy_check_mark:||||||
 |#758| [Normative: Change the hourCycle default logic](https://github.com/tc39/ecma402/pull/758)|||||||
-|#768| [Normative: Reorder NF resolved option "roundingPriority"](https://github.com/tc39/ecma402/pull/768)|||||||
+|#768| [Normative: Reorder NF resolved option "roundingPriority"](https://github.com/tc39/ecma402/pull/768)|:heavy_check_mark:||||||
 |#783| [Normative: Added support for sentence break suppressions to Intl.Segmenter](https://github.com/tc39/ecma402/pull/783)|||||||
-|#786| [Normative: raised maximum fractional digits from 20 to 100](https://github.com/tc39/ecma402/pull/786)|||||||
+|#786| [Normative: raised maximum fractional digits from 20 to 100](https://github.com/tc39/ecma402/pull/786)|:heavy_check_mark:||[:heavy_check_mark:][#786-tests]||||
 |#788| [Normative: Allow UTC offset time zones](https://github.com/tc39/ecma402/pull/788)|||||||
 
 
@@ -198,6 +198,7 @@ Legend:
 [#647-ecma402]: https://github.com/tc39/ecma402/pull/647
 [#647-mdn]: http://TODO
 [#647-tests]: http://TODO
+[#786-tests]: https://github.com/tc39/test262/pull/3875
 
 ### Finished Proposals
 
