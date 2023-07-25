@@ -197,6 +197,7 @@ Legend:
 [#577-tests]: http://TODO
 [#614-mdn]: https://github.com/mdn/content/pull/17344
 [#614-ecma402]: https://github.com/tc39/ecma402/blob/master/meetings/notes-2022-01-13.md#normative-add-new-numbering-system-tnsa
+[#614-tc39]: https://github.com/tc39/notes/blob/main/meetings/2022-01/jan-24.md#ecma402-update
 [#614-tests]: https://github.com/tc39/test262/pull/3572
 [#622-ecma402]: https://github.com/tc39/ecma402/pull/647#issuecomment-1067698358
 [#622-mdn]: http://TODO
