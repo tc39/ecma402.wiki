@@ -55,7 +55,7 @@ Legend:
 |#708| [Normative: Add "microsecond" and "nanosecond" to IsSanctionedSingleUnitIdentifier ](https://github.com/tc39/ecma402/pull/708) | | |[:heavy_check_mark:](#708-tests)|:heavy_minus_sign:| || ||
 |#714| [Normative: Add new numbering systems "kawi" and "nagm"](https://github.com/tc39/ecma402/pull/714)|||[:heavy_check_mark:](#714-tests)||||
 |#724| [Normative: Canonicalise "GMT" to "UTC"](https://github.com/tc39/ecma402/pull/724)|||||||
-|#729| [Normative: Correct Gregorian calendar BC(E) era to signed years less than 1 AD ](https://github.com/tc39/ecma402/pull/729)| | |[:heavy_check_mark:][#729-test]|||||||
+|#729| [Normative: Correct Gregorian calendar BC(E) era to signed years less than 1 AD ](https://github.com/tc39/ecma402/pull/729)| | |[:heavy_check_mark:][#729-tests]|||||||
 
 
 
@@ -204,9 +204,9 @@ Legend:
 [#647-ecma402]: https://github.com/tc39/ecma402/pull/647
 [#647-mdn]: http://TODO
 [#647-tests]: http://TODO
-[#708-test]: https://github.com/tc39/test262/pull/3713
-[#714-test]: https://github.com/tc39/test262/pull/3883
-[#729-test]: https://github.com/tc39/test262/pull/3722
+[#708-tests]: https://github.com/tc39/test262/pull/3713
+[#714-tests]: https://github.com/tc39/test262/pull/3883
+[#729-tests]: https://github.com/tc39/test262/pull/3722
 [#786-tests]: https://github.com/tc39/test262/pull/3875
 13.md#normative-add-new-numbering-system-tnsa
 ### Finished Proposals
