@@ -34,6 +34,9 @@ Legend:
 |#487| [Normative: Define @@toStringTag for Intl namespace object][#487] | [:heavy_check_mark:][#487-tc39] | [:heavy_check_mark:][#487-ecma402] | [:heavy_check_mark:][#487-tests] |  [:heavy_check_mark:][#487-mdn] | [:heavy_check_mark:][#487-sm] (83) | [:heavy_check_mark:][#487-v8]  (m86) | :heavy_check_mark: (14) |
 |#471| [Normative: handle awkward rounding behavior][#471] | [:heavy_check_mark:][#471-tc39] | [:heavy_check_mark:][#471-ecma402] | [:heavy_check_mark:][#471-tests] | :heavy_minus_sign: | [:heavy_check_mark:][#471-sm] (85) | [:heavy_check_mark:][#471-v8] (m88) | [:heavy_check_mark:][#471-jsc] | |
 |#459| [Normative: Allow Collator to get collation from option][#459] | [:heavy_check_mark:][#459-tc39] | [:heavy_check_mark:][#459-ecma402] | [:heavy_check_mark:][#459-tests] | :heavy_check_mark: | [:heavy_check_mark:][#459-sm] (85) | [:heavy_check_mark:][#459-v8] (m86) | [:heavy_check_mark:][#459-jsc] | |
+
+| PR | Title | TC39 | 402 | Tests | MDN | SM | V8 | JSC |
+|----|-------|------|-----|-------|-----|----|----|-----|
 |#347| [Normative: Add fractionalSecondDigits option][#347] | [:heavy_check_mark:][#347-tc39] | [:heavy_check_mark:][#347-ecma402] | [:heavy_check_mark:][#347-tests] | [:heavy_check_mark:](https://github.com/tc39/ecma402-mdn/issues/5) | [:heavy_check_mark:][#347-sm] (84) | [:heavy_check_mark:][#347-v8] (m84) | [:heavy_check_mark:][#347-jsc] (14.1) | |
 |#346| [Normative: Add dayPeriod option][#346] | [:heavy_check_mark:][#346-tc39] | [:heavy_check_mark:][#346-ecma402] | [:heavy_check_mark:][#346-tests] | [:heavy_check_mark:](https://github.com/tc39/ecma402-mdn/issues/6) | [:heavy_check_mark:][#346-sm] (90) | [:heavy_check_mark:][#346-v8] (m92) | [:heavy_check_mark:][#346-jsc] (14.1) |
 |#500| [Normative: Use OrdinaryHasInstance in normative optional steps][#500] | [:heavy_check_mark: ][#500-tc39] | [:heavy_check_mark:][#500-ecma402] | [:heavy_check_mark:][#500-tests] | :heavy_minus_sign: | [:heavy_check_mark:][#500-sm] (87) | [:heavy_check_mark:][#500-v8] (m90) | :heavy_check_mark: |
@@ -42,17 +45,19 @@ Legend:
 |#577| [Normative: Add Lower case mapping definition in 6.1](https://github.com/tc39/ecma402/pull/577) | [:heavy_check_mark:](#577-tg1) | [:heavy_check_mark:](#577-tg2) | :heavy_minus_sign: | :heavy_minus_sign: | :heavy_minus_sign: | :heavy_minus_sign: | :heavy_minus_sign: |
 |#571| [Normative: Add hourCycle to opt before passing to FormatMatcher](https://github.com/tc39/ecma402/pull/571) | [:heavy_check_mark:](#571-tc39) | [:heavy_check_mark:](#571-ecma402) | [:x:](#571-tests) | :heavy_minus_sign: | [:x:](#571-sm) | [:x:](#571-v8) | [:x:](#571-jsc) |
 |#572| [Normative: Fix spec bugs in numberformat.html caused by Unified NumberFormat](https://github.com/tc39/ecma402/pull/572) | [:heavy_check_mark:](#572-tc39) | [:heavy_check_mark:](#572-ecma402) | [:x:](#572-tests) | :heavy_minus_sign:  | [:x:](#572-sm) | [:heavy_check_mark:](#572-v8) | [:x:](#572-jsc) |
-|#614| [Normative: Add new numbering system "tnsa"](https://github.com/tc39/ecma402/pull/614) |:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark: |:x:|:heavy_check_mark: (m103)|:heavy_check_mark:|
-|#622| [Normative: add intl-displaynames-v2](https://github.com/tc39/ecma402/pull/622#)|:heavy_check_mark:|:heavy_check_mark:|:x:|:x:|:x:|:heavy_check_mark:(m95)|:heavy_check_mark:(15.4)|
-|#647| [Normative: Disallow '_' for calendar , referring to UTS35](https://github.com/tc39/ecma402/pull/647#)|:heavy_check_mark:|:heavy_check_mark:|:x:|:x:|:x:|:heavy_check_mark:|:heavy_check_mark:|
-|#701| [Normative: Remove order check in PartitionDateTimeRangePattern](https://github.com/tc39/ecma402/pull/701)|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:| || ||
-|#708| [Normative: Add "microsecond" and "nanosecond" to IsSanctionedSingleUnitIdentifier ](https://github.com/tc39/ecma402/pull/708) |:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:| || ||
+|#614| [Normative: Add new numbering system "tnsa"](https://github.com/tc39/ecma402/pull/614) |:heavy_check_mark:|[:heavy_check_mark:](#614-ecma402)|:heavy_check_mark:|:heavy_check_mark: |:x:|:heavy_check_mark: (m103)|:heavy_check_mark:|
+|#622| [Normative: add intl-displaynames-v2](https://github.com/tc39/ecma402/pull/622#)| | |:x:|:x:|:x:|:heavy_check_mark:(m95)|:heavy_check_mark:(15.4)|
+
+| PR | Title | TC39 | 402 | Tests | MDN | SM | V8 | JSC |
+|----|-------|------|-----|-------|-----|----|----|-----|
+|#647| [Normative: Disallow '_' for calendar , referring to UTS35](https://github.com/tc39/ecma402/pull/647#)| | |:x:|:x:|:x:|:heavy_check_mark:|:heavy_check_mark:|
+|#701| [Normative: Remove order check in PartitionDateTimeRangePattern](https://github.com/tc39/ecma402/pull/701)| | |:heavy_check_mark:|:heavy_minus_sign:| || ||
+|#708| [Normative: Add "microsecond" and "nanosecond" to IsSanctionedSingleUnitIdentifier ](https://github.com/tc39/ecma402/pull/708) | | |:heavy_check_mark:|:heavy_minus_sign:| || ||
 |#714| [Normative: Add new numbering systems "kawi" and "nagm"](https://github.com/tc39/ecma402/pull/714)|||||||
 |#724| [Normative: Canonicalise "GMT" to "UTC"](https://github.com/tc39/ecma402/pull/724)|||||||
-|#729| [Normative: Correct Gregorian calendar BC(E) era to signed years less than 1 AD ](https://github.com/tc39/ecma402/pull/729)|:heavy_check_mark:|:heavy_check_mark:|[:heavy_check_mark:][#729-test]|||||||
+|#729| [Normative: Correct Gregorian calendar BC(E) era to signed years less than 1 AD ](https://github.com/tc39/ecma402/pull/729)| | |[:heavy_check_mark:][#729-test]|||||||
 
 
-[#729-test]: https://github.com/tc39/test262/pull/3722
 
 #### Open PRs
 
@@ -191,6 +196,7 @@ Legend:
 [#577-tg2]: https://github.com/tc39/ecma402/pull/577#issuecomment-854216625
 [#577-tests]: http://TODO
 [#614-mdn]: https://github.com/mdn/content/pull/17344
+[#614-ecma402]: https://github.com/tc39/ecma402/blob/master/meetings/notes-2022-01-13.md#normative-add-new-numbering-system-tnsa
 [#614-test262]: https://github.com/tc39/test262/pull/3572/files
 [#622-ecma402]: https://github.com/tc39/ecma402/pull/647#issuecomment-1067698358
 [#622-mdn]: http://TODO
@@ -198,8 +204,9 @@ Legend:
 [#647-ecma402]: https://github.com/tc39/ecma402/pull/647
 [#647-mdn]: http://TODO
 [#647-tests]: http://TODO
+[#729-test]: https://github.com/tc39/test262/pull/3722
 [#786-tests]: https://github.com/tc39/test262/pull/3875
-
+13.md#normative-add-new-numbering-system-tnsa
 ### Finished Proposals
 
 - [2020 Edition](https://github.com/tc39/ecma402/wiki/Finished-Proposals-&-Issues#2020-edition)
