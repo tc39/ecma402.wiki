@@ -64,7 +64,7 @@ Legend:
 | PR | Title | TC39 | 402 | Tests | MDN | SM | V8 | JSC | Comments |
 |----|-------|------|-----|-------|-----|----|----|-----|----------|
 |#709| [Normative: Read date-time options only once when creating DateTimeFormat objects](https://github.com/tc39/ecma402/pull/709)|:heavy_check_mark:|[:heavy_check_mark:][#709-ecma402]|[:heavy_check_mark:][#709-tests]||||
-|#758| [Normative: Change the hourCycle default logic](https://github.com/tc39/ecma402/pull/758)|||||||
+|#758| [Normative: Change the hourCycle default logic](https://github.com/tc39/ecma402/pull/758)||[:heavy_check_mark:][#758-ecma402]|||||
 |#768| [Normative: Reorder NF resolved option "roundingPriority"](https://github.com/tc39/ecma402/pull/768)|:heavy_check_mark:||||||
 |#783| [Normative: Added support for sentence break suppressions to Intl.Segmenter](https://github.com/tc39/ecma402/pull/783)|||||||
 |#786| [Normative: raised maximum fractional digits from 20 to 100](https://github.com/tc39/ecma402/pull/786)|:heavy_check_mark:||[:heavy_check_mark:][#786-tests]||||
@@ -220,6 +220,7 @@ Legend:
 [#729-tc39]: https://github.com/tc39/notes/blob/main/meetings/2023-01/jan-30.md#ecma402-status-updates
 [#729-ecma402]: https://github.com/tc39/ecma402/blob/master/meetings/notes-2022-12-08.md#normative-correct-gregorian-calendar-bce-era-to-signed-years-less-than-1-ad-729
 [#729-tests]: https://github.com/tc39/test262/pull/3722
+[#758-ecma402]: https://github.com/tc39/ecma402/blob/master/meetings/notes-2023-04-06.md#normative-change-the-hourcycle-default-logic-758
 [#786-tests]: https://github.com/tc39/test262/pull/3875
 13.md#normative-add-new-numbering-system-tnsa
 ### Finished Proposals
