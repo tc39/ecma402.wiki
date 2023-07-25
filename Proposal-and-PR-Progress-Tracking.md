@@ -63,7 +63,7 @@ Legend:
 
 | PR | Title | TC39 | 402 | Tests | MDN | SM | V8 | JSC | Comments |
 |----|-------|------|-----|-------|-----|----|----|-----|----------|
-|#709| [Normative: Read date-time options only once when creating DateTimeFormat objects](https://github.com/tc39/ecma402/pull/709)|:heavy_check_mark:||||||
+|#709| [Normative: Read date-time options only once when creating DateTimeFormat objects](https://github.com/tc39/ecma402/pull/709)|:heavy_check_mark:|[:heavy_check_mark:][#709-ecma402]|||||
 |#758| [Normative: Change the hourCycle default logic](https://github.com/tc39/ecma402/pull/758)|||||||
 |#768| [Normative: Reorder NF resolved option "roundingPriority"](https://github.com/tc39/ecma402/pull/768)|:heavy_check_mark:||||||
 |#783| [Normative: Added support for sentence break suppressions to Intl.Segmenter](https://github.com/tc39/ecma402/pull/783)|||||||
@@ -210,6 +210,7 @@ Legend:
 [#708-tc39]: https://github.com/tc39/notes/blob/main/meetings/2022-09/sep-13.md#ecma-402-status-update
 [#708-ecma402]: https://github.com/tc39/ecma402/blob/master/meetings/notes-2022-09-01.md#normative-add-microsecond-and-nanosecond-to-issanctionedsingleunitidentifier-708
 [#708-tests]: https://github.com/tc39/test262/pull/3713
+[#709-ecma402]: https://github.com/tc39/ecma402/blob/master/meetings/notes-2023-04-06.md#normative-read-date-time-options-only-once-when-creating-datetimeformat-objects-709
 [#714-tests]: https://github.com/tc39/test262/pull/3883
 [#714-tc39]: https://github.com/tc39/notes/blob/main/meetings/2022-11/nov-29.md#conclusiondecision
 [#714-ecma402]: https://github.com/tc39/ecma402/blob/master/meetings/notes-2022-11-03.md#normative-add-new-numbering-systems-kawi-and-nagm-714
