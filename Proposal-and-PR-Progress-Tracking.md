@@ -52,7 +52,7 @@ Legend:
 |----|-------|------|-----|-------|-----|----|----|-----|
 |#647| [Normative: Disallow '_' for calendar , referring to UTS35](https://github.com/tc39/ecma402/pull/647#)| | |:x:|:x:|:x:|:heavy_check_mark:|:heavy_check_mark:|
 |#701| [Normative: Remove order check in PartitionDateTimeRangePattern](https://github.com/tc39/ecma402/pull/701)| | |:heavy_check_mark:|:heavy_minus_sign:| || ||
-|#708| [Normative: Add "microsecond" and "nanosecond" to IsSanctionedSingleUnitIdentifier ](https://github.com/tc39/ecma402/pull/708) | | |[:heavy_check_mark:](#708-tests)|:heavy_minus_sign:| || ||
+|#708| [Normative: Add "microsecond" and "nanosecond" to IsSanctionedSingleUnitIdentifier ](https://github.com/tc39/ecma402/pull/708) | | |[:heavy_check_mark:][#708-tests]|:heavy_minus_sign:| || ||
 |#714| [Normative: Add new numbering systems "kawi" and "nagm"](https://github.com/tc39/ecma402/pull/714)|||[:heavy_check_mark:](#714-tests)||||
 |#724| [Normative: Canonicalise "GMT" to "UTC"](https://github.com/tc39/ecma402/pull/724)|||||||
 |#729| [Normative: Correct Gregorian calendar BC(E) era to signed years less than 1 AD ](https://github.com/tc39/ecma402/pull/729)| | |[:heavy_check_mark:][#729-tests]|||||||
@@ -197,7 +197,7 @@ Legend:
 [#577-tests]: http://TODO
 [#614-mdn]: https://github.com/mdn/content/pull/17344
 [#614-ecma402]: https://github.com/tc39/ecma402/blob/master/meetings/notes-2022-01-13.md#normative-add-new-numbering-system-tnsa
-[#614-test262]: https://github.com/tc39/test262/pull/3572/files
+[#614-tests]: https://github.com/tc39/test262/pull/3572
 [#622-ecma402]: https://github.com/tc39/ecma402/pull/647#issuecomment-1067698358
 [#622-mdn]: http://TODO
 [#622-tests]: http://TODO
