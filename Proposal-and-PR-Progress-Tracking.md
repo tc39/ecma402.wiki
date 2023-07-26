@@ -57,7 +57,7 @@ Legend:
 |#724| [Normative: Canonicalise "GMT" to "UTC"](https://github.com/tc39/ecma402/pull/724)|[:heavy_check_mark: ][#724-tc39]| [:heavy_check_mark:][#724-ecma402] ||||:heavy_check_mark:|
 |#729| [Normative: Correct Gregorian calendar BC(E) era to signed years less than 1 AD ](https://github.com/tc39/ecma402/pull/729)|[:heavy_check_mark: ][#729-tc39]| [:heavy_check_mark:][#729-ecma402] |[:heavy_check_mark:][#729-tests]|||:heavy_minus_sign:||
 |#768| [Normative: Reorder NF resolved option "roundingPriority"](https://github.com/tc39/ecma402/pull/768)|:heavy_check_mark:|[:heavy_check_mark:][#768-ecma402]||||[:heavy_check_mark:](#768-v8) (m117)||
-|#786| [Normative: raised maximum fractional digits from 20 to 100](https://github.com/tc39/ecma402/pull/786)|:heavy_check_mark:||[:heavy_check_mark:][#786-tests]|||[:heavy_check_mark:](#786-v8) (m117)||
+|#786| [Normative: raised maximum fractional digits from 20 to 100](https://github.com/tc39/ecma402/pull/786)|:heavy_check_mark:|[:heavy_check_mark:][#786-ecma402]|[:heavy_check_mark:][#786-tests]|||[:heavy_check_mark:](#786-v8) (m117)||
 
 
 
@@ -227,6 +227,8 @@ Legend:
 [#768-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=14169
 [#786-tests]: https://github.com/tc39/test262/pull/3875
 [#786-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=14170
+[#786-ecma402]: https://github.com/tc39/ecma402/blob/master/meetings/notes-2023-06-01.md#normative-raised-maximum-fractional-digits-from-20-to-100-786
+
 
 13.md#normative-add-new-numbering-system-tnsa
 ### Finished Proposals
