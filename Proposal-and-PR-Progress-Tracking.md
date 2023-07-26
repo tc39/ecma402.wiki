@@ -56,6 +56,8 @@ Legend:
 |#714| [Normative: Add new numbering systems "kawi" and "nagm"](https://github.com/tc39/ecma402/pull/714)|[:heavy_check_mark: ][#714-tc39]| [:heavy_check_mark:][#714-ecma402]|[:heavy_check_mark:][#714-tests]||||
 |#724| [Normative: Canonicalise "GMT" to "UTC"](https://github.com/tc39/ecma402/pull/724)|[:heavy_check_mark: ][#724-tc39]| [:heavy_check_mark:][#724-ecma402] |||||
 |#729| [Normative: Correct Gregorian calendar BC(E) era to signed years less than 1 AD ](https://github.com/tc39/ecma402/pull/729)|[:heavy_check_mark: ][#729-tc39]| [:heavy_check_mark:][#729-ecma402] |[:heavy_check_mark:][#729-tests]|||||||
+|#768| [Normative: Reorder NF resolved option "roundingPriority"](https://github.com/tc39/ecma402/pull/768)|:heavy_check_mark:|[:heavy_check_mark:][#768-ecma402]|||||
+|#786| [Normative: raised maximum fractional digits from 20 to 100](https://github.com/tc39/ecma402/pull/786)|:heavy_check_mark:||[:heavy_check_mark:][#786-tests]||||
 
 
 
@@ -65,9 +67,7 @@ Legend:
 |----|-------|------|-----|-------|-----|----|----|-----|----------|
 |#709| [Normative: Read date-time options only once when creating DateTimeFormat objects](https://github.com/tc39/ecma402/pull/709)|:heavy_check_mark:|[:heavy_check_mark:][#709-ecma402]|[:heavy_check_mark:][#709-tests]||||
 |#758| [Normative: Change the hourCycle default logic](https://github.com/tc39/ecma402/pull/758)||[:heavy_check_mark:][#758-ecma402]|||||
-|#768| [Normative: Reorder NF resolved option "roundingPriority"](https://github.com/tc39/ecma402/pull/768)|:heavy_check_mark:|[:heavy_check_mark:][#768-ecma402]|||||
 |#783| [Normative: Added support for sentence break suppressions to Intl.Segmenter](https://github.com/tc39/ecma402/pull/783)|||||||
-|#786| [Normative: raised maximum fractional digits from 20 to 100](https://github.com/tc39/ecma402/pull/786)|:heavy_check_mark:||[:heavy_check_mark:][#786-tests]||||
 |#788| [Normative: Allow UTC offset time zones](https://github.com/tc39/ecma402/pull/788)|||||||
 
 
