@@ -56,8 +56,8 @@ Legend:
 |#714| [Normative: Add new numbering systems "kawi" and "nagm"](https://github.com/tc39/ecma402/pull/714)|[:heavy_check_mark: ][#714-tc39]| [:heavy_check_mark:][#714-ecma402]|[:heavy_check_mark:][#714-tests]|||[:heavy_check_mark:](#714-v8) (m110)||
 |#724| [Normative: Canonicalise "GMT" to "UTC"](https://github.com/tc39/ecma402/pull/724)|[:heavy_check_mark: ][#724-tc39]| [:heavy_check_mark:][#724-ecma402] ||||:heavy_check_mark:|
 |#729| [Normative: Correct Gregorian calendar BC(E) era to signed years less than 1 AD ](https://github.com/tc39/ecma402/pull/729)|[:heavy_check_mark: ][#729-tc39]| [:heavy_check_mark:][#729-ecma402] |[:heavy_check_mark:][#729-tests]|||:heavy_minus_sign:||
-|#768| [Normative: Reorder NF resolved option "roundingPriority"](https://github.com/tc39/ecma402/pull/768)|:heavy_check_mark:|[:heavy_check_mark:][#768-ecma402]|||||
-|#786| [Normative: raised maximum fractional digits from 20 to 100](https://github.com/tc39/ecma402/pull/786)|:heavy_check_mark:||[:heavy_check_mark:][#786-tests]||||
+|#768| [Normative: Reorder NF resolved option "roundingPriority"](https://github.com/tc39/ecma402/pull/768)|:heavy_check_mark:|[:heavy_check_mark:][#768-ecma402]||||[:heavy_check_mark:](#768-v8) (m117)||
+|#786| [Normative: raised maximum fractional digits from 20 to 100](https://github.com/tc39/ecma402/pull/786)|:heavy_check_mark:||[:heavy_check_mark:][#786-tests]|||[:heavy_check_mark:](#786-v8) (m117)||
 
 
 
@@ -224,7 +224,10 @@ Legend:
 [#729-tests]: https://github.com/tc39/test262/pull/3722
 [#758-ecma402]: https://github.com/tc39/ecma402/blob/master/meetings/notes-2023-04-06.md#normative-change-the-hourcycle-default-logic-758
 [#768-ecma402]: https://github.com/tc39/ecma402/blob/master/meetings/notes-2023-06-29.md#normative-reorder-nf-resolved-option-roundingpriority
+[#768-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=14169
 [#786-tests]: https://github.com/tc39/test262/pull/3875
+[#786-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=14170
+
 13.md#normative-add-new-numbering-system-tnsa
 ### Finished Proposals
 
