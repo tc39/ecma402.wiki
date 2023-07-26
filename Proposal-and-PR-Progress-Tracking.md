@@ -51,11 +51,11 @@ Legend:
 | PR | Title | TC39 | 402 | Tests | MDN | SM | V8 | JSC |
 |----|-------|------|-----|-------|-----|----|----|-----|
 |#647| [Normative: Disallow '_' for calendar , referring to UTS35](https://github.com/tc39/ecma402/pull/647#)| | |:x:|:x:|:x:|:heavy_check_mark:|:heavy_check_mark:|
-|#701| [Normative: Remove order check in PartitionDateTimeRangePattern](https://github.com/tc39/ecma402/pull/701)|[:heavy_check_mark: ][#701-tc39]| [:heavy_check_mark:][#701-ecma402] |:heavy_check_mark:|:heavy_minus_sign:| || ||
+|#701| [Normative: Remove order check in PartitionDateTimeRangePattern](https://github.com/tc39/ecma402/pull/701)|[:heavy_check_mark: ][#701-tc39]| [:heavy_check_mark:][#701-ecma402] |:heavy_check_mark:|:heavy_minus_sign:| | :heavy_check_mark: ||
 |#708| [Normative: Add "microsecond" and "nanosecond" to IsSanctionedSingleUnitIdentifier ](https://github.com/tc39/ecma402/pull/708) |[:heavy_check_mark: ][#708-tc39]| [:heavy_check_mark:][#708-ecma402]|[:heavy_check_mark:][#708-tests]|:heavy_minus_sign:| | [:heavy_check_mark:](#708-v8) (m107)||
 |#714| [Normative: Add new numbering systems "kawi" and "nagm"](https://github.com/tc39/ecma402/pull/714)|[:heavy_check_mark: ][#714-tc39]| [:heavy_check_mark:][#714-ecma402]|[:heavy_check_mark:][#714-tests]|||[:heavy_check_mark:](#714-v8) (m110)||
-|#724| [Normative: Canonicalise "GMT" to "UTC"](https://github.com/tc39/ecma402/pull/724)|[:heavy_check_mark: ][#724-tc39]| [:heavy_check_mark:][#724-ecma402] |||||
-|#729| [Normative: Correct Gregorian calendar BC(E) era to signed years less than 1 AD ](https://github.com/tc39/ecma402/pull/729)|[:heavy_check_mark: ][#729-tc39]| [:heavy_check_mark:][#729-ecma402] |[:heavy_check_mark:][#729-tests]|||||||
+|#724| [Normative: Canonicalise "GMT" to "UTC"](https://github.com/tc39/ecma402/pull/724)|[:heavy_check_mark: ][#724-tc39]| [:heavy_check_mark:][#724-ecma402] ||||:heavy_check_mark:|
+|#729| [Normative: Correct Gregorian calendar BC(E) era to signed years less than 1 AD ](https://github.com/tc39/ecma402/pull/729)|[:heavy_check_mark: ][#729-tc39]| [:heavy_check_mark:][#729-ecma402] |[:heavy_check_mark:][#729-tests]|||:heavy_minus_sign:||
 |#768| [Normative: Reorder NF resolved option "roundingPriority"](https://github.com/tc39/ecma402/pull/768)|:heavy_check_mark:|[:heavy_check_mark:][#768-ecma402]|||||
 |#786| [Normative: raised maximum fractional digits from 20 to 100](https://github.com/tc39/ecma402/pull/786)|:heavy_check_mark:||[:heavy_check_mark:][#786-tests]||||
 
