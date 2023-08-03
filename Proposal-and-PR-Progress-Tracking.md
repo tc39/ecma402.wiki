@@ -58,14 +58,13 @@ Legend:
 |#729| [Normative: Correct Gregorian calendar BC(E) era to signed years less than 1 AD ](https://github.com/tc39/ecma402/pull/729)|[:heavy_check_mark: ][#729-tc39]| [:heavy_check_mark:][#729-ecma402] |[:heavy_check_mark:][#729-tests]|||:heavy_minus_sign:||
 |#768| [Normative: Reorder NF resolved option "roundingPriority"](https://github.com/tc39/ecma402/pull/768)|:heavy_check_mark:|[:heavy_check_mark:][#768-ecma402]||||[:heavy_check_mark:](#768-v8) (m117)||
 |#786| [Normative: raised maximum fractional digits from 20 to 100](https://github.com/tc39/ecma402/pull/786)|:heavy_check_mark:|[:heavy_check_mark:][#786-ecma402]|[:heavy_check_mark:][#786-tests]|||[:heavy_check_mark:](#786-v8) (m117)||
-
+|#709| [Normative: Read date-time options only once when creating DateTimeFormat objects](https://github.com/tc39/ecma402/pull/709)|:heavy_check_mark:|[:heavy_check_mark:][#709-ecma402]|[:heavy_check_mark:][#709-tests]|||[:heavy_check_mark:](#709-v8) (m117)|
 
 
 #### Open PRs
 
 | PR | Title | TC39 | 402 | Tests | MDN | SM | V8 | JSC | Comments |
 |----|-------|------|-----|-------|-----|----|----|-----|----------|
-|#709| [Normative: Read date-time options only once when creating DateTimeFormat objects](https://github.com/tc39/ecma402/pull/709)|:heavy_check_mark:|[:heavy_check_mark:][#709-ecma402]|[:heavy_check_mark:][#709-tests]||||
 |#758| [Normative: Change the hourCycle default logic](https://github.com/tc39/ecma402/pull/758)||[:heavy_check_mark:][#758-ecma402]|||||
 |#783| [Normative: Added support for sentence break suppressions to Intl.Segmenter](https://github.com/tc39/ecma402/pull/783)|||||||
 |#788| [Normative: Allow UTC offset time zones](https://github.com/tc39/ecma402/pull/788)|||||||
@@ -212,6 +211,7 @@ Legend:
 [#708-tests]: https://github.com/tc39/test262/pull/3713
 [#708-v8]: https://bugs.chromium.org/p/chromium/issues/detail?id=1355737
 [#709-ecma402]: https://github.com/tc39/ecma402/blob/master/meetings/notes-2023-04-06.md#normative-read-date-time-options-only-once-when-creating-datetimeformat-objects-709
+[#709-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=13908
 [#709-tests]: https://github.com/tc39/test262/pull/3768
 [#714-tests]: https://github.com/tc39/test262/pull/3883
 [#714-tc39]: https://github.com/tc39/notes/blob/main/meetings/2022-11/nov-29.md#conclusiondecision
