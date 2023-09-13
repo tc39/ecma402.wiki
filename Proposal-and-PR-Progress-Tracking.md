@@ -68,6 +68,7 @@ Legend:
 |#758| [Normative: Change the hourCycle default logic](https://github.com/tc39/ecma402/pull/758)||[:heavy_check_mark:][#758-ecma402]|||||
 |#783| [Normative: Added support for sentence break suppressions to Intl.Segmenter](https://github.com/tc39/ecma402/pull/783)|||||||
 |#788| [Normative: Allow UTC offset time zones](https://github.com/tc39/ecma402/pull/788)|||||||
+|#833| [Normative: Allow locale based ignorePunctuation default](https://github.com/tc39/ecma402/pull/833)|||||||
 
 
 [#175]: https://github.com/tc39/ecma402/pull/175
@@ -230,7 +231,6 @@ Legend:
 [#786-ecma402]: https://github.com/tc39/ecma402/blob/master/meetings/notes-2023-06-01.md#normative-raised-maximum-fractional-digits-from-20-to-100-786
 
 
-13.md#normative-add-new-numbering-system-tnsa
 ### Finished Proposals
 
 - [2020 Edition](https://github.com/tc39/ecma402/wiki/Finished-Proposals-&-Issues#2020-edition)
