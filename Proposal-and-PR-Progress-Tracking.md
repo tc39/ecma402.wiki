@@ -69,7 +69,7 @@ Legend:
 |#783| [Normative: Added support for sentence break suppressions to Intl.Segmenter](https://github.com/tc39/ecma402/pull/783)|||||||
 |#788| [Normative: Allow UTC offset time zones](https://github.com/tc39/ecma402/pull/788)||[:heavy_check_mark:][#788-ecma402]|[:heavy_check_mark:][#788-tests]||||
 |#811| [Normative: Fix order of rounding* option reads and resolvedOptions()](https://github.com/tc39/ecma402/pull/811)||[:heavy_check_mark:][#811-ecma402]|[:heavy_check_mark:][#811-tests]||||
-|#833| [Normative: Allow locale based ignorePunctuation default](https://github.com/tc39/ecma402/pull/833)||[:heavy_check_mark:][#833-tests]|||||
+|#833| [Normative: Allow locale based ignorePunctuation default](https://github.com/tc39/ecma402/pull/833)||[:heavy_check_mark:][#833-tests]||||:heavy_check_mark:||
 
 
 [#175]: https://github.com/tc39/ecma402/pull/175
