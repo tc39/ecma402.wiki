@@ -65,7 +65,7 @@ Legend:
 
 | PR | Title | TC39 | 402 | Tests | MDN | SM | V8 | JSC | Comments |
 |----|-------|------|-----|-------|-----|----|----|-----|----------|
-|#758| [Normative: Change the hourCycle default logic](https://github.com/tc39/ecma402/pull/758)||[:heavy_check_mark:][#758-ecma402]|||||
+|#758| [Normative: Change the hourCycle default logic](https://github.com/tc39/ecma402/pull/758)|:heavy_check_mark:|[:heavy_check_mark:][#758-ecma402]|[:heavy_check_mark:][#758-tests]||||
 |#783| [Normative: Added support for sentence break suppressions to Intl.Segmenter](https://github.com/tc39/ecma402/pull/783)|||||||
 |#788| [Normative: Allow UTC offset time zones](https://github.com/tc39/ecma402/pull/788)||[:heavy_check_mark:][#788-ecma402]|[:heavy_check_mark:][#788-tests]||||
 |#811| [Normative: Fix order of rounding* option reads and resolvedOptions()](https://github.com/tc39/ecma402/pull/811)||[:heavy_check_mark:][#811-ecma402]|[:heavy_check_mark:][#811-tests]||||
@@ -225,6 +225,7 @@ Legend:
 [#729-ecma402]: https://github.com/tc39/ecma402/blob/master/meetings/notes-2022-12-08.md#normative-correct-gregorian-calendar-bce-era-to-signed-years-less-than-1-ad-729
 [#729-tests]: https://github.com/tc39/test262/pull/3722
 [#758-ecma402]: https://github.com/tc39/ecma402/blob/master/meetings/notes-2023-04-06.md#normative-change-the-hourcycle-default-logic-758
+[#758-tests]: https://github.com/tc39/test262/pull/3885
 [#768-ecma402]: https://github.com/tc39/ecma402/blob/master/meetings/notes-2023-06-29.md#normative-reorder-nf-resolved-option-roundingpriority
 [#768-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=14169
 [#786-tests]: https://github.com/tc39/test262/pull/3875
