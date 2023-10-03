@@ -61,13 +61,15 @@ Legend:
 |#709| [Normative: Read date-time options only once when creating DateTimeFormat objects](https://github.com/tc39/ecma402/pull/709)|:heavy_check_mark:|[:heavy_check_mark:][#709-ecma402]|[:heavy_check_mark:][#709-tests]|||[:heavy_check_mark:](#709-v8) (m117)|
 |#758| [Normative: Change the hourCycle default logic](https://github.com/tc39/ecma402/pull/758)|:heavy_check_mark:|[:heavy_check_mark:][#758-ecma402]|[:heavy_check_mark:][#758-tests]||||
 
+| PR | Title | TC39 | 402 | Tests | MDN | SM | V8 | JSC |
+|----|-------|------|-----|-------|-----|----|----|-----|
+|#788| [Normative: Allow UTC offset time zones](https://github.com/tc39/ecma402/pull/788)|:heavy_check_mark:|[:heavy_check_mark:][#788-ecma402]|[:heavy_check_mark:][#788-tests]||||
 
 #### Open PRs
 
 | PR | Title | TC39 | 402 | Tests | MDN | SM | V8 | JSC | Comments |
 |----|-------|------|-----|-------|-----|----|----|-----|----------|
 |#783| [Normative: Added support for sentence break suppressions to Intl.Segmenter](https://github.com/tc39/ecma402/pull/783)|||||||
-|#788| [Normative: Allow UTC offset time zones](https://github.com/tc39/ecma402/pull/788)||[:heavy_check_mark:][#788-ecma402]|[:heavy_check_mark:][#788-tests]||||
 |#811| [Normative: Fix order of rounding* option reads and resolvedOptions()](https://github.com/tc39/ecma402/pull/811)||[:heavy_check_mark:][#811-ecma402]|[:heavy_check_mark:][#811-tests]||||
 |#833| [Normative: Allow locale based ignorePunctuation default](https://github.com/tc39/ecma402/pull/833)||[:heavy_check_mark:][#833-tests]||||:heavy_check_mark:||
 
