@@ -66,6 +66,7 @@ Legend:
 |#788| [Normative: Allow UTC offset time zones](https://github.com/tc39/ecma402/pull/788)|:heavy_check_mark:|[:heavy_check_mark:][#788-ecma402]|[:heavy_check_mark:][#788-tests]|||[:hourglass:][#788-v8]|
 |#811| [Normative: Fix order of rounding* option reads and resolvedOptions()](https://github.com/tc39/ecma402/pull/811)|:heavy_check_mark:|[:heavy_check_mark:][#811-ecma402]|[:heavy_check_mark:][#811-tests]|||[:hourglass:][#811-v8]|
 |#833| [Normative: Allow locale based ignorePunctuation default](https://github.com/tc39/ecma402/pull/833)|||[:heavy_check_mark:][#833-tests]|||[:hourglass:][#833-v8]|:heavy_check_mark:||
+|#846| [Normative: Normative: Canonicalize value of extension in ApplyUnicodeExtensionToTag](https://github.com/tc39/ecma402/pull/846)|||||||
 
 #### Open PRs
 
