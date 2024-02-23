@@ -65,8 +65,8 @@ Legend:
 |----|-------|------|-----|-------|-----|----|----|-----|
 |#788| [Normative: Allow UTC offset time zones](https://github.com/tc39/ecma402/pull/788)|:heavy_check_mark:|[:heavy_check_mark:][#788-ecma402]|[:heavy_check_mark:][#788-tests]|||[:hourglass:][#788-v8]|
 |#811| [Normative: Fix order of rounding* option reads and resolvedOptions()](https://github.com/tc39/ecma402/pull/811)|:heavy_check_mark:|[:heavy_check_mark:][#811-ecma402]|[:heavy_check_mark:][#811-tests]|||[:hourglass:][#811-v8]|
-|#833| [Normative: Allow locale based ignorePunctuation default](https://github.com/tc39/ecma402/pull/833)|||[:heavy_check_mark:][#833-tests]|||[:hourglass:][#833-v8]|:heavy_check_mark:||
-|#846| [Normative: Normative: Canonicalize value of extension in ApplyUnicodeExtensionToTag](https://github.com/tc39/ecma402/pull/846)|||||||
+|#833| [Normative: Allow locale based ignorePunctuation default](https://github.com/tc39/ecma402/pull/833)|:heavy_check_mark:|[:heavy_check_mark:][#833-ecma402]|[:heavy_check_mark:][#833-tests]|||[:hourglass:][#833-v8]|:heavy_check_mark:||
+|#846| [Normative: Normative: Canonicalize value of extension in ApplyUnicodeExtensionToTag](https://github.com/tc39/ecma402/pull/846)|:heavy_check_mark:|[:heavy_check_mark:][#846-ecma402]|||||
 
 #### Open PRs
 
@@ -243,6 +243,8 @@ Legend:
 [#811-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=14308
 [#833-tests]: https://github.com/tc39/test262/pull/3922
 [#833-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=13204
+[833-ecma402]: https://github.com/tc39/ecma402/blob/master/meetings/notes-2023-12-14.md#normative-allow-locale-based-ignorepunctuation-default-833
+[846-ecma402]: https://github.com/tc39/ecma402/blob/main/meetings/notes-2024-01-18.md#normative-canonicalize-value-of-extension-in-applyunicodeextensiontotag-846
 
 ### Finished Proposals
 
