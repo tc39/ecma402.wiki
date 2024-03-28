@@ -73,6 +73,7 @@ Legend:
 | PR | Title | TC39 | 402 | Tests | MDN | SM | V8 | JSC | Comments |
 |----|-------|------|-----|-------|-----|----|----|-----|----------|
 |#783| [Normative: Added support for sentence break suppressions to Intl.Segmenter](https://github.com/tc39/ecma402/pull/783)|||||||
+|#839| [Normative: Allow users to specify rounding based on cash denominations in common use](https://github.com/tc39/ecma402/pull/839)|||||||
 
 
 
@@ -351,4 +352,3 @@ _Note: Tests, MDN, SM, V8, and JSC are not required for Stage 2 proposals; howev
 [unitconversion]: https://github.com/younies/unit-conversion-proposal
 [intl.zoneddatetimeformat]: https://github.com/FrankYFTang/intl-zoneddatetimeformat
 [intl.zoneddatetimeformat-spec]: https://frankyftang.github.io/intl-zoneddatetimeformat/
-
