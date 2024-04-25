@@ -52,7 +52,7 @@ Legend:
 |----|-------|------|-----|-------|-----|----|----|-----|
 |#647| [Normative: Disallow '_' for calendar , referring to UTS35](https://github.com/tc39/ecma402/pull/647#)| | |:x:|:x:|:x:|:heavy_check_mark:|:heavy_check_mark:|
 |#701| [Normative: Remove order check in PartitionDateTimeRangePattern](https://github.com/tc39/ecma402/pull/701)|[:heavy_check_mark:][#701-tc39]| [:heavy_check_mark:][#701-ecma402] |:heavy_check_mark:|:heavy_minus_sign:| | :heavy_check_mark: ||
-|#708| [Normative: Add "microsecond" and "nanosecond" to IsSanctionedSingleUnitIdentifier ](https://github.com/tc39/ecma402/pull/708) |[:heavy_check_mark: ][#708-tc39]| [:heavy_check_mark:][#708-ecma402]|[:heavy_check_mark:][#708-tests]|:heavy_minus_sign:| | [:heavy_check_mark:][#708-v8] (m107)||
+|#708| [Normative: Add "microsecond" and "nanosecond" to IsSanctionedSingleUnitIdentifier ](https://github.com/tc39/ecma402/pull/708) |[:heavy_check_mark: ][#708-tc39]| [:heavy_check_mark:][#708-ecma402]|[:heavy_check_mark:][#708-tests]|:heavy_minus_sign:| | [:heavy_check_mark:][#708-v8] (m107)|[:heavy_check_mark:][#708-jsc]|
 |#714| [Normative: Add new numbering systems "kawi" and "nagm"](https://github.com/tc39/ecma402/pull/714)|[:heavy_check_mark: ][#714-tc39]| [:heavy_check_mark:][#714-ecma402]|[:heavy_check_mark:][#714-tests]|||[:heavy_check_mark:][#714-v8] (m110)|:heavy_check_mark:|
 |#724| [Normative: Canonicalise "GMT" to "UTC"](https://github.com/tc39/ecma402/pull/724)|[:heavy_check_mark:][#724-tc39]| [:heavy_check_mark:][#724-ecma402] ||||:heavy_check_mark:|
 |#729| [Normative: Correct Gregorian calendar BC(E) era to signed years less than 1 AD ](https://github.com/tc39/ecma402/pull/729)|[:heavy_check_mark: ][#729-tc39]| [:heavy_check_mark:][#729-ecma402] |[:heavy_check_mark:][#729-tests]|||:heavy_minus_sign:||
@@ -219,6 +219,7 @@ Legend:
 [#708-ecma402]: https://github.com/tc39/ecma402/blob/master/meetings/notes-2022-09-01.md#normative-add-microsecond-and-nanosecond-to-issanctionedsingleunitidentifier-708
 [#708-tests]: https://github.com/tc39/test262/pull/3713
 [#708-v8]: https://bugs.chromium.org/p/chromium/issues/detail?id=1355737
+[#708-jsc]: https://commits.webkit.org/254791@main
 [#709-ecma402]: https://github.com/tc39/ecma402/blob/master/meetings/notes-2023-04-06.md#normative-read-date-time-options-only-once-when-creating-datetimeformat-objects-709
 [#709-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=13908
 [#709-jsc]: https://commits.webkit.org/266879@main
