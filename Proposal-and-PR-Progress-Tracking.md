@@ -53,7 +53,7 @@ Legend:
 |#647| [Normative: Disallow '_' for calendar , referring to UTS35](https://github.com/tc39/ecma402/pull/647#)| | |:x:|:x:|:x:|:heavy_check_mark:|:heavy_check_mark:|
 |#701| [Normative: Remove order check in PartitionDateTimeRangePattern](https://github.com/tc39/ecma402/pull/701)|[:heavy_check_mark:][#701-tc39]| [:heavy_check_mark:][#701-ecma402] |:heavy_check_mark:|:heavy_minus_sign:| | :heavy_check_mark: | :heavy_check_mark: |
 |#708| [Normative: Add "microsecond" and "nanosecond" to IsSanctionedSingleUnitIdentifier ](https://github.com/tc39/ecma402/pull/708) |[:heavy_check_mark: ][#708-tc39]| [:heavy_check_mark:][#708-ecma402]|[:heavy_check_mark:][#708-tests]|:heavy_minus_sign:| | [:heavy_check_mark:][#708-v8] (m107)|[:heavy_check_mark:][#708-jsc]|
-|#714| [Normative: Add new numbering systems "kawi" and "nagm"](https://github.com/tc39/ecma402/pull/714)|[:heavy_check_mark: ][#714-tc39]| [:heavy_check_mark:][#714-ecma402]|[:heavy_check_mark:][#714-tests]|||[:heavy_check_mark:][#714-v8] (m110)|:heavy_check_mark:|
+|#714| [Normative: Add new numbering systems "kawi" and "nagm"](https://github.com/tc39/ecma402/pull/714)|[:heavy_check_mark: ][#714-tc39]| [:heavy_check_mark:][#714-ecma402]|[:heavy_check_mark:][#714-tests]|:heavy_minus_sign:||[:heavy_check_mark:][#714-v8] (m110)|:heavy_check_mark:|
 |#724| [Normative: Canonicalise "GMT" to "UTC"](https://github.com/tc39/ecma402/pull/724)|[:heavy_check_mark:][#724-tc39]| [:heavy_check_mark:][#724-ecma402] ||||:heavy_check_mark:| :heavy_check_mark: |
 |#729| [Normative: Correct Gregorian calendar BC(E) era to signed years less than 1 AD ](https://github.com/tc39/ecma402/pull/729)|[:heavy_check_mark: ][#729-tc39]| [:heavy_check_mark:][#729-ecma402] |[:heavy_check_mark:][#729-tests]|||:heavy_minus_sign:||
 |#768| [Normative: Reorder NF resolved option "roundingPriority"](https://github.com/tc39/ecma402/pull/768)|:heavy_check_mark:|[:heavy_check_mark:][#768-ecma402]||||[:heavy_check_mark:][#768-v8] (m117)|[:heavy_check_mark:][#768-jsc]|
@@ -66,7 +66,7 @@ Legend:
 |#788| [Normative: Allow UTC offset time zones](https://github.com/tc39/ecma402/pull/788)|:heavy_check_mark:|[:heavy_check_mark:][#788-ecma402]|[:heavy_check_mark:][#788-tests]|||[:heavy_check_mark:][#788-v8] (m120)|
 |#811| [Normative: Fix order of rounding* option reads and resolvedOptions()](https://github.com/tc39/ecma402/pull/811)|:heavy_check_mark:|[:heavy_check_mark:][#811-ecma402]|[:heavy_check_mark:][#811-tests]|||[:heavy_check_mark:][#811-v8] (m120)| [:heavy_check_mark:][#811-jsc] |
 |#833| [Normative: Allow locale based ignorePunctuation default](https://github.com/tc39/ecma402/pull/833)|:heavy_check_mark:|[:heavy_check_mark:](#833-ecma402)|[:heavy_check_mark:][#833-tests]|||[:heavy_check_mark:][#833-v8] (m119)|:heavy_check_mark:||
-|#846| [Normative: Normative: Canonicalize value of extension in ApplyUnicodeExtensionToTag](https://github.com/tc39/ecma402/pull/846)|:heavy_check_mark:|[:heavy_check_mark:](#846-ecma402)|[:heavy_check_mark:][#846-tests]|||:heavy_check_mark:||
+|#846| [Normative: Normative: Canonicalize value of extension in ApplyUnicodeExtensionToTag](https://github.com/tc39/ecma402/pull/846)|:heavy_check_mark:|[:heavy_check_mark:](#846-ecma402)|[:heavy_check_mark:][#846-tests]|[:heavy_check_mark:0||:heavy_check_mark:||
 
 #### Open PRs
 
