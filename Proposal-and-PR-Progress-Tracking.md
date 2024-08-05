@@ -41,32 +41,32 @@ Legend:
 |#346| [Normative: Add dayPeriod option][#346] | [:heavy_check_mark:][#346-tc39] | [:heavy_check_mark:][#346-ecma402] | [:heavy_check_mark:][#346-tests] | [:heavy_check_mark:](https://github.com/tc39/ecma402-mdn/issues/6) | [:heavy_check_mark:][#346-sm] (90) | [:heavy_check_mark:][#346-v8] (m92) | [:heavy_check_mark:][#346-jsc] (14.1) |
 |#500| [Normative: Use OrdinaryHasInstance in normative optional steps][#500] | [:heavy_check_mark: ][#500-tc39] | [:heavy_check_mark:][#500-ecma402] | [:heavy_check_mark:][#500-tests] | :heavy_minus_sign: | [:heavy_check_mark:][#500-sm] (87) | [:heavy_check_mark:][#500-v8] (m90) | :heavy_check_mark: |
 |#429| [Normative: Do not allow duplicate variants within the `tlang` component of a `transformed_extensions`][#429] | [:heavy_check_mark: ][#429-tc39] | [:heavy_check_mark:][#429-ecma402] | [:heavy_check_mark:][#429-tests] | [:heavy_check_mark:][#429-mdn] | [:heavy_check_mark:][#429-sm] (83) | [:heavy_check_mark:][#429-v8] (m89) | [:heavy_check_mark:][#429-jsc] (14.1) |
-|#573| [Normative: Fix TimeZoneName issue in FormatDateTimePattern](https://github.com/tc39/ecma402/pull/573) | [:heavy_check_mark:](#573-tc39) | [:heavy_check_mark:](#573-ecma402) | :heavy_check_mark:| :heavy_minus_sign: | [:x:](#573-sm) | [:heavy_check_mark:][#573-v8] | [:x:](#573-jsc) |
+|#573| [Normative: Fix TimeZoneName issue in FormatDateTimePattern](https://github.com/tc39/ecma402/pull/573) | [:heavy_check_mark:](#573-tc39) | [:heavy_check_mark:](#573-ecma402) | :heavy_check_mark:| :heavy_minus_sign: | [:heavy_check_mark:](#573-sm) | [:heavy_check_mark:][#573-v8] | [:x:](#573-jsc) |
 |#577| [Normative: Add Lower case mapping definition in 6.1](https://github.com/tc39/ecma402/pull/577) | [:heavy_check_mark:](#577-tg1) | [:heavy_check_mark:](#577-tg2) | :heavy_minus_sign: | :heavy_minus_sign: | :heavy_minus_sign: | :heavy_minus_sign: | :heavy_minus_sign: |
-|#571| [Normative: Add hourCycle to opt before passing to FormatMatcher](https://github.com/tc39/ecma402/pull/571) | [:heavy_check_mark:](#571-tc39) | [:heavy_check_mark:](#571-ecma402) | [:x:](#571-tests) | :heavy_minus_sign: | [:x:](#571-sm) | [:x:][#571-v8] | [:x:](#571-jsc) |
-|#572| [Normative: Fix spec bugs in numberformat.html caused by Unified NumberFormat](https://github.com/tc39/ecma402/pull/572) | [:heavy_check_mark:][#572-tc39] | [:heavy_check_mark:](#572-ecma402) | [:x:](#572-tests) | :heavy_minus_sign:  | [:x:](#572-sm) | [:heavy_check_mark:][#572-v8] | [:x:](#572-jsc) |
-|#614| [Normative: Add new numbering system "tnsa"](https://github.com/tc39/ecma402/pull/614) | [:heavy_check_mark:][#614-tc39]|[:heavy_check_mark:][#614-ecma402]|[:heavy_check_mark:][#614-tests] |:heavy_check_mark:|:x:|:heavy_check_mark: (m103)|:heavy_check_mark:|
-|#622| [Normative: add intl-displaynames-v2](https://github.com/tc39/ecma402/pull/622#)| | |:x:|:x:|:x:|:heavy_check_mark:(m95)|:heavy_check_mark:(15.4)|
+|#571| [Normative: Add hourCycle to opt before passing to FormatMatcher](https://github.com/tc39/ecma402/pull/571) | [:heavy_check_mark:](#571-tc39) | [:heavy_check_mark:](#571-ecma402) | [:x:](#571-tests) | :heavy_minus_sign: | [:heavy_minus_sign:](#571-sm) | [:x:][#571-v8] | [:x:](#571-jsc) |
+|#572| [Normative: Fix spec bugs in numberformat.html caused by Unified NumberFormat](https://github.com/tc39/ecma402/pull/572) | [:heavy_check_mark:][#572-tc39] | [:heavy_check_mark:](#572-ecma402) | [:x:](#572-tests) | :heavy_minus_sign:  | [:heavy_check_mark:](#572-sm) | [:heavy_check_mark:][#572-v8] | [:x:](#572-jsc) |
+|#614| [Normative: Add new numbering system "tnsa"](https://github.com/tc39/ecma402/pull/614) | [:heavy_check_mark:][#614-tc39]|[:heavy_check_mark:][#614-ecma402]|[:heavy_check_mark:][#614-tests] | :heavy_check_mark: |[:heavy_check_mark:](#614-sm) (96)|:heavy_check_mark: (m103)|:heavy_check_mark:|
+|#622| [Normative: add intl-displaynames-v2](https://github.com/tc39/ecma402/pull/622#)| | |:x:|:x:|[:heavy_check_mark:](#622-sm) (91)|:heavy_check_mark:(m95)|:heavy_check_mark:(15.4)|
 
 | PR | Title | TC39 | 402 | Tests | MDN | SM | V8 | JSC |
 |----|-------|------|-----|-------|-----|----|----|-----|
-|#647| [Normative: Disallow '_' for calendar , referring to UTS35](https://github.com/tc39/ecma402/pull/647#)| | |:x:|:x:|:x:|:heavy_check_mark:|:heavy_check_mark:|
-|#701| [Normative: Remove order check in PartitionDateTimeRangePattern](https://github.com/tc39/ecma402/pull/701)|[:heavy_check_mark:][#701-tc39]| [:heavy_check_mark:][#701-ecma402] |:heavy_check_mark:|:heavy_minus_sign:| | :heavy_check_mark: | :heavy_check_mark: |
-|#708| [Normative: Add "microsecond" and "nanosecond" to IsSanctionedSingleUnitIdentifier ](https://github.com/tc39/ecma402/pull/708) |[:heavy_check_mark: ][#708-tc39]| [:heavy_check_mark:][#708-ecma402]|[:heavy_check_mark:][#708-tests]|:heavy_minus_sign:| | [:heavy_check_mark:][#708-v8] (m107)|[:heavy_check_mark:][#708-jsc]|
-|#714| [Normative: Add new numbering systems "kawi" and "nagm"](https://github.com/tc39/ecma402/pull/714)|[:heavy_check_mark: ][#714-tc39]| [:heavy_check_mark:][#714-ecma402]|[:heavy_check_mark:][#714-tests]|:heavy_minus_sign:||[:heavy_check_mark:][#714-v8] (m110)|:heavy_check_mark:|
-|#724| [Normative: Canonicalise "GMT" to "UTC"](https://github.com/tc39/ecma402/pull/724)|[:heavy_check_mark:][#724-tc39]| [:heavy_check_mark:][#724-ecma402] ||:heavy_minus_sign:||:heavy_check_mark:| :heavy_check_mark: |
-|#729| [Normative: Correct Gregorian calendar BC(E) era to signed years less than 1 AD ](https://github.com/tc39/ecma402/pull/729)|[:heavy_check_mark: ][#729-tc39]| [:heavy_check_mark:][#729-ecma402] |[:heavy_check_mark:][#729-tests]|:heavy_minus_sign:||:heavy_minus_sign:||
-|#768| [Normative: Reorder NF resolved option "roundingPriority"](https://github.com/tc39/ecma402/pull/768)|:heavy_check_mark:|[:heavy_check_mark:][#768-ecma402]||:heavy_check_mark: ||[:heavy_check_mark:][#768-v8] (m117)|[:heavy_check_mark:][#768-jsc]|
-|#786| [Normative: raised maximum fractional digits from 20 to 100](https://github.com/tc39/ecma402/pull/786)|:heavy_check_mark:|[:heavy_check_mark:][#786-ecma402]|[:heavy_check_mark:][#786-tests]|[:heavy_check_mark:](https://github.com/mdn/content/pull/33357)||[:heavy_check_mark:][#786-v8] (m117)|[:heavy_check_mark:][#786-jsc]|
-|#709| [Normative: Read date-time options only once when creating DateTimeFormat objects](https://github.com/tc39/ecma402/pull/709)|:heavy_check_mark:|[:heavy_check_mark:][#709-ecma402]|[:heavy_check_mark:][#709-tests]|||[:heavy_check_mark:][#709-v8] (m117)|[:heavy_check_mark:][#709-jsc]|
-|#758| [Normative: Change the hourCycle default logic](https://github.com/tc39/ecma402/pull/758)|:heavy_check_mark:|[:heavy_check_mark:][#758-ecma402]|[:heavy_check_mark:][#758-tests]|[:heavy_check_mark:](https://github.com/mdn/content/pull/33343)||[:heavy_check_mark:][#758-v8] (m124)|
+|#647| [Normative: Disallow '_' for calendar , referring to UTS35](https://github.com/tc39/ecma402/pull/647#)| | |:x:|:x:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|#701| [Normative: Remove order check in PartitionDateTimeRangePattern](https://github.com/tc39/ecma402/pull/701)|[:heavy_check_mark:][#701-tc39]| [:heavy_check_mark:][#701-ecma402] |:heavy_check_mark:|:heavy_minus_sign:|[:heavy_check_mark:](#701-sm) (105)| :heavy_check_mark: | :heavy_check_mark: |
+|#708| [Normative: Add "microsecond" and "nanosecond" to IsSanctionedSingleUnitIdentifier ](https://github.com/tc39/ecma402/pull/708) |[:heavy_check_mark: ][#708-tc39]| [:heavy_check_mark:][#708-ecma402]|[:heavy_check_mark:][#708-tests]|:heavy_minus_sign:|[:heavy_check_mark:](#708-sm) (108)| [:heavy_check_mark:][#708-v8] (m107)|[:heavy_check_mark:][#708-jsc]|
+|#714| [Normative: Add new numbering systems "kawi" and "nagm"](https://github.com/tc39/ecma402/pull/714)|[:heavy_check_mark: ][#714-tc39]| [:heavy_check_mark:][#714-ecma402]|[:heavy_check_mark:][#714-tests]|:heavy_minus_sign:|[:heavy_check_mark:](#714-sm)|[:heavy_check_mark:][#714-v8] (m110)|:heavy_check_mark:|
+|#724| [Normative: Canonicalise "GMT" to "UTC"](https://github.com/tc39/ecma402/pull/724)|[:heavy_check_mark:][#724-tc39]| [:heavy_check_mark:][#724-ecma402] ||:heavy_minus_sign:|:heavy_check_mark:|:heavy_check_mark:| :heavy_check_mark: |
+|#729| [Normative: Correct Gregorian calendar BC(E) era to signed years less than 1 AD ](https://github.com/tc39/ecma402/pull/729)|[:heavy_check_mark: ][#729-tc39]| [:heavy_check_mark:][#729-ecma402] |[:heavy_check_mark:][#729-tests]|:heavy_minus_sign:|:heavy_minus_sign:|:heavy_minus_sign:||
+|#768| [Normative: Reorder NF resolved option "roundingPriority"](https://github.com/tc39/ecma402/pull/768)|:heavy_check_mark:|[:heavy_check_mark:][#768-ecma402]||:heavy_check_mark: |[:heavy_check_mark:](#768-sm) (125)|[:heavy_check_mark:][#768-v8] (m117)|[:heavy_check_mark:][#768-jsc]|
+|#786| [Normative: raised maximum fractional digits from 20 to 100](https://github.com/tc39/ecma402/pull/786)|:heavy_check_mark:|[:heavy_check_mark:][#786-ecma402]|[:heavy_check_mark:][#786-tests]|[:heavy_check_mark:](https://github.com/mdn/content/pull/33357)|[:heavy_check_mark:](#786-sm) (121)|[:heavy_check_mark:][#786-v8] (m117)|[:heavy_check_mark:][#786-jsc]|
+|#709| [Normative: Read date-time options only once when creating DateTimeFormat objects](https://github.com/tc39/ecma402/pull/709)|:heavy_check_mark:|[:heavy_check_mark:][#709-ecma402]|[:heavy_check_mark:][#709-tests]||[:heavy_check_mark:](#709-sm) (121)|[:heavy_check_mark:][#709-v8] (m117)|[:heavy_check_mark:][#709-jsc]|
+|#758| [Normative: Change the hourCycle default logic](https://github.com/tc39/ecma402/pull/758)|:heavy_check_mark:|[:heavy_check_mark:][#758-ecma402]|[:heavy_check_mark:][#758-tests]|[:heavy_check_mark:](https://github.com/mdn/content/pull/33343)|:heavy_check_mark:|[:heavy_check_mark:][#758-v8] (m124)|
 
 | PR | Title | TC39 | 402 | Tests | MDN | SM | V8 | JSC |
 |----|-------|------|-----|-------|-----|----|----|-----|
-|#788| [Normative: Allow UTC offset time zones](https://github.com/tc39/ecma402/pull/788)|:heavy_check_mark:|[:heavy_check_mark:][#788-ecma402]|[:heavy_check_mark:][#788-tests]|[:heavy_check_mark:](https://github.com/mdn/content/pull/33341)||[:heavy_check_mark:][#788-v8] (m120)|
-|#811| [Normative: Fix order of rounding* option reads and resolvedOptions()](https://github.com/tc39/ecma402/pull/811)|:heavy_check_mark:|[:heavy_check_mark:][#811-ecma402]|[:heavy_check_mark:][#811-tests]|:heavy_check_mark:||[:heavy_check_mark:][#811-v8] (m120)| [:heavy_check_mark:][#811-jsc] |
-|#833| [Normative: Allow locale based ignorePunctuation default](https://github.com/tc39/ecma402/pull/833)|:heavy_check_mark:|[:heavy_check_mark:](#833-ecma402)|[:heavy_check_mark:][#833-tests]|[:heavy_check_mark:](https://github.com/mdn/content/pull/33338)||[:heavy_check_mark:][#833-v8] (m119)|:heavy_check_mark:||
-|#846| [Normative: Normative: Canonicalize value of extension in ApplyUnicodeExtensionToTag](https://github.com/tc39/ecma402/pull/846)|:heavy_check_mark:|[:heavy_check_mark:](#846-ecma402)|[:heavy_check_mark:][#846-tests]|:heavy_minus_sign:||:heavy_check_mark:||
+|#788| [Normative: Allow UTC offset time zones](https://github.com/tc39/ecma402/pull/788)|:heavy_check_mark:|[:heavy_check_mark:][#788-ecma402]|[:heavy_check_mark:][#788-tests]|[:heavy_check_mark:](https://github.com/mdn/content/pull/33341)|[:heavy_check_mark:](#788-sm) (121)|[:heavy_check_mark:][#788-v8] (m120)|
+|#811| [Normative: Fix order of rounding* option reads and resolvedOptions()](https://github.com/tc39/ecma402/pull/811)|:heavy_check_mark:|[:heavy_check_mark:][#811-ecma402]|[:heavy_check_mark:][#811-tests]|:heavy_check_mark:|[:heavy_check_mark:](#811-sm) (125)|[:heavy_check_mark:][#811-v8] (m120)| [:heavy_check_mark:][#811-jsc] |
+|#833| [Normative: Allow locale based ignorePunctuation default](https://github.com/tc39/ecma402/pull/833)|:heavy_check_mark:|[:heavy_check_mark:](#833-ecma402)|[:heavy_check_mark:][#833-tests]|[:heavy_check_mark:](https://github.com/mdn/content/pull/33338)|[:heavy_check_mark:](#833-sm) (121)|[:heavy_check_mark:][#833-v8] (m119)|:heavy_check_mark:||
+|#846| [Normative: Normative: Canonicalize value of extension in ApplyUnicodeExtensionToTag](https://github.com/tc39/ecma402/pull/846)|:heavy_check_mark:|[:heavy_check_mark:](#846-ecma402)|[:heavy_check_mark:][#846-tests]|:heavy_minus_sign:|:heavy_check_mark:|:heavy_check_mark:||
 
 #### Open PRs
 
@@ -207,20 +207,25 @@ Legend:
 [#614-ecma402]: https://github.com/tc39/ecma402/blob/master/meetings/notes-2022-01-13.md#normative-add-new-numbering-system-tnsa
 [#614-tc39]: https://github.com/tc39/notes/blob/main/meetings/2022-01/jan-24.md#ecma402-update
 [#614-tests]: https://github.com/tc39/test262/pull/3572
+[#614-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1738422
 [#622-ecma402]: https://github.com/tc39/ecma402/pull/647#issuecomment-1067698358
 [#622-mdn]: http://TODO
 [#622-tests]: http://TODO
+[#622-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1693575
 [#647-ecma402]: https://github.com/tc39/ecma402/pull/647
 [#647-mdn]: http://TODO
 [#647-tests]: http://TODO
 [#701-tc39]: https://github.com/tc39/notes/blob/main/meetings/2022-09/sep-13.md#ecma-402-status-update
 [#701-ecma402]: https://github.com/tc39/ecma402/blob/master/meetings/notes-2022-07-07.md#relax-the-ordering-requirement-on-formatrange-and-selectrange-functions
+[#701-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1780545
 [#708-tc39]: https://github.com/tc39/notes/blob/main/meetings/2022-09/sep-13.md#ecma-402-status-update
 [#708-ecma402]: https://github.com/tc39/ecma402/blob/master/meetings/notes-2022-09-01.md#normative-add-microsecond-and-nanosecond-to-issanctionedsingleunitidentifier-708
 [#708-tests]: https://github.com/tc39/test262/pull/3713
+[#708-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1799859
 [#708-v8]: https://bugs.chromium.org/p/chromium/issues/detail?id=1355737
 [#708-jsc]: https://commits.webkit.org/254791@main
 [#709-ecma402]: https://github.com/tc39/ecma402/blob/master/meetings/notes-2023-04-06.md#normative-read-date-time-options-only-once-when-creating-datetimeformat-objects-709
+[#709-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1855746
 [#709-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=13908
 [#709-jsc]: https://commits.webkit.org/266879@main
 [#709-tests]: https://github.com/tc39/test262/pull/3768
@@ -237,20 +242,25 @@ Legend:
 [#758-tests]: https://github.com/tc39/test262/pull/3885
 [#758-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=14542
 [#768-ecma402]: https://github.com/tc39/ecma402/blob/master/meetings/notes-2023-06-29.md#normative-reorder-nf-resolved-option-roundingpriority
+[#768-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1884206
 [#768-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=14169
 [#768-jsc]: https://commits.webkit.org/267123@main
+[#786-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1855747
 [#786-jsc]: https://github.com/WebKit/WebKit/commit/d4b49d3314c109f14fd981616cdb72c693cd2865
 [#786-tests]: https://github.com/tc39/test262/pull/3875
 [#786-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=14170
 [#786-ecma402]: https://github.com/tc39/ecma402/blob/master/meetings/notes-2023-06-01.md#normative-raised-maximum-fractional-digits-from-20-to-100-786
 [#788-ecma402]: https://github.com/tc39/ecma402/blob/master/meetings/notes-2023-09-07.md#normative-allow-utc-offset-time-zones-788
 [#788-tests]: https://github.com/tc39/test262/pull/3917
+[#788-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1856291
 [#788-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=14342
 [#811-ecma402]: https://github.com/tc39/ecma402/blob/master/meetings/notes-2023-08-03.md#normative-fix-order-of-rounding-option-reads-and-resolvedoptions-811
 [#811-tests]: https://github.com/tc39/test262/pull/3911
+[#811-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1884206
 [#811-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=14308
 [#811-jsc]: https://commits.webkit.org/269501@main
 [#833-tests]: https://github.com/tc39/test262/pull/3922
+[#833-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1855749
 [#833-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=13204
 [833-ecma402]: https://github.com/tc39/ecma402/blob/master/meetings/notes-2023-12-14.md#normative-allow-locale-based-ignorepunctuation-default-833
 [846-ecma402]: https://github.com/tc39/ecma402/blob/main/meetings/notes-2024-01-18.md#normative-canonicalize-value-of-extension-in-applyunicodeextensiontotag-846
