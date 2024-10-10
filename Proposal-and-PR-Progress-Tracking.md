@@ -76,6 +76,10 @@ Legend:
 |#839| [Normative: Allow users to specify rounding based on cash denominations in common use](https://github.com/tc39/ecma402/pull/839)|||||||
 |#877| [Normative: specify time zone ID requirements to reduce divergence between engines](https://github.com/tc39/ecma402/pull/877)|||||||
 |#881| [Normative: Canonicalize value of extension in ApplyUnicodeExtensionToTag ](https://github.com/tc39/ecma402/pull/881)|||||||
+|#918| [Normative: Explicitly designate sort order for plural categories returned by Intl.PluralRules.prototype.resolvedOptions](https://github.com/tc39/ecma402/pull/918)|||||||
+|#919| [Normative: Fix bug with RelativeTimeFormat and DateTimeFormat not correctly passing "numberingSystem" option to NumberFormat](https://github.com/tc39/ecma402/pull/919)|||||||
+|#922| [Normative: Allow use of non-ISO 4217 data in CurrencyDigits AO ](https://github.com/tc39/ecma402/pull/922)|||||||
+|#925| [Normative: When formatting currency values, only use data on the number of minor units used to display that currency when using standard notation. ](https://github.com/tc39/ecma402/pull/925)|||||||
 
 
 
