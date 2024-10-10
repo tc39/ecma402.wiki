@@ -68,7 +68,7 @@ Legend:
 |#833| [Normative: Allow locale based ignorePunctuation default](https://github.com/tc39/ecma402/pull/833)|:heavy_check_mark:|[:heavy_check_mark:](#833-ecma402)|[:heavy_check_mark:][#833-tests]|[:heavy_check_mark:](https://github.com/mdn/content/pull/33338)|[:heavy_check_mark:](#833-sm) (121)|[:heavy_check_mark:][#833-v8] (m119)|:heavy_check_mark:||
 |#846| [Normative: Normative: Canonicalize value of extension in ApplyUnicodeExtensionToTag](https://github.com/tc39/ecma402/pull/846)|:heavy_check_mark:|[:heavy_check_mark:](#846-ecma402)|[:heavy_check_mark:][#846-tests]|:heavy_minus_sign:|:heavy_check_mark:|:heavy_check_mark:||
 |#877| [Normative: specify time zone ID requirements to reduce divergence between engines](https://github.com/tc39/ecma402/pull/877)|||||||
-|#881| [Normative: Canonicalize value of extension in ApplyUnicodeExtensionToTag ](https://github.com/tc39/ecma402/pull/881)|||||||
+|#881| [Normative: Canonicalize value of extension in ApplyUnicodeExtensionToTag ](https://github.com/tc39/ecma402/pull/881)||[:heavy_check_mark:](#881-ecma402)|||||
 
 #### Open PRs
 
@@ -267,6 +267,7 @@ Legend:
 [833-ecma402]: https://github.com/tc39/ecma402/blob/master/meetings/notes-2023-12-14.md#normative-allow-locale-based-ignorepunctuation-default-833
 [846-ecma402]: https://github.com/tc39/ecma402/blob/main/meetings/notes-2024-01-18.md#normative-canonicalize-value-of-extension-in-applyunicodeextensiontotag-846
 [#846-tests]: https://github.com/tc39/test262/pull/4014
+[881-ecma402]: https://github.com/tc39/ecma402/blob/main/meetings/notes-2024-04-25.md#normative-canonicalize-value-of-extension-in-applyunicodeextensiontotag-881
 [918-ecma402]: https://github.com/tc39/ecma402/blob/main/meetings/notes-2024-08-22.md#explicitly-designate-sort-order-for-plural-categories
 [#918-v8]: https://issues.chromium.org/issues/372722562
 [919-ecma402]: https://github.com/tc39/ecma402/blob/main/meetings/notes-2024-08-22.md#fix-bug-with-relativetimeformat-not-correctly-passing-numberingsystem-option
