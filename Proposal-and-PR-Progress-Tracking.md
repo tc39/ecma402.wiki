@@ -71,8 +71,8 @@ Legend:
 |#881| [Normative: Canonicalize value of extension in ApplyUnicodeExtensionToTag ](https://github.com/tc39/ecma402/pull/881)|:heavy_check_mark:|[:heavy_check_mark:](#881-ecma402)|||:heavy_check_mark:||
 |#918| [Normative: Explicitly designate sort order for plural categories returned by Intl.PluralRules.prototype.resolvedOptions](https://github.com/tc39/ecma402/pull/918)|:heavy_check_mark:|[:heavy_check_mark:](#918-ecma402)|[:hourglass:][#918-tests]|||[:hourglass:](#918-v8)|||
 |#919| [Normative: Fix bug with RelativeTimeFormat and DateTimeFormat not correctly passing "numberingSystem" option to NumberFormat](https://github.com/tc39/ecma402/pull/919)|:heavy_check_mark:|[:heavy_check_mark:](#919-ecma402)|[:hourglass:][#919-tests]||:heavy_check_mark:|:heavy_check_mark:|
-|#922| [Normative: Allow use of non-ISO 4217 data in CurrencyDigits AO ](https://github.com/tc39/ecma402/pull/922)|:heavy_check_mark:|[:heavy_check_mark:](#922-ecma402)|[⌛](https://github.com/tc39/test262/issues/4284)||:heavy_check_mark:|:heavy_check_mark:|
-|#925| [Normative: When formatting currency values, only use data on the number of minor units used to display that currency when using standard notation. ](https://github.com/tc39/ecma402/pull/925)|:heavy_check_mark:|[:heavy_check_mark:](#925-ecma402)|[:hourglass:][#925-tests]|||[:hourglass:](#925-v8)|
+|#922| [Normative: Allow use of non-ISO 4217 data in CurrencyDigits AO ](https://github.com/tc39/ecma402/pull/922)|:heavy_check_mark:|[:heavy_check_mark:](#922-ecma402)|[:heavy_check_mark:](#922-tests)||:heavy_check_mark:|:heavy_check_mark:|
+|#925| [Normative: When formatting currency values, only use data on the number of minor units used to display that currency when using standard notation. ](https://github.com/tc39/ecma402/pull/925)|:heavy_check_mark:|[:heavy_check_mark:](#925-ecma402)|[:heavy_check_mark:][#925-tests]|||[:hourglass:](#925-v8)|
 
 #### Open PRs
 
@@ -275,8 +275,9 @@ Legend:
 [#919-v8]: https://issues.chromium.org/issues/372731679
 [#919-tests]:https://github.com/tc39/test262/issues/4260
 [#922-ecma402]: https://github.com/tc39/ecma402/blob/main/meetings/notes-2024-09-26.md#normative-allow-use-of-non-iso-4217-data-in-currencydigits-ao-922
+[#922-tests]: https://github.com/tc39/test262/pull/4285
 [#925-ecma402]: https://github.com/tc39/ecma402/blob/main/meetings/notes-2024-09-26.md#normative-when-formatting-currency-values-only-use-data-on-the-number-of-minor-units-used-to-display-that-currency-when-using-standard-notation-925
-[#925-tests]: https://github.com/tc39/test262/issues/4259
+[#925-tests]: https://github.com/tc39/test262/pull/4274
 
 
 ### Finished Proposals
