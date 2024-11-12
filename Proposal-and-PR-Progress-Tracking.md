@@ -273,7 +273,7 @@ Legend:
 [#918-tests]: https://github.com/tc39/test262/pull/4261
 [#919-ecma402]: https://github.com/tc39/ecma402/blob/main/meetings/notes-2024-08-22.md#fix-bug-with-relativetimeformat-not-correctly-passing-numberingsystem-option
 [#919-v8]: https://issues.chromium.org/issues/372731679
-[#919-tests]:https://github.com/tc39/test262/issues/4260
+[#919-tests]:https://github.com/tc39/test262/pull/4276
 [#922-ecma402]: https://github.com/tc39/ecma402/blob/main/meetings/notes-2024-09-26.md#normative-allow-use-of-non-iso-4217-data-in-currencydigits-ao-922
 [#922-tests]: https://github.com/tc39/test262/pull/4285
 [#925-ecma402]: https://github.com/tc39/ecma402/blob/main/meetings/notes-2024-09-26.md#normative-when-formatting-currency-values-only-use-data-on-the-number-of-minor-units-used-to-display-that-currency-when-using-standard-notation-925
