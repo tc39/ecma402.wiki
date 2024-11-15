@@ -56,7 +56,7 @@ Legend:
 |#714| [Normative: Add new numbering systems "kawi" and "nagm"](https://github.com/tc39/ecma402/pull/714)|[:heavy_check_mark: ][#714-tc39]| [:heavy_check_mark:][#714-ecma402]|[:heavy_check_mark:][#714-tests]|:heavy_minus_sign:|[:heavy_check_mark:](#714-sm)|[:heavy_check_mark:][#714-v8] (m110)|:heavy_check_mark:|
 |#724| [Normative: Canonicalise "GMT" to "UTC"](https://github.com/tc39/ecma402/pull/724)|[:heavy_check_mark:][#724-tc39]| [:heavy_check_mark:][#724-ecma402] ||:heavy_minus_sign:|:heavy_check_mark:|:heavy_check_mark:| :heavy_check_mark: |
 |#729| [Normative: Correct Gregorian calendar BC(E) era to signed years less than 1 AD ](https://github.com/tc39/ecma402/pull/729)|[:heavy_check_mark: ][#729-tc39]| [:heavy_check_mark:][#729-ecma402] |[:heavy_check_mark:][#729-tests]|:heavy_minus_sign:|:heavy_minus_sign:|:heavy_minus_sign:||
-|#768| [Normative: Reorder NF resolved option "roundingPriority"](https://github.com/tc39/ecma402/pull/768)|:heavy_check_mark:|[:heavy_check_mark:][#768-ecma402]||:heavy_check_mark: |[:heavy_check_mark:](#768-sm) (125)|[:heavy_check_mark:][#768-v8] (m117)|[:heavy_check_mark:][#768-jsc]|
+|#768| [Normative: Reorder NF resolved option "roundingPriority"](https://github.com/tc39/ecma402/pull/768)|:heavy_check_mark:|[:heavy_check_mark:][#768-ecma402]|[:heavy_check_mark:][#768-tests]|:heavy_check_mark: |[:heavy_check_mark:](#768-sm) (125)|[:heavy_check_mark:][#768-v8] (m117)|[:heavy_check_mark:][#768-jsc]|
 |#786| [Normative: raised maximum fractional digits from 20 to 100](https://github.com/tc39/ecma402/pull/786)|:heavy_check_mark:|[:heavy_check_mark:][#786-ecma402]|[:heavy_check_mark:][#786-tests]|[:heavy_check_mark:](https://github.com/mdn/content/pull/33357)|[:heavy_check_mark:](#786-sm) (121)|[:heavy_check_mark:][#786-v8] (m117)|[:heavy_check_mark:][#786-jsc]|
 |#709| [Normative: Read date-time options only once when creating DateTimeFormat objects](https://github.com/tc39/ecma402/pull/709)|:heavy_check_mark:|[:heavy_check_mark:][#709-ecma402]|[:heavy_check_mark:][#709-tests]||[:heavy_check_mark:](#709-sm) (121)|[:heavy_check_mark:][#709-v8] (m117)|[:heavy_check_mark:][#709-jsc]|
 |#758| [Normative: Change the hourCycle default logic](https://github.com/tc39/ecma402/pull/758)|:heavy_check_mark:|[:heavy_check_mark:][#758-ecma402]|[:heavy_check_mark:][#758-tests]|[:heavy_check_mark:](https://github.com/mdn/content/pull/33343)|:heavy_check_mark:|[:heavy_check_mark:][#758-v8] (m124)|
@@ -247,6 +247,7 @@ Legend:
 [#768-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1884206
 [#768-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=14169
 [#768-jsc]: https://commits.webkit.org/267123@main
+[#768-tests]: https://github.com/tc39/test262/pull/3911
 [#786-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1855747
 [#786-jsc]: https://github.com/WebKit/WebKit/commit/d4b49d3314c109f14fd981616cdb72c693cd2865
 [#786-tests]: https://github.com/tc39/test262/pull/3875
