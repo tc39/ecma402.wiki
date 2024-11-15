@@ -68,7 +68,7 @@ Legend:
 |#833| [Normative: Allow locale based ignorePunctuation default](https://github.com/tc39/ecma402/pull/833)|:heavy_check_mark:|[:heavy_check_mark:](#833-ecma402)|[:heavy_check_mark:][#833-tests]|[:heavy_check_mark:](https://github.com/mdn/content/pull/33338)|[:heavy_check_mark:](#833-sm) (121)|[:heavy_check_mark:][#833-v8] (m119)|:heavy_check_mark:||
 |#846| [Normative: Normative: Canonicalize value of extension in ApplyUnicodeExtensionToTag](https://github.com/tc39/ecma402/pull/846)|:heavy_check_mark:|[:heavy_check_mark:](#846-ecma402)|[:heavy_check_mark:][#846-tests]|:heavy_minus_sign:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |#877| [Normative: specify time zone ID requirements to reduce divergence between engines](https://github.com/tc39/ecma402/pull/877)|||||||
-|#881| [Normative: Canonicalize value of extension in ApplyUnicodeExtensionToTag ](https://github.com/tc39/ecma402/pull/881)|:heavy_check_mark:|[:heavy_check_mark:](#881-ecma402)|||:heavy_check_mark:||
+|#881| [Normative: Canonicalize value of extension in ApplyUnicodeExtensionToTag ](https://github.com/tc39/ecma402/pull/881)|:heavy_check_mark:|[:heavy_check_mark:](#881-ecma402)|[:heavy_check_mark:][#881-tests]||:heavy_check_mark:||
 |#918| [Normative: Explicitly designate sort order for plural categories returned by Intl.PluralRules.prototype.resolvedOptions](https://github.com/tc39/ecma402/pull/918)|:heavy_check_mark:|[:heavy_check_mark:](#918-ecma402)|[:hourglass:][#918-tests]|||[:hourglass:](#918-v8)|||
 |#919| [Normative: Fix bug with RelativeTimeFormat and DateTimeFormat not correctly passing "numberingSystem" option to NumberFormat](https://github.com/tc39/ecma402/pull/919)|:heavy_check_mark:|[:heavy_check_mark:](#919-ecma402)|[:heavy_check_mark:][#919-tests]||:heavy_check_mark:|:heavy_check_mark:|
 |#922| [Normative: Allow use of non-ISO 4217 data in CurrencyDigits AO ](https://github.com/tc39/ecma402/pull/922)|:heavy_check_mark:|[:heavy_check_mark:](#922-ecma402)|[:heavy_check_mark:][#922-tests]||:heavy_check_mark:|:heavy_check_mark:|
@@ -269,6 +269,7 @@ Legend:
 [846-ecma402]: https://github.com/tc39/ecma402/blob/main/meetings/notes-2024-01-18.md#normative-canonicalize-value-of-extension-in-applyunicodeextensiontotag-846
 [#846-tests]: https://github.com/tc39/test262/pull/4014
 [#881-ecma402]: https://github.com/tc39/ecma402/blob/main/meetings/notes-2024-04-25.md#normative-canonicalize-value-of-extension-in-applyunicodeextensiontotag-881
+[#881-tests]: https://github.com/tc39/test262/pull/4014
 [#918-ecma402]: https://github.com/tc39/ecma402/blob/main/meetings/notes-2024-08-22.md#explicitly-designate-sort-order-for-plural-categories
 [#918-v8]: https://issues.chromium.org/issues/372722562
 [#918-tests]: https://github.com/tc39/test262/pull/4261
