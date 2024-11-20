@@ -54,7 +54,7 @@ Legend:
 |#701| [Normative: Remove order check in PartitionDateTimeRangePattern](https://github.com/tc39/ecma402/pull/701)|[:heavy_check_mark:][#701-tc39]| [:heavy_check_mark:][#701-ecma402] |:heavy_check_mark:|:heavy_minus_sign:|[:heavy_check_mark:](#701-sm) (105)| :heavy_check_mark: | :heavy_check_mark: |
 |#708| [Normative: Add "microsecond" and "nanosecond" to IsSanctionedSingleUnitIdentifier ](https://github.com/tc39/ecma402/pull/708) |[:heavy_check_mark: ][#708-tc39]| [:heavy_check_mark:][#708-ecma402]|[:heavy_check_mark:][#708-tests]|:heavy_minus_sign:|[:heavy_check_mark:](#708-sm) (108)| [:heavy_check_mark:][#708-v8] (m107)|[:heavy_check_mark:][#708-jsc]|
 |#714| [Normative: Add new numbering systems "kawi" and "nagm"](https://github.com/tc39/ecma402/pull/714)|[:heavy_check_mark: ][#714-tc39]| [:heavy_check_mark:][#714-ecma402]|[:heavy_check_mark:][#714-tests]|:heavy_minus_sign:|[:heavy_check_mark:](#714-sm)|[:heavy_check_mark:][#714-v8] (m110)|:heavy_check_mark:|
-|#724| [Normative: Canonicalise "GMT" to "UTC"](https://github.com/tc39/ecma402/pull/724)|[:heavy_check_mark:][#724-tc39]| [:heavy_check_mark:][#724-ecma402] ||:heavy_minus_sign:|:heavy_check_mark:|:heavy_check_mark:| :heavy_check_mark: |
+|#724| [Normative: Canonicalise "GMT" to "UTC"](https://github.com/tc39/ecma402/pull/724)|[:heavy_check_mark:][#724-tc39]| [:heavy_check_mark:][#724-ecma402] |[:heavy_check_mark:][#724-tests]|:heavy_minus_sign:|:heavy_check_mark:|:heavy_check_mark:| :heavy_check_mark: |
 |#729| [Normative: Correct Gregorian calendar BC(E) era to signed years less than 1 AD ](https://github.com/tc39/ecma402/pull/729)|[:heavy_check_mark: ][#729-tc39]| [:heavy_check_mark:][#729-ecma402] |[:heavy_check_mark:][#729-tests]|:heavy_minus_sign:|:heavy_minus_sign:|:heavy_minus_sign:||
 |#768| [Normative: Reorder NF resolved option "roundingPriority"](https://github.com/tc39/ecma402/pull/768)|:heavy_check_mark:|[:heavy_check_mark:][#768-ecma402]|[:heavy_check_mark:][#768-tests]|:heavy_check_mark: |[:heavy_check_mark:](#768-sm) (125)|[:heavy_check_mark:][#768-v8] (m117)|[:heavy_check_mark:][#768-jsc]|
 |#786| [Normative: raised maximum fractional digits from 20 to 100](https://github.com/tc39/ecma402/pull/786)|:heavy_check_mark:|[:heavy_check_mark:][#786-ecma402]|[:heavy_check_mark:][#786-tests]|[:heavy_check_mark:](https://github.com/mdn/content/pull/33357)|[:heavy_check_mark:](#786-sm) (121)|[:heavy_check_mark:][#786-v8] (m117)|[:heavy_check_mark:][#786-jsc]|
@@ -237,6 +237,7 @@ Legend:
 [#714-v8]: https://bugs.chromium.org/p/chromium/issues/detail?id=1371208
 [#724-tc39]: https://github.com/tc39/notes/blob/main/meetings/2022-11/nov-29.md#conclusiondecision
 [#724-ecma402]: https://github.com/tc39/ecma402/blob/master/meetings/notes-2022-11-03.md#normative-canonicalise-gmt-to-utc-724
+[#724-tests]: https://github.com/tc39/test262/pull/4328
 [#729-tc39]: https://github.com/tc39/notes/blob/main/meetings/2023-01/jan-30.md#ecma402-status-updates
 [#729-ecma402]: https://github.com/tc39/ecma402/blob/master/meetings/notes-2022-12-08.md#normative-correct-gregorian-calendar-bce-era-to-signed-years-less-than-1-ad-729
 [#729-tests]: https://github.com/tc39/test262/pull/3722
