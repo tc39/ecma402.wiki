@@ -215,7 +215,7 @@ Legend:
 [#622-tests]: http://TODO
 [#622-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1693575
 [#647-tc39]: https://github.com/tc39/notes/blob/main/meetings/2022-01/jan-24.md#ecma402-update
-[#647-ecma402]: https://github.com/tc39/ecma402/pull/647
+[#647-ecma402]: https://github.com/tc39/ecma402/blob/main/meetings/notes-2022-03-17.md#normative-disallow-_-for-calendar--referring-to-uts35
 [#647-mdn]: http://TODO
 [#647-tests]: http://TODO
 [#701-tc39]: https://github.com/tc39/notes/blob/main/meetings/2022-09/sep-13.md#ecma-402-status-update
