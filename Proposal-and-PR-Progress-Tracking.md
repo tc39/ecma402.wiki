@@ -181,7 +181,7 @@ Legend:
 [#571]: https://github.com/tc39/ecma402/pull/571
 [#571-tc39]: https://github.com/tc39/ecma402/pull/571#issuecomment-850448268
 [#571-ecma402]: https://github.com/tc39/ecma402/pull/571#issuecomment-854049058
-[#571-tests]: http://TODO
+[#571-tests]: https://github.com/tc39/test262/pull/3885
 [#571-mdn]: http://TODO
 [#571-v8]: http://TODO
 [#571-sm]: http://TODO
