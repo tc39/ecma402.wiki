@@ -217,7 +217,7 @@ Legend:
 [#647-tc39]: https://github.com/tc39/notes/blob/main/meetings/2022-01/jan-24.md#ecma402-update
 [#647-ecma402]: https://github.com/tc39/ecma402/blob/main/meetings/notes-2022-03-17.md#normative-disallow-_-for-calendar--referring-to-uts35
 [#647-mdn]: http://TODO
-[#647-tests]: https://TODO
+[#647-tests]: https://github.com/tc39/test262/blob/main/test/intl402/DisplayNames/prototype/of/type-language-invalid.js
 [#701-tc39]: https://github.com/tc39/notes/blob/main/meetings/2022-09/sep-13.md#ecma-402-status-update
 [#701-ecma402]: https://github.com/tc39/ecma402/blob/master/meetings/notes-2022-07-07.md#relax-the-ordering-requirement-on-formatrange-and-selectrange-functions
 [#701-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1780545
