@@ -50,7 +50,7 @@ Legend:
 
 | PR | Title | TC39 | 402 | Tests | MDN | SM | V8 | JSC |
 |----|-------|------|-----|-------|-----|----|----|-----|
-|#647| [Normative: Disallow '_' for calendar , referring to UTS35](https://github.com/tc39/ecma402/pull/647#)| | |:x:|:x:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|#647| [Normative: Disallow '_' for calendar , referring to UTS35](https://github.com/tc39/ecma402/pull/647#)| [:heavy_check_mark:][#647-tc39]| [:heavy_check_mark][#647-ecma402]|:x:|:x:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |#701| [Normative: Remove order check in PartitionDateTimeRangePattern](https://github.com/tc39/ecma402/pull/701)|[:heavy_check_mark:][#701-tc39]| [:heavy_check_mark:][#701-ecma402] |:heavy_check_mark:|:heavy_minus_sign:|[:heavy_check_mark:](#701-sm) (105)| :heavy_check_mark: | :heavy_check_mark: |
 |#708| [Normative: Add "microsecond" and "nanosecond" to IsSanctionedSingleUnitIdentifier ](https://github.com/tc39/ecma402/pull/708) |[:heavy_check_mark: ][#708-tc39]| [:heavy_check_mark:][#708-ecma402]|[:heavy_check_mark:][#708-tests]|:heavy_minus_sign:|[:heavy_check_mark:](#708-sm) (108)| [:heavy_check_mark:][#708-v8] (m107)|[:heavy_check_mark:][#708-jsc]|
 |#714| [Normative: Add new numbering systems "kawi" and "nagm"](https://github.com/tc39/ecma402/pull/714)|[:heavy_check_mark: ][#714-tc39]| [:heavy_check_mark:][#714-ecma402]|[:heavy_check_mark:][#714-tests]|:heavy_minus_sign:|[:heavy_check_mark:](#714-sm)|[:heavy_check_mark:][#714-v8] (m110)|:heavy_check_mark:|
@@ -214,6 +214,7 @@ Legend:
 [#622-mdn]: http://TODO
 [#622-tests]: http://TODO
 [#622-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1693575
+[#647-tc39]: https://github.com/tc39/notes/blob/main/meetings/2022-01/jan-24.md#ecma402-update
 [#647-ecma402]: https://github.com/tc39/ecma402/pull/647
 [#647-mdn]: http://TODO
 [#647-tests]: http://TODO
