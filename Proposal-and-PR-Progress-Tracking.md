@@ -179,8 +179,8 @@ Legend:
 [#500-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1670055
 [#500-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=10981
 [#571]: https://github.com/tc39/ecma402/pull/571
-[#571-tc39]: https://github.com/tc39/ecma402/pull/571#issuecomment-850448268
-[#571-ecma402]: https://github.com/tc39/ecma402/pull/571#issuecomment-854049058
+[#571-tc39]: https://github.com/tc39/notes/blob/main/meetings/2021-05/may-25.md#ecma402-status-update
+[#571-ecma402]: https://github.com/tc39/ecma402/blob/main/meetings/notes-2021-06-03.md#normative-add-hourcycle-to-opt-before-passing-to-formatmatcher
 [#571-tests]: https://github.com/tc39/test262/pull/3885
 [#571-mdn]: http://TODO
 [#571-v8]: http://TODO
