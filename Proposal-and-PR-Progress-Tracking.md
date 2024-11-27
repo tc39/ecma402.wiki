@@ -67,12 +67,12 @@ Legend:
 |#811| [Normative: Fix order of rounding* option reads and resolvedOptions()](https://github.com/tc39/ecma402/pull/811)|:heavy_check_mark:|[:heavy_check_mark:][#811-ecma402]|[:heavy_check_mark:][#811-tests]|:heavy_check_mark:|[:heavy_check_mark:](#811-sm) (125)|[:heavy_check_mark:][#811-v8] (m120)| [:heavy_check_mark:][#811-jsc] |
 |#833| [Normative: Allow locale based ignorePunctuation default](https://github.com/tc39/ecma402/pull/833)|:heavy_check_mark:|[:heavy_check_mark:](#833-ecma402)|[:heavy_check_mark:][#833-tests]|[:heavy_check_mark:](https://github.com/mdn/content/pull/33338)|[:heavy_check_mark:](#833-sm) (121)|[:heavy_check_mark:][#833-v8] (m119)|:heavy_check_mark:||
 |#846| [Normative: Normative: Canonicalize value of extension in ApplyUnicodeExtensionToTag](https://github.com/tc39/ecma402/pull/846)|:heavy_check_mark:|[:heavy_check_mark:](#846-ecma402)|[:heavy_check_mark:][#846-tests]|:heavy_minus_sign:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
-|#877| [Normative: specify time zone ID requirements to reduce divergence between engines](https://github.com/tc39/ecma402/pull/877)|[:heavy_check_mark:][#877-tc39]|[:heavy_check_mark:][#877-ecma402]|||||
+|#877| [Normative: specify time zone ID requirements to reduce divergence between engines](https://github.com/tc39/ecma402/pull/877)|[:heavy_check_mark:][#877-tc39]|[:heavy_check_mark:][#877-ecma402]|||[:heavy_check_mark:][#877-sm] (135)||
 |#881| [Normative: Canonicalize value of extension in ApplyUnicodeExtensionToTag ](https://github.com/tc39/ecma402/pull/881)|:heavy_check_mark:|[:heavy_check_mark:](#881-ecma402)|[:heavy_check_mark:][#881-tests]||:heavy_check_mark:||
-|#918| [Normative: Explicitly designate sort order for plural categories returned by Intl.PluralRules.prototype.resolvedOptions](https://github.com/tc39/ecma402/pull/918)|:heavy_check_mark:|[:heavy_check_mark:](#918-ecma402)|[:hourglass:][#918-tests]|||[:hourglass:](#918-v8)|||
+|#918| [Normative: Explicitly designate sort order for plural categories returned by Intl.PluralRules.prototype.resolvedOptions](https://github.com/tc39/ecma402/pull/918)|:heavy_check_mark:|[:heavy_check_mark:](#918-ecma402)|[:hourglass:][#918-tests]||[:heavy_check_mark:][#918-sm] (135)|[:hourglass:](#918-v8)|||
 |#919| [Normative: Fix bug with RelativeTimeFormat and DateTimeFormat not correctly passing "numberingSystem" option to NumberFormat](https://github.com/tc39/ecma402/pull/919)|:heavy_check_mark:|[:heavy_check_mark:](#919-ecma402)|[:heavy_check_mark:][#919-tests]||:heavy_check_mark:|:heavy_check_mark:|
 |#922| [Normative: Allow use of non-ISO 4217 data in CurrencyDigits AO ](https://github.com/tc39/ecma402/pull/922)|:heavy_check_mark:|[:heavy_check_mark:](#922-ecma402)|[:heavy_check_mark:][#922-tests]||:heavy_check_mark:|:heavy_check_mark:|
-|#925| [Normative: When formatting currency values, only use data on the number of minor units used to display that currency when using standard notation. ](https://github.com/tc39/ecma402/pull/925)|:heavy_check_mark:|[:heavy_check_mark:](#925-ecma402)|[:heavy_check_mark:][#925-tests]|||[:hourglass:](#925-v8)|
+|#925| [Normative: When formatting currency values, only use data on the number of minor units used to display that currency when using standard notation. ](https://github.com/tc39/ecma402/pull/925)|:heavy_check_mark:|[:heavy_check_mark:](#925-ecma402)|[:heavy_check_mark:][#925-tests]||[:heavy_check_mark:][#925-sm] (135)|[:hourglass:](#925-v8)|
 
 #### Open PRs
 
@@ -274,9 +274,11 @@ Legend:
 [#877-ecma402]: https://github.com/tc39/ecma402/pull/877#issuecomment-2033065976
 [#877-tests]: 
 [#877-mdn]: 
+[#877-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1930466
 [#881-ecma402]: https://github.com/tc39/ecma402/blob/main/meetings/notes-2024-04-25.md#normative-canonicalize-value-of-extension-in-applyunicodeextensiontotag-881
 [#881-tests]: https://github.com/tc39/test262/pull/4014
 [#918-ecma402]: https://github.com/tc39/ecma402/blob/main/meetings/notes-2024-08-22.md#explicitly-designate-sort-order-for-plural-categories
+[#918-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1930465
 [#918-v8]: https://issues.chromium.org/issues/372722562
 [#918-tests]: https://github.com/tc39/test262/pull/4261
 [#919-ecma402]: https://github.com/tc39/ecma402/blob/main/meetings/notes-2024-08-22.md#fix-bug-with-relativetimeformat-not-correctly-passing-numberingsystem-option
@@ -286,6 +288,7 @@ Legend:
 [#922-tests]: https://github.com/tc39/test262/pull/4285
 [#925-ecma402]: https://github.com/tc39/ecma402/blob/main/meetings/notes-2024-09-26.md#normative-when-formatting-currency-values-only-use-data-on-the-number-of-minor-units-used-to-display-that-currency-when-using-standard-notation-925
 [#925-tests]: https://github.com/tc39/test262/pull/4274
+[#925-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1930464
 
 
 ### Finished Proposals
@@ -306,7 +309,7 @@ Legend:
 | Proposal                                     | Champion                       | Tests                                      | MDN                                     | SM                                                                  | V8                                       | JSC                                                                         | Polyfills | Comments |
 | -------------------------------------------- | ------------------------------ | ------------------------------------------ | --------------------------------------- | ------------------------------------------------------------------- | ---------------------------------------- | --------------------------------------------------------------------------- | --------- | -------- |
 | [`Intl Locale Info`][localeinfo]             | Frank Tang                     | [:heavy_check_mark:][localeinfo-test262]   | [:heavy_check_mark:][localeinfo-mdn]    | [:white_check_mark:][localeinfo-sm]                                 | [:heavy_check_mark:][localeinfo-v8](m99) | [:heavy_check_mark:][localeinfo-jsc] (15.4)                                 | :x:       |          |
-| [`Intl.DurationFormat`][intl.durationformat] | Ujjwal Sharma, Younies Mahmoud | [:hourglass:][intl.durationformat-test262] | [:hourglass:][intl.durationformat-mdn]  | [:hourglass:](https://bugzilla.mozilla.org/show_bug.cgi?id=1648139) | [:heavy_check_mark:][intl.durationformat-v8] (m129)   | [:heavy_check_mark:](https://bugs.webkit.org/show_bug.cgi?id=214794) (16.4)        | [:heavy_check_mark:](https://formatjs.io/docs/polyfills/intl-durationformat)       |          |
+| [`Intl.DurationFormat`][intl.durationformat] | Ujjwal Sharma, Younies Mahmoud | [:hourglass:][intl.durationformat-test262] | [:hourglass:][intl.durationformat-mdn]  | [:white_check_mark:](https://bugzilla.mozilla.org/show_bug.cgi?id=1648139) | [:heavy_check_mark:][intl.durationformat-v8] (m129)   | [:heavy_check_mark:](https://bugs.webkit.org/show_bug.cgi?id=214794) (16.4)        | [:heavy_check_mark:](https://formatjs.io/docs/polyfills/intl-durationformat)       |          |
 
 [intl.listformat]: https://github.com/tc39/proposal-intl-list-format
 [intl.relativetimeformat]: https://github.com/tc39/proposal-intl-relative-time
