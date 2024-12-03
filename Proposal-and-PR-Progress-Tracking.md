@@ -69,10 +69,10 @@ Legend:
 |#846| [Normative: Normative: Canonicalize value of extension in ApplyUnicodeExtensionToTag](https://github.com/tc39/ecma402/pull/846)|:heavy_check_mark:|[:heavy_check_mark:](#846-ecma402)|[:heavy_check_mark:][#846-tests]|:heavy_minus_sign:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |#877| [Normative: specify time zone ID requirements to reduce divergence between engines](https://github.com/tc39/ecma402/pull/877)|[:heavy_check_mark:][#877-tc39]|[:heavy_check_mark:][#877-ecma402]|||[:heavy_check_mark:][#877-sm] (135)||
 |#881| [Normative: Canonicalize value of extension in ApplyUnicodeExtensionToTag ](https://github.com/tc39/ecma402/pull/881)|:heavy_check_mark:|[:heavy_check_mark:](#881-ecma402)|[:heavy_check_mark:][#881-tests]||:heavy_check_mark:||
-|#918| [Normative: Explicitly designate sort order for plural categories returned by Intl.PluralRules.prototype.resolvedOptions](https://github.com/tc39/ecma402/pull/918)|:heavy_check_mark:|[:heavy_check_mark:](#918-ecma402)|[:hourglass:][#918-tests]||[:heavy_check_mark:][#918-sm] (135)|[:hourglass:](#918-v8)|||
+|#918| [Normative: Explicitly designate sort order for plural categories returned by Intl.PluralRules.prototype.resolvedOptions](https://github.com/tc39/ecma402/pull/918)|:heavy_check_mark:|[:heavy_check_mark:](#918-ecma402)|[:hourglass:][#918-tests]||[:heavy_check_mark:][#918-sm] (135)|[:heavy_check_mark:](#918-v8) (132)|||
 |#919| [Normative: Fix bug with RelativeTimeFormat and DateTimeFormat not correctly passing "numberingSystem" option to NumberFormat](https://github.com/tc39/ecma402/pull/919)|:heavy_check_mark:|[:heavy_check_mark:](#919-ecma402)|[:heavy_check_mark:][#919-tests]||:heavy_check_mark:|:heavy_check_mark:|
 |#922| [Normative: Allow use of non-ISO 4217 data in CurrencyDigits AO ](https://github.com/tc39/ecma402/pull/922)|:heavy_check_mark:|[:heavy_check_mark:](#922-ecma402)|[:heavy_check_mark:][#922-tests]||:heavy_check_mark:|:heavy_check_mark:|
-|#925| [Normative: When formatting currency values, only use data on the number of minor units used to display that currency when using standard notation. ](https://github.com/tc39/ecma402/pull/925)|:heavy_check_mark:|[:heavy_check_mark:](#925-ecma402)|[:heavy_check_mark:][#925-tests]||[:heavy_check_mark:][#925-sm] (135)|[:hourglass:](#925-v8)|
+|#925| [Normative: When formatting currency values, only use data on the number of minor units used to display that currency when using standard notation. ](https://github.com/tc39/ecma402/pull/925)|:heavy_check_mark:|[:heavy_check_mark:](#925-ecma402)|[:heavy_check_mark:][#925-tests]||[:heavy_check_mark:][#925-sm] (135)|[:heavy_check_mark:](#925-v8) (132)|
 
 #### Open PRs
 
@@ -289,6 +289,7 @@ Legend:
 [#925-ecma402]: https://github.com/tc39/ecma402/blob/main/meetings/notes-2024-09-26.md#normative-when-formatting-currency-values-only-use-data-on-the-number-of-minor-units-used-to-display-that-currency-when-using-standard-notation-925
 [#925-tests]: https://github.com/tc39/test262/pull/4274
 [#925-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1930464
+[#925-v8]: https://issues.chromium.org/issues/372731679
 
 
 ### Finished Proposals
