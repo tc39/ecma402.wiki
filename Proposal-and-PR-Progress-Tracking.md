@@ -59,7 +59,7 @@ Legend:
 |#768| [Normative: Reorder NF resolved option "roundingPriority"](https://github.com/tc39/ecma402/pull/768)|:heavy_check_mark:|[:heavy_check_mark:][#768-ecma402]|[:heavy_check_mark:][#768-tests]|:heavy_check_mark: |[:heavy_check_mark:](#768-sm) (125)|[:heavy_check_mark:][#768-v8] (m117)|[:heavy_check_mark:][#768-jsc]|
 |#786| [Normative: raised maximum fractional digits from 20 to 100](https://github.com/tc39/ecma402/pull/786)|:heavy_check_mark:|[:heavy_check_mark:][#786-ecma402]|[:heavy_check_mark:][#786-tests]|[:heavy_check_mark:](https://github.com/mdn/content/pull/33357)|[:heavy_check_mark:](#786-sm) (121)|[:heavy_check_mark:][#786-v8] (m117)|[:heavy_check_mark:][#786-jsc]|
 |#709| [Normative: Read date-time options only once when creating DateTimeFormat objects](https://github.com/tc39/ecma402/pull/709)|:heavy_check_mark:|[:heavy_check_mark:][#709-ecma402]|[:heavy_check_mark:][#709-tests]||[:heavy_check_mark:](#709-sm) (121)|[:heavy_check_mark:][#709-v8] (m117)|[:heavy_check_mark:][#709-jsc]|
-|#758| [Normative: Change the hourCycle default logic](https://github.com/tc39/ecma402/pull/758)|:heavy_check_mark:|[:heavy_check_mark:][#758-ecma402]|[:heavy_check_mark:][#758-tests]|[:heavy_check_mark:](https://github.com/mdn/content/pull/33343)|:heavy_check_mark:|[:heavy_check_mark:][#758-v8] (m124)|
+|#758| [Normative: Change the hourCycle default logic](https://github.com/tc39/ecma402/pull/758)|:heavy_check_mark:|[:heavy_check_mark:][#758-ecma402]|[:heavy_check_mark:][#758-tests]|[:heavy_check_mark:](https://github.com/mdn/content/pull/33343)|:heavy_check_mark:|[:heavy_check_mark:][#758-v8] (m124)|:heavy_check_mark:|
 
 | PR | Title | TC39 | 402 | Tests | MDN | SM | V8 | JSC |
 |----|-------|------|-----|-------|-----|----|----|-----|
