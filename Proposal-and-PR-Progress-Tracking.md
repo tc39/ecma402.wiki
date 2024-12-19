@@ -78,8 +78,9 @@ Legend:
 
 | PR | Title | TC39 | 402 | Tests | MDN | SM | V8 | JSC | Comments |
 |----|-------|------|-----|-------|-----|----|----|-----|----------|
-
-
+|#929|[Normative: Add 8 new numbering systems for Unicode 16](https://github.com/tc39/ecma402/pull/929)|
+|#942|[Normative: Intl Locale API proposal for Stage 4](https://github.com/tc39/ecma402/pull/942)|
+|#943|[Normative: add Intl.DurationFormat](https://github.com/tc39/ecma402/pull/943)|
 
 [#175]: https://github.com/tc39/ecma402/pull/175
 [#175-tc39]: https://github.com/tc39/notes/blob/master/meetings/2019-10/october-1.md#ecma402-status-updates
@@ -272,8 +273,8 @@ Legend:
 [#846-tests]: https://github.com/tc39/test262/pull/4014
 [#877-tc39]: https://github.com/tc39/ecma402/pull/877#issuecomment-2237364378
 [#877-ecma402]: https://github.com/tc39/ecma402/pull/877#issuecomment-2033065976
-[#877-tests]: 
-[#877-mdn]: 
+[#877-tests]:
+[#877-mdn]:
 [#877-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1930466
 [#881-ecma402]: https://github.com/tc39/ecma402/blob/main/meetings/notes-2024-04-25.md#normative-canonicalize-value-of-extension-in-applyunicodeextensiontotag-881
 [#881-tests]: https://github.com/tc39/test262/pull/4014
@@ -297,34 +298,26 @@ Legend:
 - [2020 Edition](https://github.com/tc39/ecma402/wiki/Finished-Proposals-&-Issues#2020-edition)
 - [2021 Edition](https://github.com/tc39/ecma402/wiki/Finished-Proposals-&-Issues#2021-edition)
 - [2022 Edition](https://github.com/tc39/ecma402/wiki/Finished-Proposals-&-Issues#2022-edition)
+- [2023 Edition](https://github.com/tc39/ecma402/wiki/Finished-Proposals-&-Issues#2023-edition)
 
-### Stage 4 (For 2023 Edition)
+### Stage 4 (For 2025 Edition)
 
 | Proposal                               | Champion   | Tests                          | MDN                | SM                            | V8                                 | JSC                                   | Polyfills                                                                                     | Comments |
 | -------------------------------------- | ---------- | ------------------------------ | ------------------ | ----------------------------- | ---------------------------------- | ------------------------------------- | --------------------------------------------------------------------------------------------- | -------- |
-| [`Intl Enumeration`][intl.enumeration] | Frank Tang | [:heavy_check_mark:][enum-262] | :heavy_check_mark: | [:heavy_check_mark:][enum-sm] | [:heavy_check_mark:][enum-v8](m99) | [:heavy_check_mark:][enum-jsc] (15.4) | [:heavy_check_mark:](https://github.com/formatjs/formatjs/tree/main/packages/intl-enumerator) |          |
-| [`Intl.NumberFormat V3`][intl.numberfmt.v3]  | Shane Carr                     | [:heavy_check_mark:][nfv3-262]             | [:heavy_check_mark:][intl.numberfmt.v3] | [:heavy_check_mark:][nfv3-sm]                                       | [:heavy_check_mark:][nfv3-v8] (m106)     | [:heavy_check_mark:](https://bugs.webkit.org/show_bug.cgi?id=215438) (15.4) | :heavy_check_mark:       |          |
+| [`Intl.DurationFormat`][intl.durationformat] | Ujjwal Sharma, Younies Mahmoud | [:hourglass:][intl.durationformat-test262] | [:hourglass:][intl.durationformat-mdn]  | [:white_check_mark:](https://bugzilla.mozilla.org/show_bug.cgi?id=1648139) | [:heavy_check_mark:][intl.durationformat-v8] (m129)   | [:heavy_check_mark:](https://bugs.webkit.org/show_bug.cgi?id=214794) (16.4)        | [:heavy_check_mark:](https://formatjs.io/docs/polyfills/intl-durationformat)       |          |
+
+
+[intl.durationformat-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=11660
+[intl.durationformat]: https://github.com/tc39/proposal-intl-duration-format
+[intl.durationformat-mdn]: https://github.com/tc39/ecma402-mdn/issues/22
+[intl.durationformat-test262]: https://github.com/tc39/test262/issues/3305
 
 ### Stage 3
 
 | Proposal                                     | Champion                       | Tests                                      | MDN                                     | SM                                                                  | V8                                       | JSC                                                                         | Polyfills | Comments |
 | -------------------------------------------- | ------------------------------ | ------------------------------------------ | --------------------------------------- | ------------------------------------------------------------------- | ---------------------------------------- | --------------------------------------------------------------------------- | --------- | -------- |
 | [`Intl Locale Info`][localeinfo]             | Frank Tang                     | [:heavy_check_mark:][localeinfo-test262]   | [:heavy_check_mark:][localeinfo-mdn]    | [:white_check_mark:][localeinfo-sm]                                 | [:heavy_check_mark:][localeinfo-v8](m99) | [:heavy_check_mark:][localeinfo-jsc] (15.4)                                 | :x:       |          |
-| [`Intl.DurationFormat`][intl.durationformat] | Ujjwal Sharma, Younies Mahmoud | [:hourglass:][intl.durationformat-test262] | [:hourglass:][intl.durationformat-mdn]  | [:white_check_mark:](https://bugzilla.mozilla.org/show_bug.cgi?id=1648139) | [:heavy_check_mark:][intl.durationformat-v8] (m129)   | [:heavy_check_mark:](https://bugs.webkit.org/show_bug.cgi?id=214794) (16.4)        | [:heavy_check_mark:](https://formatjs.io/docs/polyfills/intl-durationformat)       |          |
 
-[intl.listformat]: https://github.com/tc39/proposal-intl-list-format
-[intl.relativetimeformat]: https://github.com/tc39/proposal-intl-relative-time
-[datetimeformat]: https://github.com/tc39/proposal-intl-datetime-style
-[intl.locale]: https://github.com/tc39/proposal-intl-locale
-[formatrange]: https://github.com/fabalbon/proposal-intl-DateTimeFormat-formatRange
-[numberformat]: https://github.com/tc39/proposal-unified-intl-numberformat
-[proposal-intl-displaynames]: https://github.com/tc39/proposal-intl-displaynames
-[intl.segmenter]: https://github.com/tc39/proposal-intl-segmenter
-[segmenter-tests]: https://github.com/tc39/test262/tree/master/test/intl402/Segmenter
-[segmenter-mdn]: https://github.com/tc39/proposal-intl-segmenter/issues/65
-[segmenter-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1423593
-[segmenter-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=6891
-[segmenter-jsc]: https://trac.webkit.org/changeset/266180/webkit
 [localeinfo]: https://github.com/tc39/proposal-intl-locale-info
 [localeinfo-spec]: https://tc39.es/proposal-intl-locale-info/
 [localeinfo-mdn]: https://github.com/tc39/ecma402-mdn/issues/21
@@ -332,28 +325,6 @@ Legend:
 [localeinfo-test262]: https://github.com/tc39/test262/issues/2984
 [localeinfo-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1693576
 [localeinfo-jsc]: https://bugs.webkit.org/show_bug.cgi?id=227830
-[extend-timezonename]: https://github.com/tc39/proposal-intl-extend-timezonename
-[extend-timezonename-spec]: https://tc39.es/proposal-intl-extend-timezonename/
-[extend-timezonename-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=11661
-[extend-timezonename-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1710429
-[extend-timezonename-jsc]: https://bugs.webkit.org/show_bug.cgi?id=227831
-[extend-timezonename-test262]: https://github.com/tc39/test262/issues/2996
-[displaynamesv2-spec]: https://tc39.es/intl-displaynames-v2/
-[displaynamesv2]: https://github.com/tc39/intl-displaynames-v2
-[displaynamesv2-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=11637
-[displaynamesv2-test262]: https://github.com/tc39/test262/issues/2997
-[displaynamesv2-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1693575
-[displaynamesv2-jsc]: https://bugs.webkit.org/show_bug.cgi?id=227832
-[displaynamesv2-mdn]: https://github.com/tc39/ecma402-mdn/issues/23
-[enum-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=10743
-[enum-jsc]: https://bugs.webkit.org/show_bug.cgi?id=214795
-[enum-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1670033
-[enum-262]: https://github.com/tc39/test262/issues/3131
-[intl.enumeration]: https://github.com/tc39/proposal-intl-enumeration
-[intl.enumeration-spec]: https://tc39.es/proposal-intl-enumeration
-[nfv3-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=10776
-[nfv3-262]: https://github.com/tc39/test262/issues/3132
-[nfv3-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1648137
 
 ### Stage 2
 
@@ -365,13 +336,6 @@ _Note: Tests, MDN, SM, V8, and JSC are not required for Stage 2 proposals; howev
 | [`Intl Era and MonthCode Proposal`](https://github.com/FrankYFTang/proposal-intl-era-monthcode)  | Frank Yung-Fong Tang           |[:heavy_check_mark:](https://github.com/tc39/proposal-intl-era-monthcode/blob/main/spec.emu)                                    |          |
 | [`Time Zone Canonicalization`](https://github.com/tc39/proposal-canonical-tz) | Justin Grant, Richard Gibson | PFC, DLM, JHD  | [:heavy_check_mark:](https://tc39.es/proposal-canonical-tz/#sec-canonical-tz-intl) | [:heavy_check_mark:](https://github.com/tc39/test262/pull/3837) | :x: | :x: | :x: | :x: | Asking for Stage 3 in July 2023 |
 
-
-[intl.numberfmt.v3]: https://github.com/tc39/proposal-intl-numberformat-v3
-[intl.numberfmt.v3-mdn]: https://github.com/tc39/ecma402-mdn/issues/24
-[intl.durationformat-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=11660
-[intl.durationformat]: https://github.com/tc39/proposal-intl-duration-format
-[intl.durationformat-mdn]: https://github.com/tc39/ecma402-mdn/issues/22
-[intl.durationformat-test262]: https://github.com/tc39/test262/issues/3305
 
 ### Stage 1
 

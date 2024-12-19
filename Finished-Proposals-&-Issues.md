@@ -1,6 +1,6 @@
 # Finished Proposals
 
-## 2020 Edition 
+## 2020 Edition
 
 | Proposal                                                               | Champion                         | Tests | MDN | SM | V8 | JSC | Polyfills | Comments |
 | ---------------------------------------------------------------------- | -------------------------------- | ----- | --- | -- | -- | -- | --------- | -------- |
@@ -9,7 +9,7 @@
 | [Intl.NumberFormat Unified API Proposal](numberformat)                 | Shane Carr                       | [:heavy_check_mark:](https://github.com/tc39/test262/tree/master/test/intl402/NumberFormat) | [:heavy_check_mark:](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/NumberFormat) | [:heavy_check_mark:](https://bugzilla.mozilla.org/show_bug.cgi?id=1566410) (~70~ [FF78](https://github.com/tc39/ecma402/issues/200#issuecomment-651960337)) | [:heavy_check_mark:](https://bugs.chromium.org/p/v8/issues/detail?id=8515) (m77) | [:heavy_check_mark:](https://bugs.webkit.org/show_bug.cgi?id=209774) (14.1) | [:heavy_check_mark:](https://www.npmjs.com/package/@formatjs/intl-unified-numberformat)
 
 
-## 2021 Edition 
+## 2021 Edition
 
 | Proposal                                                               | Champion                         | Tests | MDN | SM | V8 | JSC | Polyfills | Comments |
 | ---------------------------------------------------------------------- | -------------------------------- | ----- | --- | -- | -- | -- | --------- | -------- |
@@ -18,7 +18,16 @@
 | [Intl.DisplayNames](proposal-intl-displaynames)                        | Frank Tang                       | [:heavy_check_mark:](https://github.com/tc39/test262/tree/master/test/intl402/DisplayNames) | [:heavy_check_mark:](https://github.com/tc39/ecma402-mdn/issues/1) | [:heavy_check_mark:](https://bugzilla.mozilla.org/show_bug.cgi?id=1654116) (FF86) | [:heavy_check_mark:](https://bugs.chromium.org/p/v8/issues/detail?id=8703) (m81) | [:heavy_check_mark:](https://bugs.webkit.org/show_bug.cgi?id=209779) (14.1) | [:heavy_check_mark:](https://www.npmjs.com/package/@formatjs/intl-displaynames) | MERGED |
 | [`DateTimeFormat` `formatRange`](formatrange)                 | Felipe Balbontin               | [:heavy_check_mark:](https://github.com/tc39/test262/tree/master/test/intl402/DateTimeFormat) | [:heavy_check_mark:](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/DateTimeFormat) | [:heavy_check_mark:](https://bugzilla.mozilla.org/show_bug.cgi?id=1653024) (91) | [:heavy_check_mark:](https://bugs.chromium.org/p/v8/issues/detail?id=7729) (m76) | [:heavy_check_mark:](https://bugs.webkit.org/show_bug.cgi?id=213822) (14.1) | [:heavy_check_mark:](https://www.npmjs.com/package/@formatjs/intl-datetimeformat) | MERGED |
 
-## 2022 Edition 
+
+[intl.listformat]: https://github.com/tc39/proposal-intl-list-format
+[intl.relativetimeformat]: https://github.com/tc39/proposal-intl-relative-time
+[datetimeformat]: https://github.com/tc39/proposal-intl-datetime-style
+[intl.locale]: https://github.com/tc39/proposal-intl-locale
+[formatrange]: https://github.com/fabalbon/proposal-intl-DateTimeFormat-formatRange
+[numberformat]: https://github.com/tc39/proposal-unified-intl-numberformat
+[proposal-intl-displaynames]: https://github.com/tc39/proposal-intl-displaynames
+
+## 2022 Edition
 
 | Proposal                                                               | Champion                         | Tests | MDN | SM | V8 | JSC | Polyfills | Comments |
 | ---------------------------------------------------------------------- | -------------------------------- | ----- | --- | -- | -- | -- | --------- | -------- |
@@ -26,4 +35,41 @@
 | [`Extend TimeZoneName Option`](extend-timezonename) | Frank Tang  | [:heavy_check_mark:](extend-timezonename-test262)  |:heavy_check_mark: | [:heavy_check_mark:](extend-timezonename-sm) (91) | [:heavy_check_mark:](extend-timezonename-v8) (m95)| [:heavy_check_mark:](extend-timezonename-jsc) (15.4) | :x: | MERGED |
 | [`Intl.DisplayNames v2`](displaynamesv2) | Frank Tang | [:heavy_check_mark:](displaynamesv2-test262)  |  [:heavy_check_mark:](displaynamesv2-mdn)  | [:heavy_check_mark:](displaynamesv2-sm) (91) | [:heavy_check_mark:](displaynamesv2-v8) (m95) | [:heavy_check_mark:](displaynamesv2-jsc) (15.4) | :x: | MERGED |
 
+[intl.segmenter]: https://github.com/tc39/proposal-intl-segmenter
+[segmenter-tests]: https://github.com/tc39/test262/tree/master/test/intl402/Segmenter
+[segmenter-mdn]: https://github.com/tc39/proposal-intl-segmenter/issues/65
+[segmenter-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1423593
+[segmenter-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=6891
+[segmenter-jsc]: https://trac.webkit.org/changeset/266180/webkit
+[extend-timezonename]: https://github.com/tc39/proposal-intl-extend-timezonename
+[extend-timezonename-spec]: https://tc39.es/proposal-intl-extend-timezonename/
+[extend-timezonename-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=11661
+[extend-timezonename-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1710429
+[extend-timezonename-jsc]: https://bugs.webkit.org/show_bug.cgi?id=227831
+[extend-timezonename-test262]: https://github.com/tc39/test262/issues/2996
+[displaynamesv2-spec]: https://tc39.es/intl-displaynames-v2/
+[displaynamesv2]: https://github.com/tc39/intl-displaynames-v2
+[displaynamesv2-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=11637
+[displaynamesv2-test262]: https://github.com/tc39/test262/issues/2997
+[displaynamesv2-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1693575
+[displaynamesv2-jsc]: https://bugs.webkit.org/show_bug.cgi?id=227832
+[displaynamesv2-mdn]: https://github.com/tc39/ecma402-mdn/issues/23
 
+# 2023 Edition
+
+| Proposal                                                               | Champion                         | Tests | MDN | SM | V8 | JSC | Polyfills | Comments |
+| ---------------------------------------------------------------------- | -------------------------------- | ----- | --- | -- | -- | -- | --------- | -------- |
+| [`Intl Enumeration`][intl.enumeration] | Frank Tang | [:heavy_check_mark:][enum-262] | :heavy_check_mark: | [:heavy_check_mark:][enum-sm] | [:heavy_check_mark:][enum-v8](m99) | [:heavy_check_mark:][enum-jsc] (15.4) | [:heavy_check_mark:](https://github.com/formatjs/formatjs/tree/main/packages/intl-enumerator) |          |
+| [`Intl.NumberFormat V3`][intl.numberfmt.v3]  | Shane Carr                     | [:heavy_check_mark:][nfv3-262]             | [:heavy_check_mark:][intl.numberfmt.v3] | [:heavy_check_mark:][nfv3-sm]                                       | [:heavy_check_mark:][nfv3-v8] (m106)     | [:heavy_check_mark:](https://bugs.webkit.org/show_bug.cgi?id=215438) (15.4) | :heavy_check_mark:       |          |
+
+[enum-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=10743
+[enum-jsc]: https://bugs.webkit.org/show_bug.cgi?id=214795
+[enum-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1670033
+[enum-262]: https://github.com/tc39/test262/issues/3131
+[intl.enumeration]: https://github.com/tc39/proposal-intl-enumeration
+[intl.enumeration-spec]: https://tc39.es/proposal-intl-enumeration
+[nfv3-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=10776
+[nfv3-262]: https://github.com/tc39/test262/issues/3132
+[nfv3-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1648137
+[intl.numberfmt.v3]: https://github.com/tc39/proposal-intl-numberformat-v3
+[intl.numberfmt.v3-mdn]: https://github.com/tc39/ecma402-mdn/issues/24
