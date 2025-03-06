@@ -66,21 +66,29 @@ Legend:
 |#788| [Normative: Allow UTC offset time zones](https://github.com/tc39/ecma402/pull/788)|:heavy_check_mark:|[:heavy_check_mark:][#788-ecma402]|[:heavy_check_mark:][#788-tests]|[:heavy_check_mark:](https://github.com/mdn/content/pull/33341)|[:heavy_check_mark:](#788-sm) (121)|[:heavy_check_mark:][#788-v8] (m120)|
 |#811| [Normative: Fix order of rounding* option reads and resolvedOptions()](https://github.com/tc39/ecma402/pull/811)|:heavy_check_mark:|[:heavy_check_mark:][#811-ecma402]|[:heavy_check_mark:][#811-tests]|:heavy_check_mark:|[:heavy_check_mark:](#811-sm) (125)|[:heavy_check_mark:][#811-v8] (m120)| [:heavy_check_mark:][#811-jsc] |
 |#833| [Normative: Allow locale based ignorePunctuation default](https://github.com/tc39/ecma402/pull/833)|:heavy_check_mark:|[:heavy_check_mark:](#833-ecma402)|[:heavy_check_mark:][#833-tests]|[:heavy_check_mark:](https://github.com/mdn/content/pull/33338)|[:heavy_check_mark:](#833-sm) (121)|[:heavy_check_mark:][#833-v8] (m119)|:heavy_check_mark:||
-|#846| [Normative: Normative: Canonicalize value of extension in ApplyUnicodeExtensionToTag](https://github.com/tc39/ecma402/pull/846)|:heavy_check_mark:|[:heavy_check_mark:](#846-ecma402)|[:heavy_check_mark:][#846-tests]|:heavy_minus_sign:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|#846| [Normative: Canonicalize value of extension in ApplyUnicodeExtensionToTag](https://github.com/tc39/ecma402/pull/846)|:heavy_check_mark:|[:heavy_check_mark:](#846-ecma402)|[:heavy_check_mark:][#846-tests]|:heavy_minus_sign:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |#877| [Normative: specify time zone ID requirements to reduce divergence between engines](https://github.com/tc39/ecma402/pull/877)|[:heavy_check_mark:][#877-tc39]|[:heavy_check_mark:][#877-ecma402]|||[:heavy_check_mark:][#877-sm] (135)||
 |#881| [Normative: Canonicalize value of extension in ApplyUnicodeExtensionToTag ](https://github.com/tc39/ecma402/pull/881)|:heavy_check_mark:|[:heavy_check_mark:][#881-ecma402]|[:heavy_check_mark:][#881-tests]||:heavy_check_mark:||
-|#918| [Normative: Explicitly designate sort order for plural categories returned by Intl.PluralRules.prototype.resolvedOptions](https://github.com/tc39/ecma402/pull/918)|:heavy_check_mark:|[:heavy_check_mark:][#918-ecma402]|[:hourglass:][#918-tests]||[:heavy_check_mark:][#918-sm] (135)|[:heavy_check_mark:][#918-v8] (132)|||
+|#918| [Normative: Explicitly designate sort order for plural categories returned by Intl.PluralRules.prototype.resolvedOptions](https://github.com/tc39/ecma402/pull/918)|:heavy_check_mark:|[:heavy_check_mark:][#918-ecma402]|[:heavy_check_mark:][#918-tests]||[:heavy_check_mark:][#918-sm] (135)|[:heavy_check_mark:][#918-v8] (132)|||
 |#919| [Normative: Fix bug with RelativeTimeFormat and DateTimeFormat not correctly passing "numberingSystem" option to NumberFormat](https://github.com/tc39/ecma402/pull/919)|:heavy_check_mark:|[:heavy_check_mark:][#919-ecma402]|[:heavy_check_mark:][#919-tests]||:heavy_check_mark:|:heavy_check_mark:|
 |#922| [Normative: Allow use of non-ISO 4217 data in CurrencyDigits AO ](https://github.com/tc39/ecma402/pull/922)|:heavy_check_mark:|[:heavy_check_mark:](#922-ecma402)|[:heavy_check_mark:][#922-tests]||:heavy_check_mark:|:heavy_check_mark:|
 |#925| [Normative: When formatting currency values, only use data on the number of minor units used to display that currency when using standard notation. ](https://github.com/tc39/ecma402/pull/925)|:heavy_check_mark:|[:heavy_check_mark:][#925-ecma402]|[:heavy_check_mark:][#925-tests]||[:heavy_check_mark:][#925-sm] (135)|[:heavy_check_mark:][#925-v8] (132)|
+
+| PR | Title | TC39 | 402 | Tests | MDN | SM | V8 | JSC |
+|----|-------|------|-----|-------|-----|----|----|-----|
+|#929| [Normative: Add 8 new numbering systems for Unicode 16][#929] |:heavy_check_mark:|[:heavy_check_mark:][#929-402]|:x:|:x:|:x:|:x:|:x:|
+|#943| [Normative: add Intl.DurationFormat][#943] |:heavy_check_mark:|:heavy_check_mark:|:x:|:x:|:x:|:x:|:x:|
 
 #### Open PRs
 
 | PR | Title | TC39 | 402 | Tests | MDN | SM | V8 | JSC | Comments |
 |----|-------|------|-----|-------|-----|----|----|-----|----------|
-|#929|[Normative: Add 8 new numbering systems for Unicode 16](https://github.com/tc39/ecma402/pull/929)|
-|#942|[Normative: Intl Locale API proposal for Stage 4](https://github.com/tc39/ecma402/pull/942)|
-|#943|[Normative: add Intl.DurationFormat](https://github.com/tc39/ecma402/pull/943)|
+|#780| [Normative: Added note about sets of locales for web browser implementations needing to not change as a result of user behaviour][#780] |:x:|:x:|:x:|:x:|:x:|:x:|:x:|
+|#942| [Normative: Intl Locale API proposal for Stage 4][#942] |:x:|:x:|:x:|:x:|:x:|:x:|:x:|
+|#956| [Normative: Update String toLocale{Lower,Upper}Case to ResolveLocale with best-fit matching][#956] |:x:|:x:|:x:|:x:|:x:|:x:|:x:|
+|#957| [Normative: Don't add default formatting to lone era][#957] |:x:|:x:|:x:|:x:|:x:|:x:|:x:|
+|#958| [Normative: Don't add default formatting to lone timeZoneName][#958] |:x:|:x:|:x:|:x:|:x:|:x:|:x:|
+|#960| [Normative: Add Locale.prototype.getVariants][#960] |:x:|:x:|:x:|:x:|:x:|:x:|:x:|
 
 [#175]: https://github.com/tc39/ecma402/pull/175
 [#175-tc39]: https://github.com/tc39/notes/blob/master/meetings/2019-10/october-1.md#ecma402-status-updates
@@ -251,6 +259,7 @@ Legend:
 [#768-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=14169
 [#768-jsc]: https://commits.webkit.org/267123@main
 [#768-tests]: https://github.com/tc39/test262/pull/3911
+[#780]: https://github.com/tc39/ecma402/pull/780
 [#786-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1855747
 [#786-jsc]: https://github.com/WebKit/WebKit/commit/d4b49d3314c109f14fd981616cdb72c693cd2865
 [#786-tests]: https://github.com/tc39/test262/pull/3875
@@ -291,7 +300,14 @@ Legend:
 [#925-tests]: https://github.com/tc39/test262/pull/4274
 [#925-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1930464
 [#925-v8]: https://issues.chromium.org/issues/372731679
-
+[#929]: https://github.com/tc39/ecma402/pull/929
+[#929-402]: https://github.com/tc39/ecma402/blob/main/meetings/notes-2024-12-19.md#normative-add-8-new-numbering-systems-for-unicode-16-929
+[#942]: https://github.com/tc39/ecma402/pull/942
+[#943]: https://github.com/tc39/ecma402/pull/943
+[#956]: https://github.com/tc39/ecma402/pull/956
+[#957]: https://github.com/tc39/ecma402/pull/957
+[#958]: https://github.com/tc39/ecma402/pull/958
+[#960]: https://github.com/tc39/ecma402/pull/960
 
 ### Finished Proposals
 
@@ -299,8 +315,9 @@ Legend:
 - [2021 Edition](https://github.com/tc39/ecma402/wiki/Finished-Proposals-&-Issues#2021-edition)
 - [2022 Edition](https://github.com/tc39/ecma402/wiki/Finished-Proposals-&-Issues#2022-edition)
 - [2023 Edition](https://github.com/tc39/ecma402/wiki/Finished-Proposals-&-Issues#2023-edition)
+- [2025 Edition](https://github.com/tc39/ecma402/wiki/Finished-Proposals-&-Issues#2025-edition)
 
-### Stage 4 (For 2025 Edition)
+### Stage 4 (For 2026 Edition)
 
 | Proposal                               | Champion   | Tests                          | MDN                | SM                            | V8                                 | JSC                                   | Polyfills                                                                                     | Comments |
 | -------------------------------------- | ---------- | ------------------------------ | ------------------ | ----------------------------- | ---------------------------------- | ------------------------------------- | --------------------------------------------------------------------------------------------- | -------- |
