@@ -304,13 +304,6 @@ Legend:
 
 | Proposal                               | Champion   | Tests                          | MDN                | SM                            | V8                                 | JSC                                   | Polyfills                                                                                     | Comments |
 | -------------------------------------- | ---------- | ------------------------------ | ------------------ | ----------------------------- | ---------------------------------- | ------------------------------------- | --------------------------------------------------------------------------------------------- | -------- |
-| [`Intl.DurationFormat`][intl.durationformat] | Ujjwal Sharma, Younies Mahmoud | [:hourglass:][intl.durationformat-test262] | [:hourglass:][intl.durationformat-mdn]  | [:white_check_mark:](https://bugzilla.mozilla.org/show_bug.cgi?id=1648139) | [:heavy_check_mark:][intl.durationformat-v8] (m129)   | [:heavy_check_mark:](https://bugs.webkit.org/show_bug.cgi?id=214794) (16.4)        | [:heavy_check_mark:](https://formatjs.io/docs/polyfills/intl-durationformat)       |          |
-
-
-[intl.durationformat-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=11660
-[intl.durationformat]: https://github.com/tc39/proposal-intl-duration-format
-[intl.durationformat-mdn]: https://github.com/tc39/ecma402-mdn/issues/22
-[intl.durationformat-test262]: https://github.com/tc39/test262/issues/3305
 
 ### Stage 3
 

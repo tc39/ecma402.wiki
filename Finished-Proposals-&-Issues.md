@@ -73,3 +73,17 @@
 [nfv3-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1648137
 [intl.numberfmt.v3]: https://github.com/tc39/proposal-intl-numberformat-v3
 [intl.numberfmt.v3-mdn]: https://github.com/tc39/ecma402-mdn/issues/24
+
+# 2025 Edition
+
+| Proposal                               | Champion   | Tests                          | MDN                | SM                            | V8                                 | JSC                                   | Polyfills                                                                                     | Comments |
+| -------------------------------------- | ---------- | ------------------------------ | ------------------ | ----------------------------- | ---------------------------------- | ------------------------------------- | --------------------------------------------------------------------------------------------- | -------- |
+| [`Intl.DurationFormat`][intl.durationformat] | Ujjwal Sharma, Younies Mahmoud | [:heavy_check_mark:][intl.durationformat-test262] | [:heavy_check_mark:][intl.durationformat-mdn]  | [:heavy_check_mark:][intl.durationformat-sm] (136) | [:heavy_check_mark:][intl.durationformat-v8] (m129)   | [:heavy_check_mark:][intl.durationformat-jsc] (16.4)        | [:heavy_check_mark:][intl.durationformat-polyfill]       |          |
+
+[intl.durationformat]: https://github.com/tc39/proposal-intl-duration-format
+[intl.durationformat-mdn]: https://github.com/tc39/ecma402-mdn/issues/22
+[intl.durationformat-test262]: https://github.com/tc39/test262/issues/3305
+[intl.durationformat-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1648139
+[intl.durationformat-v8]: https://bugs.chromium.org/p/v8/issues/detail?id=11660
+[intl.durationformat-jsc]: https://bugs.webkit.org/show_bug.cgi?id=214794
+[intl.durationformat-polyfill]: https://formatjs.io/docs/polyfills/intl-durationformat
