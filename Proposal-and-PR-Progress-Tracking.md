@@ -89,6 +89,7 @@ Legend:
 |#957| [Normative: Don't add default formatting to lone era][#957] |:x:|:x:|:x:|:x:|:x:|:x:|:x:|
 |#958| [Normative: Don't add default formatting to lone timeZoneName][#958] |:x:|:x:|:x:|:x:|:x:|:x:|:x:|
 |#960| [Normative: Add Locale.prototype.getVariants][#960] |:x:|:x:|:x:|:x:|:x:|:x:|:x:|
+|#989| [Normative: add notation to PluralRules][#989] |:x:|:x:|:x:|:x:|:x:|:x:|:x:|
 
 [#175]: https://github.com/tc39/ecma402/pull/175
 [#175-tc39]: https://github.com/tc39/notes/blob/master/meetings/2019-10/october-1.md#ecma402-status-updates
@@ -308,6 +309,7 @@ Legend:
 [#957]: https://github.com/tc39/ecma402/pull/957
 [#958]: https://github.com/tc39/ecma402/pull/958
 [#960]: https://github.com/tc39/ecma402/pull/960
+[#989]: https://github.com/tc39/ecma402/pull/989
 
 ### Finished Proposals
 
