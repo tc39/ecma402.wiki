@@ -63,6 +63,7 @@ Legend:
 
 | PR | Title | TC39 | 402 | Tests | MDN | SM | V8 | JSC |
 |----|-------|------|-----|-------|-----|----|----|-----|
+|#780| [Normative: Added note about sets of locales for web browser implementations needing to not change as a result of user behaviour][#780] |:heavy_check_mark:|:heavy_check_mark:|:x:|:x:|:x:|:x:|:x:|
 |#788| [Normative: Allow UTC offset time zones](https://github.com/tc39/ecma402/pull/788)|:heavy_check_mark:|[:heavy_check_mark:][#788-ecma402]|[:heavy_check_mark:][#788-tests]|[:heavy_check_mark:](https://github.com/mdn/content/pull/33341)|[:heavy_check_mark:](#788-sm) (121)|[:heavy_check_mark:][#788-v8] (m120)|
 |#811| [Normative: Fix order of rounding* option reads and resolvedOptions()](https://github.com/tc39/ecma402/pull/811)|:heavy_check_mark:|[:heavy_check_mark:][#811-ecma402]|[:heavy_check_mark:][#811-tests]|:heavy_check_mark:|[:heavy_check_mark:](#811-sm) (125)|[:heavy_check_mark:][#811-v8] (m120)| [:heavy_check_mark:][#811-jsc] |
 |#833| [Normative: Allow locale based ignorePunctuation default](https://github.com/tc39/ecma402/pull/833)|:heavy_check_mark:|[:heavy_check_mark:](#833-ecma402)|[:heavy_check_mark:][#833-tests]|[:heavy_check_mark:](https://github.com/mdn/content/pull/33338)|[:heavy_check_mark:](#833-sm) (121)|[:heavy_check_mark:][#833-v8] (m119)|:heavy_check_mark:||
@@ -78,18 +79,17 @@ Legend:
 |----|-------|------|-----|-------|-----|----|----|-----|
 |#929| [Normative: Add 8 new numbering systems for Unicode 16][#929] |:heavy_check_mark:|[:heavy_check_mark:][#929-402]|:x:|:x:|:x:|:x:|:x:|
 |#943| [Normative: add Intl.DurationFormat][#943] |:heavy_check_mark:|:heavy_check_mark:|:x:|:x:|:x:|:x:|:x:|
+|#960| [Normative: Add Locale.prototype.getVariants][#960] |:heavy_check_mark:|:heavy_check_mark:|:x:|:x:|:x:|:x:|:x:|
+|#989| [Normative: add notation to PluralRules][#989] |[:heavy_check_mark:][#989-tg1]|[:heavy_check_mark:][#989-tg2]|[:hourglass:][#989-tests]|:x:|:x:|:x:|:x:|
 
 #### Open PRs
 
 | PR | Title | TC39 | 402 | Tests | MDN | SM | V8 | JSC | Comments |
 |----|-------|------|-----|-------|-----|----|----|-----|----------|
-|#780| [Normative: Added note about sets of locales for web browser implementations needing to not change as a result of user behaviour][#780] |:x:|:x:|:x:|:x:|:x:|:x:|:x:|
 |#942| [Normative: Intl Locale API proposal for Stage 4][#942] |:x:|:x:|:x:|:x:|:x:|:x:|:x:|
 |#956| [Normative: Update String toLocale{Lower,Upper}Case to ResolveLocale with best-fit matching][#956] |:x:|:x:|:x:|:x:|:x:|:x:|:x:|
 |#957| [Normative: Don't add default formatting to lone era][#957] |:x:|:x:|:x:|:x:|:x:|:x:|:x:|
 |#958| [Normative: Don't add default formatting to lone timeZoneName][#958] |:x:|:x:|:x:|:x:|:x:|:x:|:x:|
-|#960| [Normative: Add Locale.prototype.getVariants][#960] |:x:|:x:|:x:|:x:|:x:|:x:|:x:|
-|#989| [Normative: add notation to PluralRules][#989] |[:heavy_check_mark:][#989-tg1]|[:heavy_check_mark:][#989-tg2]|[:hourglass:][#989-tests]|:x:|:x:|:x:|:x:|
 
 [#175]: https://github.com/tc39/ecma402/pull/175
 [#175-tc39]: https://github.com/tc39/notes/blob/master/meetings/2019-10/october-1.md#ecma402-status-updates
