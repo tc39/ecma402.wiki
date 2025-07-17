@@ -284,7 +284,7 @@ Legend:
 [#877-tc39]: https://github.com/tc39/ecma402/pull/877#issuecomment-2237364378
 [#877-ecma402]: https://github.com/tc39/ecma402/pull/877#issuecomment-2033065976
 [#877-tests]: https://github.com/tc39/test262/pull/4437
-[#877-mdn]:
+[#877-mdn]: TODO
 [#877-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1930466
 [#881-ecma402]: https://github.com/tc39/ecma402/blob/main/meetings/notes-2024-04-25.md#normative-canonicalize-value-of-extension-in-applyunicodeextensiontotag-881
 [#881-tests]: https://github.com/tc39/test262/pull/4014
@@ -294,7 +294,7 @@ Legend:
 [#918-tests]: https://github.com/tc39/test262/pull/4261
 [#919-ecma402]: https://github.com/tc39/ecma402/blob/main/meetings/notes-2024-08-22.md#fix-bug-with-relativetimeformat-not-correctly-passing-numberingsystem-option
 [#919-v8]: https://issues.chromium.org/issues/372731679
-[#919-tests]:https://github.com/tc39/test262/pull/4276
+[#919-tests]: https://github.com/tc39/test262/pull/4276
 [#922-ecma402]: https://github.com/tc39/ecma402/blob/main/meetings/notes-2024-09-26.md#normative-allow-use-of-non-iso-4217-data-in-currencydigits-ao-922
 [#922-tests]: https://github.com/tc39/test262/pull/4285
 [#925-ecma402]: https://github.com/tc39/ecma402/blob/main/meetings/notes-2024-09-26.md#normative-when-formatting-currency-values-only-use-data-on-the-number-of-minor-units-used-to-display-that-currency-when-using-standard-notation-925
