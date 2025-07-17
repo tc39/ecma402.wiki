@@ -84,12 +84,13 @@ Legend:
 
 #### Open PRs
 
-| PR   | Title                                                                                              | TC39 | 402 | Tests | MDN | SM  | V8  | JSC | Comments |
-| ---- | -------------------------------------------------------------------------------------------------- | ---- | --- | ----- | --- | --- | --- | --- | -------- |
-| #942 | [Normative: Intl Locale API proposal for Stage 4][#942]                                            | :x:  | :x: | :x:   | :x: | :x: | :x: | :x: |
-| #956 | [Normative: Update String toLocale{Lower,Upper}Case to ResolveLocale with best-fit matching][#956] | :x:  | :x: | :x:   | :x: | :x: | :x: | :x: |
-| #957 | [Normative: Don't add default formatting to lone era][#957]                                        | :x:  | :x: | :x:   | :x: | :x: | :x: | :x: |
-| #958 | [Normative: Don't add default formatting to lone timeZoneName][#958]                               | :x:  | :x: | :x:   | :x: | :x: | :x: | :x: |
+| PR    | Title                                                                                              | TC39 | 402 | Tests | MDN | SM  | V8  | JSC | Comments |
+| ----- | -------------------------------------------------------------------------------------------------- | ---- | --- | ----- | --- | --- | --- | --- | -------- |
+| #942  | [Normative: Intl Locale API proposal for Stage 4][#942]                                            | :x:  | :x: | :x:   | :x: | :x: | :x: | :x: |
+| #956  | [Normative: Update String toLocale{Lower,Upper}Case to ResolveLocale with best-fit matching][#956] | :x:  | :x: | :x:   | :x: | :x: | :x: | :x: |
+| #957  | [Normative: Don't add default formatting to lone era][#957]                                        | :x:  | :x: | :x:   | :x: | :x: | :x: | :x: |
+| #958  | [Normative: Don't add default formatting to lone timeZoneName][#958]                               | :x:  | :x: | :x:   | :x: | :x: | :x: | :x: |
+| #1015 | [Normative: Add missing name property for %IntlSegmentsPrototype%[%Symbol.iterator%]][#1015]       | :x:  | :x: | :x:   | :x: | :x: | :x: | :x: |
 
 [#175]: https://github.com/tc39/ecma402/pull/175
 [#175-tc39]: https://github.com/tc39/notes/blob/master/meetings/2019-10/october-1.md#ecma402-status-updates
@@ -313,6 +314,7 @@ Legend:
 [#989-tg1]: https://github.com/tc39/ecma402/pull/989#issuecomment-2802253182
 [#989-tg2]: https://github.com/tc39/ecma402/blob/main/meetings/notes-2025-04-03.md#normative-add-notation-to-pluralrules-989
 [#989-tests]: https://github.com/tc39/test262/pull/4455
+[#1015]: https://github.com/tc39/ecma402/pull/1015
 
 ### Finished Proposals
 
