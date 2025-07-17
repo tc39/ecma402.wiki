@@ -329,9 +329,10 @@ Legend:
 
 ### Stage 3
 
-| Proposal                         | Champion   | Tests                                    | MDN                                  | SM                                  | V8                                       | JSC                                         | Polyfills | Comments |
-| -------------------------------- | ---------- | ---------------------------------------- | ------------------------------------ | ----------------------------------- | ---------------------------------------- | ------------------------------------------- | --------- | -------- |
-| [`Intl Locale Info`][localeinfo] | Frank Tang | [:heavy_check_mark:][localeinfo-test262] | [:heavy_check_mark:][localeinfo-mdn] | [:white_check_mark:][localeinfo-sm] | [:heavy_check_mark:][localeinfo-v8](m99) | [:heavy_check_mark:][localeinfo-jsc] (15.4) | :x:       |          |
+| Proposal                                                                      | Champion                     | Tests                                                           | MDN                                  | SM                                  | V8                                       | JSC                                         | Polyfills | Comments |
+| ----------------------------------------------------------------------------- | ---------------------------- | --------------------------------------------------------------- | ------------------------------------ | ----------------------------------- | ---------------------------------------- | ------------------------------------------- | --------- | -------- |
+| [`Intl Locale Info`][localeinfo]                                              | Frank Tang                   | [:heavy_check_mark:][localeinfo-test262]                        | [:heavy_check_mark:][localeinfo-mdn] | [:white_check_mark:][localeinfo-sm] | [:heavy_check_mark:][localeinfo-v8](m99) | [:heavy_check_mark:][localeinfo-jsc] (15.4) | :x:       |          |
+| [`Time Zone Canonicalization`](https://github.com/tc39/proposal-canonical-tz) | Justin Grant, Richard Gibson | [:heavy_check_mark:](https://github.com/tc39/test262/pull/3837) | :x:                                  | :x:                                 | :x:                                      | :x:                                         | :x:       |          |
 
 [localeinfo]: https://github.com/tc39/proposal-intl-locale-info
 [localeinfo-spec]: https://tc39.es/proposal-intl-locale-info/
@@ -345,26 +346,27 @@ Legend:
 
 _Note: Tests, MDN, SM, V8, and JSC are not required for Stage 2 proposals; however, they may be written as an early proof-of-concept._
 
-| Proposal                                                                                        | Champion                     | Stage 3 Reviewers                                                                            | Spec                                                                               | Tests                                                           | MDN | SM  | V8  | JSC | Comments                        |
-| ----------------------------------------------------------------------------------------------- | ---------------------------- | -------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- | --------------------------------------------------------------- | --- | --- | --- | --- | ------------------------------- |
-| [`eraDisplay option for Intl.DateTimeFormat`][eradisplay]                                       | Louis-Aime                   | EAO and DLM                                                                                  | ⌛                                                                                 | :x:                                                             | :x: | :x: | :x: | :x: |
-| [`Intl Era and MonthCode Proposal`](https://github.com/FrankYFTang/proposal-intl-era-monthcode) | Frank Yung-Fong Tang         | [:heavy_check_mark:](https://github.com/tc39/proposal-intl-era-monthcode/blob/main/spec.emu) |                                                                                    |
-| [`Time Zone Canonicalization`](https://github.com/tc39/proposal-canonical-tz)                   | Justin Grant, Richard Gibson | PFC, DLM, JHD                                                                                | [:heavy_check_mark:](https://tc39.es/proposal-canonical-tz/#sec-canonical-tz-intl) | [:heavy_check_mark:](https://github.com/tc39/test262/pull/3837) | :x: | :x: | :x: | :x: | Asking for Stage 3 in July 2023 |
+| Proposal                                                                                        | Champion             | Stage 3 Reviewers                                                                            | Spec | Tests | MDN | SM  | V8  | JSC | Comments |
+| ----------------------------------------------------------------------------------------------- | -------------------- | -------------------------------------------------------------------------------------------- | ---- | ----- | --- | --- | --- | --- | -------- |
+| [`eraDisplay option for Intl.DateTimeFormat`][eradisplay]                                       | Louis-Aime           | EAO and DLM                                                                                  | ⌛   | :x:   | :x: | :x: | :x: | :x: |
+| [`Intl Era and MonthCode Proposal`](https://github.com/FrankYFTang/proposal-intl-era-monthcode) | Frank Yung-Fong Tang | [:heavy_check_mark:](https://github.com/tc39/proposal-intl-era-monthcode/blob/main/spec.emu) |      |
 
 ### Stage 1
 
-| Proposal                                               | Champion               | Spec                                                | Comments |
-| ------------------------------------------------------ | ---------------------- | --------------------------------------------------- | -------- |
-| [`Smart Unit Preferences`][smartunit]                  | Younies Mahmoud        | :x:                                                 |          |
-| [`Intl.LocaleMatcher`][localematcher]                  | Long Ho                | :x:                                                 |          |
-| [`Intl.Segmenter v2`][segmenter-v2]                    | Frank Yung-fong Tang   | [:heavy_check_mark:][segmenter-v2-spec]             |          |
-| [`Intl.MessageFormat`][messageformat]                  | Eemeli Aro & Dan Minor | :x:                                                 |          |
-| [`Unit Conversion`][unitconversion]                    | Younies Mahmoud        | :x:                                                 |          |
-| [`Intl.MessageFormat.parseResource`][messageformat]    | Eemeli Aro             | :x:                                                 |          |
-| [`Intl.ZonedDateTimeFormat`][intl.zoneddatetimeformat] | Frank Yung-Fong Tang   | [:heavy_check_mark:][intl.zoneddatetimeformat-spec] |          |
+| Proposal                                               | Champion                   | Spec                                                | Comments |
+| ------------------------------------------------------ | -------------------------- | --------------------------------------------------- | -------- |
+| [Smart Unit Preferences][smartunit]                    | Younies Mahmoud            | :x:                                                 |          |
+| [`Intl.LocaleMatcher`][localematcher]                  | Long Ho                    | :x:                                                 |          |
+| [`Intl.Segmenter` v2][segmenter-v2]                    | Frank Yung-fong Tang       | [:heavy_check_mark:][segmenter-v2-spec]             |          |
+| [`Intl.MessageFormat`][messageformat]                  | Eemeli Aro & Ujjwal Sharma | [:hourglass:][messageformat-spec]                   |          |
+| [`Intl.MessageFormat.parseResource`][messageresource]  | Eemeli Aro                 | :x:                                                 |          |
+| [`Unit Conversion`][unitconversion]                    | Younies Mahmoud            | :x:                                                 |          |
+| [`Intl.ZonedDateTimeFormat`][intl.zoneddatetimeformat] | Frank Yung-Fong Tang       | [:heavy_check_mark:][intl.zoneddatetimeformat-spec] |          |
+| [Representing Measures][measure]                       | Ben Allen                  | [:hourglass:][measure-spec]                         |          |
 
 [messageresource]: https://github.com/tc39/proposal-intl-message-resource
-[messageformat]: https://github.com/dminor/proposal-intl-messageformat
+[messageformat]: https://github.com/tc39/proposal-intl-messageformat
+[messageformat-spec]: https://tc39.es/proposal-intl-messageformat/
 [smartunit]: https://github.com/tc39/proposal-smart-unit-preferences
 [eradisplay]: https://github.com/tc39/proposal-intl-eradisplay
 [localematcher]: https://github.com/tc39/proposal-intl-localematcher
@@ -373,3 +375,5 @@ _Note: Tests, MDN, SM, V8, and JSC are not required for Stage 2 proposals; howev
 [unitconversion]: https://github.com/younies/unit-conversion-proposal
 [intl.zoneddatetimeformat]: https://github.com/FrankYFTang/intl-zoneddatetimeformat
 [intl.zoneddatetimeformat-spec]: https://frankyftang.github.io/intl-zoneddatetimeformat/
+[measure]: https://github.com/tc39/proposal-measure
+[measure-spec]: https://tc39.es/proposal-measure/
