@@ -283,7 +283,7 @@ Legend:
 [#846-tests]: https://github.com/tc39/test262/pull/4014
 [#877-tc39]: https://github.com/tc39/ecma402/pull/877#issuecomment-2237364378
 [#877-ecma402]: https://github.com/tc39/ecma402/pull/877#issuecomment-2033065976
-[#877-tests]:
+[#877-tests]: https://github.com/tc39/test262/pull/4437
 [#877-mdn]:
 [#877-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1930466
 [#881-ecma402]: https://github.com/tc39/ecma402/blob/main/meetings/notes-2024-04-25.md#normative-canonicalize-value-of-extension-in-applyunicodeextensiontotag-881
@@ -346,10 +346,18 @@ Legend:
 
 _Note: Tests, MDN, SM, V8, and JSC are not required for Stage 2 proposals; however, they may be written as an early proof-of-concept._
 
-| Proposal                                                                                        | Champion             | Stage 3 Reviewers                                                                            | Spec | Tests | MDN | SM  | V8  | JSC | Comments |
-| ----------------------------------------------------------------------------------------------- | -------------------- | -------------------------------------------------------------------------------------------- | ---- | ----- | --- | --- | --- | --- | -------- |
-| [`eraDisplay option for Intl.DateTimeFormat`][eradisplay]                                       | Louis-Aime           | EAO and DLM                                                                                  | ⌛   | :x:   | :x: | :x: | :x: | :x: |
-| [`Intl Era and MonthCode Proposal`](https://github.com/FrankYFTang/proposal-intl-era-monthcode) | Frank Yung-Fong Tang | [:heavy_check_mark:](https://github.com/tc39/proposal-intl-era-monthcode/blob/main/spec.emu) |      |
+| Proposal                                                  | Champion             | Stage 3 Reviewers | Spec                                 | Tests | MDN | SM  | V8  | JSC | Comments |
+| --------------------------------------------------------- | -------------------- | ----------------- | ------------------------------------ | ----- | --- | --- | --- | --- | -------- |
+| [`eraDisplay option for Intl.DateTimeFormat`][eradisplay] | Louis-Aime           | EAO and DLM       | [:hourglass:][eradisplay-spec]       | :x:   | :x: | :x: | :x: | :x: |
+| [`Intl Era and MonthCode Proposal`][era-monthcode]        | Frank Yung-Fong Tang | EAO and SFC       | [:hourglass:][era-monthcode-spec]    | :x:   | :x: | :x: | :x: | :x: |
+| [More Currency Display Choices][currency-display]         | Eemeli Aro           |                   | [:hourglass:][currency-display-spec] | :x:   | :x: | :x: | :x: | :x: |
+
+[eradisplay]: https://github.com/tc39/proposal-intl-eradisplay
+[eradisplay-spec]: https://github.com/tc39/proposal-intl-eradisplay/blob/main/spec.emu
+[era-monthcode]: https://github.com/FrankYFTang/proposal-intl-era-monthcode
+[era-monthcode-spec]: https://tc39.es/proposal-intl-era-monthcode/
+[currency-display]: https://github.com/tc39/proposal-intl-currency-display-choices
+[currency-display-spec]: https://tc39.es/proposal-intl-currency-display-choices/
 
 ### Stage 1
 
@@ -363,12 +371,12 @@ _Note: Tests, MDN, SM, V8, and JSC are not required for Stage 2 proposals; howev
 | [`Unit Conversion`][unitconversion]                    | Younies Mahmoud            | :x:                                                 |          |
 | [`Intl.ZonedDateTimeFormat`][intl.zoneddatetimeformat] | Frank Yung-Fong Tang       | [:heavy_check_mark:][intl.zoneddatetimeformat-spec] |          |
 | [Representing Measures][measure]                       | Ben Allen                  | [:hourglass:][measure-spec]                         |          |
+| [Keep trailing zeros][trailing-zeros]                  | Eemeli Aro                 | [:hourglass:][trailing-zeros-spec]                  |          |
 
 [messageresource]: https://github.com/tc39/proposal-intl-message-resource
 [messageformat]: https://github.com/tc39/proposal-intl-messageformat
 [messageformat-spec]: https://tc39.es/proposal-intl-messageformat/
 [smartunit]: https://github.com/tc39/proposal-smart-unit-preferences
-[eradisplay]: https://github.com/tc39/proposal-intl-eradisplay
 [localematcher]: https://github.com/tc39/proposal-intl-localematcher
 [segmenter-v2]: https://github.com/FrankYFTang/proposal-intl-segmenter-v2
 [segmenter-v2-spec]: https://tc39-transfer.github.io/proposal-intl-segmenter-v2
@@ -377,3 +385,5 @@ _Note: Tests, MDN, SM, V8, and JSC are not required for Stage 2 proposals; howev
 [intl.zoneddatetimeformat-spec]: https://frankyftang.github.io/intl-zoneddatetimeformat/
 [measure]: https://github.com/tc39/proposal-measure
 [measure-spec]: https://tc39.es/proposal-measure/
+[trailing-zeros]: https://github.com/tc39/proposal-intl-keep-trailing-zeros
+[trailing-zeros-spec]: http://tc39.es/proposal-intl-keep-trailing-zeros/
