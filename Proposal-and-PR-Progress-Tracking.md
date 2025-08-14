@@ -91,6 +91,8 @@ Legend:
 | #957  | [Normative: Don't add default formatting to lone era][#957]                                        | :x:  | :x: | :x:   | :x: | :x: | :x: | :x: |
 | #958  | [Normative: Don't add default formatting to lone timeZoneName][#958]                               | :x:  | :x: | :x:   | :x: | :x: | :x: | :x: |
 | #1015 | [Normative: Add missing name property for %IntlSegmentsPrototype%[%Symbol.iterator%]][#1015]       | :x:  | :x: | :x:   | :x: | :x: | :x: | :x: |
+| #1019 | [Normative: Add [[CompactDisplay]] slot to Intl.PluralRules][#1019]                                | :x:  | :x: | :x:   | :x: | :x: | :x: | :x: |
+| #1022 | [Normative: Increase limits on Intl MV and explicitly limit significant digits][#1022]             | :x:  | :x: | :x:   | :x: | :x: | :x: | :x: |
 
 [#175]: https://github.com/tc39/ecma402/pull/175
 [#175-tc39]: https://github.com/tc39/notes/blob/master/meetings/2019-10/october-1.md#ecma402-status-updates
@@ -315,6 +317,8 @@ Legend:
 [#989-tg2]: https://github.com/tc39/ecma402/blob/main/meetings/notes-2025-04-03.md#normative-add-notation-to-pluralrules-989
 [#989-tests]: https://github.com/tc39/test262/pull/4455
 [#1015]: https://github.com/tc39/ecma402/pull/1015
+[#1019]: https://github.com/tc39/ecma402/pull/1019
+[#1022]: https://github.com/tc39/ecma402/pull/1022
 
 ### Finished Proposals
 
@@ -335,6 +339,8 @@ Legend:
 | ----------------------------------------------------------------------------- | ---------------------------- | --------------------------------------------------------------- | ------------------------------------ | ----------------------------------- | ---------------------------------------- | ------------------------------------------- | --------- | -------- |
 | [`Intl Locale Info`][localeinfo]                                              | Frank Tang                   | [:heavy_check_mark:][localeinfo-test262]                        | [:heavy_check_mark:][localeinfo-mdn] | [:white_check_mark:][localeinfo-sm] | [:heavy_check_mark:][localeinfo-v8](m99) | [:heavy_check_mark:][localeinfo-jsc] (15.4) | :x:       |          |
 | [`Time Zone Canonicalization`](https://github.com/tc39/proposal-canonical-tz) | Justin Grant, Richard Gibson | [:heavy_check_mark:](https://github.com/tc39/test262/pull/3837) | :x:                                  | :x:                                 | :x:                                      | :x:                                         | :x:       |          |
+| [`Intl Era and MonthCode Proposal`][era-monthcode]                            | Frank Yung-Fong Tang         | :x:                                                             | :x:                                  | :x:                                 | :x:                                      | :x:                                         | :x:       |          |
+
 
 [localeinfo]: https://github.com/tc39/proposal-intl-locale-info
 [localeinfo-spec]: https://tc39.es/proposal-intl-locale-info/
@@ -343,21 +349,20 @@ Legend:
 [localeinfo-test262]: https://github.com/tc39/test262/issues/2984
 [localeinfo-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1693576
 [localeinfo-jsc]: https://bugs.webkit.org/show_bug.cgi?id=227830
+[era-monthcode]: https://github.com/tc39/proposal-intl-era-monthcode
+[era-monthcode-spec]: https://tc39.es/proposal-intl-era-monthcode/
 
 ### Stage 2
 
 _Note: Tests, MDN, SM, V8, and JSC are not required for Stage 2 proposals; however, they may be written as an early proof-of-concept._
 
-| Proposal                                                  | Champion             | Stage 3 Reviewers | Spec                                 | Tests | MDN | SM  | V8  | JSC | Comments |
-| --------------------------------------------------------- | -------------------- | ----------------- | ------------------------------------ | ----- | --- | --- | --- | --- | -------- |
-| [`eraDisplay option for Intl.DateTimeFormat`][eradisplay] | Louis-Aime           | EAO and DLM       | [:hourglass:][eradisplay-spec]       | :x:   | :x: | :x: | :x: | :x: |
-| [`Intl Era and MonthCode Proposal`][era-monthcode]        | Frank Yung-Fong Tang | EAO and SFC       | [:hourglass:][era-monthcode-spec]    | :x:   | :x: | :x: | :x: | :x: |
-| [More Currency Display Choices][currency-display]         | Eemeli Aro           |                   | [:hourglass:][currency-display-spec] | :x:   | :x: | :x: | :x: | :x: |
+| Proposal                                                  | Champion             | Stage 2.7 Reviewers | Spec                                 | Tests | MDN | SM  | V8  | JSC | Comments |
+| --------------------------------------------------------- | -------------------- | ------------------- | ------------------------------------ | ----- | --- | --- | --- | --- | -------- |
+| [`eraDisplay option for Intl.DateTimeFormat`][eradisplay] | Louis-Aime           | EAO and DLM         | [:hourglass:][eradisplay-spec]       | :x:   | :x: | :x: | :x: | :x: |
+| [More Currency Display Choices][currency-display]         | Eemeli Aro           |                     | [:hourglass:][currency-display-spec] | :x:   | :x: | :x: | :x: | :x: |
 
 [eradisplay]: https://github.com/tc39/proposal-intl-eradisplay
 [eradisplay-spec]: https://github.com/tc39/proposal-intl-eradisplay/blob/main/spec.emu
-[era-monthcode]: https://github.com/FrankYFTang/proposal-intl-era-monthcode
-[era-monthcode-spec]: https://tc39.es/proposal-intl-era-monthcode/
 [currency-display]: https://github.com/tc39/proposal-intl-currency-display-choices
 [currency-display-spec]: https://tc39.es/proposal-intl-currency-display-choices/
 
