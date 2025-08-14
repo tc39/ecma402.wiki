@@ -351,6 +351,8 @@ Legend:
 
 ### Stage 2.7
 
+_Note: SM, V8, and JSC are not required for Stage 2.7 proposals; however, they may be written as an early proof-of-concept._
+
 | Proposal                                           | Champion             | Tests | MDN | SM  | V8  | JSC | Polyfills | Comments |
 | -------------------------------------------------- | -------------------- | ----- | --- | --- | --- | --- | --------- | -------- |
 | [`Intl Era and MonthCode Proposal`][era-monthcode] | Frank Yung-Fong Tang | :x:   | :x: | :x: | :x: | :x: | :x:       |          |
