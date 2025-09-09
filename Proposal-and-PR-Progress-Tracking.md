@@ -385,7 +385,7 @@ _Note: Tests, MDN, SM, V8, and JSC are not required for Stage 2 proposals; howev
 | [`Intl.MessageFormat.parseResource`][messageresource]  | Eemeli Aro                 | :x:                                                 |          |
 | [`Unit Conversion`][unitconversion]                    | Younies Mahmoud            | :x:                                                 |          |
 | [`Intl.ZonedDateTimeFormat`][intl.zoneddatetimeformat] | Frank Yung-Fong Tang       | [:heavy_check_mark:][intl.zoneddatetimeformat-spec] |          |
-| [Amount][amount]                       | Ben Allen                  | [:hourglass:][measure-spec]                         |          |
+| [Amount][amount]                       | Ben Allen                  | [:hourglass:][amount-spec]                         |          |
 | [Keep trailing zeros][trailing-zeros]                  | Eemeli Aro                 | [:hourglass:][trailing-zeros-spec]                  |          |
 
 [messageresource]: https://github.com/tc39/proposal-intl-message-resource
