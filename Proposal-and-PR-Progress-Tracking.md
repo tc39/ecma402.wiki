@@ -321,7 +321,7 @@ Legend:
 [#1015]: https://github.com/tc39/ecma402/pull/1015
 [#1019]: https://github.com/tc39/ecma402/pull/1019
 [#1022]: https://github.com/tc39/ecma402/pull/1022
-[#1026]  https://github.com/tc39/ecma402/pull/1026   
+[#1026]:  https://github.com/tc39/ecma402/pull/1026   
 
 ### Finished Proposals
 
