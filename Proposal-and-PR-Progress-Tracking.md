@@ -99,7 +99,7 @@ Legend:
 | #957  | [Normative: Don't add default formatting to lone era][#957]                                        | :x:  | :x: | :x:   | :x: | :x: | :x: | :x: |
 | #958  | [Normative: Don't add default formatting to lone timeZoneName][#958]                               | :x:  | :x: | :x:   | :x: | :x: | :x: | :x: |
 | #1015 | [Normative: Add missing name property for %IntlSegmentsPrototype%[%Symbol.iterator%]][#1015]       | :x:  | :x: | :x:   | :x: | :x: | :x: | :x: |
-| #1019 | [Normative: Add [[CompactDisplay]] slot to Intl.PluralRules][#1019]                                | :x:  | :heavy_check_mark: | :x:   | :x: | :x: | :x: | :x: |
+| #1019 | [Normative: Add CompactDisplay slot to Intl.PluralRules][#1019]                                | :x:  | :heavy_check_mark: | :x:   | :x: | :x: | :x: | :x: |
 | #1022 | [Normative: Increase limits on Intl MV and explicitly limit significant digits][#1022]             | :x:  | :x: | :x:   | :x: | :x: | :x: | :x: |
 | #1026 | [Normative: Make Intl.PluralRules ResolvePlural and associated AOs take Intl mathematical values rather than Numbers ][#1026]             | :x:  | :x: | :x:   | :x: | :x: | :x: | :x: |
 
