@@ -85,7 +85,7 @@ Legend:
 
 | PR   | Title                                                         | TC39                           | 402                            | Tests                     | MDN | SM  | V8  | JSC |
 | ---- | ------------------------------------------------------------- | ------------------------------ | ------------------------------ | ------------------------- | --- | --- | --- | --- |
-| #929 | [Normative: Add 8 new numbering systems for Unicode 16][#929] | :heavy_check_mark:             | [:heavy_check_mark:][#929-402] | :x:                       | :x: | :x: | :x: | :x: |
+| #929 | [Normative: Add 8 new numbering systems for Unicode 16][#929] | [:heavy_check_mark:][#929-tc39]  | [:heavy_check_mark:][#929-402] | [:hourglass:][#929-tests]                     | :x: | :x: | :x: | :x: |
 | #943 | [Normative: add Intl.DurationFormat][#943]                    | :heavy_check_mark:             | :heavy_check_mark:             | :x:                       | :x: | :x: | :x: | :x: |
 | #960 | [Normative: Add get Locale.prototype.variants][#960]          | [:heavy_check_mark:][#960-tc39]             | [:heavy_check_mark:][#960-ecma402]             | [:heavy_check_mark:][#960-tests]                       | :x: | :x: | [:hourglass:][#960-v8] | :x: |
 | #989 | [Normative: add notation to PluralRules][#989]                | [:heavy_check_mark:][#989-tg1] | [:heavy_check_mark:][#989-tg2] | [:hourglass:][#989-tests] | :x: | :x: | :x: | :x: |
@@ -300,6 +300,7 @@ Legend:
 [#919-ecma402]: https://github.com/tc39/ecma402/blob/main/meetings/notes-2024-08-22.md#fix-bug-with-relativetimeformat-not-correctly-passing-numberingsystem-option
 [#919-v8]: https://issues.chromium.org/issues/372731679
 [#919-tests]: https://github.com/tc39/test262/pull/4276
+[#922-tc39]: https://github.com/tc39/notes/blob/main/meetings/2025-05/may-28.md#normative-add-8-new-numbering-systems-for-unicode-16-ecma402929
 [#922-ecma402]: https://github.com/tc39/ecma402/blob/main/meetings/notes-2024-09-26.md#normative-allow-use-of-non-iso-4217-data-in-currencydigits-ao-922
 [#922-tests]: https://github.com/tc39/test262/pull/4285
 [#925-ecma402]: https://github.com/tc39/ecma402/blob/main/meetings/notes-2024-09-26.md#normative-when-formatting-currency-values-only-use-data-on-the-number-of-minor-units-used-to-display-that-currency-when-using-standard-notation-925
@@ -308,6 +309,7 @@ Legend:
 [#925-v8]: https://issues.chromium.org/issues/372731679
 [#929]: https://github.com/tc39/ecma402/pull/929
 [#929-402]: https://github.com/tc39/ecma402/blob/main/meetings/notes-2024-12-19.md#normative-add-8-new-numbering-systems-for-unicode-16-929
+[#929-tests]: https://github.com/tc39/test262/pull/4560
 [#942]: https://github.com/tc39/ecma402/pull/942
 [#943]: https://github.com/tc39/ecma402/pull/943
 [#956]: https://github.com/tc39/ecma402/pull/956
