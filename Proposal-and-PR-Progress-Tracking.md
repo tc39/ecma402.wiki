@@ -87,7 +87,7 @@ Legend:
 | ---- | ------------------------------------------------------------- | ------------------------------ | ------------------------------ | ------------------------- | --- | --- | --- | --- |
 | #929 | [Normative: Add 8 new numbering systems for Unicode 16][#929] | :heavy_check_mark:             | [:heavy_check_mark:][#929-402] | :x:                       | :x: | :x: | :x: | :x: |
 | #943 | [Normative: add Intl.DurationFormat][#943]                    | :heavy_check_mark:             | :heavy_check_mark:             | :x:                       | :x: | :x: | :x: | :x: |
-| #960 | [Normative: Add get Locale.prototype.variants][#960]          | [:heavy_check_mark:][#960-tc39]             | [:heavy_check_mark:][#960-ecma402]             | [:heavy_check_mark:][#960-tests]                       | :x: | :x: | :x: | :x: |
+| #960 | [Normative: Add get Locale.prototype.variants][#960]          | [:heavy_check_mark:][#960-tc39]             | [:heavy_check_mark:][#960-ecma402]             | [:heavy_check_mark:][#960-tests]                       | :x: | :x: | [:hourglass:][#960-v8] | :x: |
 | #989 | [Normative: add notation to PluralRules][#989]                | [:heavy_check_mark:][#989-tg1] | [:heavy_check_mark:][#989-tg2] | [:hourglass:][#989-tests] | :x: | :x: | :x: | :x: |
 
 #### Open PRs
@@ -317,6 +317,7 @@ Legend:
 [#960-ecma402]: https://github.com/tc39/ecma402/blob/main/meetings/notes-2025-05-08.md#normative-add-localeprototypegetvariants-960
 [#960-tc39]: https://github.com/tc39/notes/blob/main/meetings/2025-05/may-28.md#normative-add-intllocaleprototypevariants-ecma402960
 [#960-tests]: https://github.com/tc39/test262/pull/4474
+[#960-v8]: https://chromestatus.com/feature/4709921706868736
 [#989]: https://github.com/tc39/ecma402/pull/989
 [#989-tg1]: https://github.com/tc39/ecma402/pull/989#issuecomment-2802253182
 [#989-tg2]: https://github.com/tc39/ecma402/blob/main/meetings/notes-2025-04-03.md#normative-add-notation-to-pluralrules-989
