@@ -86,7 +86,7 @@ Legend:
 | PR   | Title                                                         | TC39                           | 402                            | Tests                     | MDN | SM  | V8  | JSC |
 | ---- | ------------------------------------------------------------- | ------------------------------ | ------------------------------ | ------------------------- | --- | --- | --- | --- |
 | #929 | [Normative: Add 8 new numbering systems for Unicode 16][#929] | [:heavy_check_mark:][#929-tc39]  | [:heavy_check_mark:][#929-402] | [:hourglass:][#929-tests]                     | :x: | :x: | :x: | :x: |
-| #943 | [Normative: add Intl.DurationFormat][#943]                    | :heavy_check_mark:             | :heavy_check_mark:             | [:heavy_check_mark:][#943-test262]                    | :x: | :x: | :heavy_check_mark: | :x: |
+| #943 | [Normative: add Intl.DurationFormat][#943]                    | [:heavy_check_mark:][#943-tc39]   | [:heavy_check_mark:][#943-402] | [:heavy_check_mark:][#943-test262]                    | :x: | :x: | [:heavy_check_mark:][#943-v8] | :x: |
 | #960 | [Normative: Add get Locale.prototype.variants][#960]          | [:heavy_check_mark:][#960-tc39]             | [:heavy_check_mark:][#960-ecma402]             | [:heavy_check_mark:][#960-tests]                       | :x: | :x: | [:hourglass:][#960-v8] | :x: |
 | #989 | [Normative: add notation to PluralRules][#989]                | [:heavy_check_mark:][#989-tg1] | [:heavy_check_mark:][#989-tg2] | [:heavy_check_mark:][#989-tests] | :x: | :x: | :x: | :x: |
 
@@ -313,7 +313,10 @@ Legend:
 [#929-tc39]: https://github.com/tc39/notes/blob/main/meetings/2025-05/may-28.md#normative-add-8-new-numbering-systems-for-unicode-16-ecma402929
 [#942]: https://github.com/tc39/ecma402/pull/942
 [#943]: https://github.com/tc39/ecma402/pull/943
-[#943-test262]:https://github.com/tc39/test262/tree/main/test/intl402/DurationFormat
+[#943-test262]: https://github.com/tc39/test262/tree/main/test/intl402/DurationFormat
+[#943-v8]: https://chromestatus.com/feature/5193021205774336
+[#943-402]: https://github.com/tc39/ecma402/blob/main/meetings/notes-2024-11-25.md#intl-durationformat-for-stage-4
+[#943-tc39]:  https://github.com/tc39/notes/blob/main/meetings/2024-12/december-02.md#intldurationformat-for-stage-4
 [#956]: https://github.com/tc39/ecma402/pull/956
 [#957]: https://github.com/tc39/ecma402/pull/957
 [#958]: https://github.com/tc39/ecma402/pull/958
