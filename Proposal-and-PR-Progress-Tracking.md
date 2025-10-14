@@ -85,7 +85,7 @@ Legend:
 
 | PR   | Title                                                         | TC39                           | 402                            | Tests                     | MDN | SM  | V8  | JSC |
 | ---- | ------------------------------------------------------------- | ------------------------------ | ------------------------------ | ------------------------- | --- | --- | --- | --- |
-| #929 | [Normative: Add 8 new numbering systems for Unicode 16][#929] | [:heavy_check_mark:][#929-tc39]  | [:heavy_check_mark:][#929-402] | [:hourglass:][#929-tests]                     | :x: | :x: | :x: | :x: |
+| #929 | [Normative: Add 8 new numbering systems for Unicode 16][#929] | [:heavy_check_mark:][#929-tc39]  | [:heavy_check_mark:][#929-402] | [:hourglass:][#929-tests]                     | :x: | :x: | [:x:][#929-v8] | :x: |
 | #943 | [Normative: add Intl.DurationFormat][#943]                    | [:heavy_check_mark:][#943-tc39]   | [:heavy_check_mark:][#943-402] | [:heavy_check_mark:][#943-test262]                    | :x: | :x: | [:heavy_check_mark:][#943-v8] | :x: |
 | #960 | [Normative: Add get Locale.prototype.variants][#960]          | [:heavy_check_mark:][#960-tc39]             | [:heavy_check_mark:][#960-ecma402]             | [:heavy_check_mark:][#960-tests]                       | :x: | :x: | [:hourglass:][#960-v8] | :x: |
 | #989 | [Normative: add notation to PluralRules][#989]                | [:heavy_check_mark:][#989-tg1] | [:heavy_check_mark:][#989-tg2] | [:heavy_check_mark:][#989-tests] | :x: | :x: | :x: | :x: |
@@ -311,6 +311,7 @@ Legend:
 [#929-402]: https://github.com/tc39/ecma402/blob/main/meetings/notes-2024-12-19.md#normative-add-8-new-numbering-systems-for-unicode-16-929
 [#929-tests]: https://github.com/tc39/test262/pull/4560
 [#929-tc39]: https://github.com/tc39/notes/blob/main/meetings/2025-05/may-28.md#normative-add-8-new-numbering-systems-for-unicode-16-ecma402929
+[#929-v8]: https://issues.chromium.org/issues/399734006
 [#942]: https://github.com/tc39/ecma402/pull/942
 [#943]: https://github.com/tc39/ecma402/pull/943
 [#943-test262]: https://github.com/tc39/test262/tree/main/test/intl402/DurationFormat
