@@ -87,7 +87,7 @@ Legend:
 | ---- | ------------------------------------------------------------- | ------------------------------ | ------------------------------ | ------------------------- | --- | --- | --- | --- |
 | #929 | [Normative: Add 8 new numbering systems for Unicode 16][#929] | [:heavy_check_mark:][#929-tc39]  | [:heavy_check_mark:][#929-402] | [:hourglass:][#929-tests]                     | :x: | :x: | [:x:][#929-v8] | :x: |
 | #943 | [Normative: add Intl.DurationFormat][#943]                    | [:heavy_check_mark:][#943-tc39]   | [:heavy_check_mark:][#943-402] | [:heavy_check_mark:][#943-test262]                    | :x: | :x: | [:heavy_check_mark:][#943-v8] | :x: |
-| #960 | [Normative: Add get Locale.prototype.variants][#960]          | [:heavy_check_mark:][#960-tc39]             | [:heavy_check_mark:][#960-ecma402]             | [:heavy_check_mark:][#960-tests]                       | :x: | :x: | [:hourglass:][#960-v8] | :x: |
+| #960 | [Normative: Add get Locale.prototype.variants][#960]          | [:heavy_check_mark:][#960-tc39]             | [:heavy_check_mark:][#960-ecma402]             | [:heavy_check_mark:][#960-tests]                       | [:heavy_check_mark:](https://github.com/mdn/content/pull/40497) | [:heavy_check_mark:](#989-sm) (141) | [:hourglass:][#960-v8] | :x: |
 | #989 | [Normative: add notation to PluralRules][#989]                | [:heavy_check_mark:][#989-tg1] | [:heavy_check_mark:][#989-tg2] | [:heavy_check_mark:][#989-tests] | :x: | :x: | [:heavy_check_mark:][#989-v8] (m143) | :x: |
 
 #### Open PRs
@@ -326,6 +326,7 @@ Legend:
 [#960-tc39]: https://github.com/tc39/notes/blob/main/meetings/2025-05/may-28.md#normative-add-intllocaleprototypevariants-ecma402960
 [#960-tests]: https://github.com/tc39/test262/pull/4474
 [#960-v8]: https://chromestatus.com/feature/4709921706868736
+[#960-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1970161
 [#989]: https://github.com/tc39/ecma402/pull/989
 [#989-tg1]: https://github.com/tc39/ecma402/pull/989#issuecomment-2802253182
 [#989-tg2]: https://github.com/tc39/ecma402/blob/main/meetings/notes-2025-04-03.md#normative-add-notation-to-pluralrules-989
