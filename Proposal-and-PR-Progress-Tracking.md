@@ -86,7 +86,7 @@ Legend:
 | PR   | Title                                                         | TC39                           | 402                            | Tests                     | MDN | SM  | V8  | JSC |
 | ---- | ------------------------------------------------------------- | ------------------------------ | ------------------------------ | ------------------------- | --- | --- | --- | --- |
 | #929 | [Normative: Add 8 new numbering systems for Unicode 16][#929] | [:heavy_check_mark:][#929-tc39]  | [:heavy_check_mark:][#929-402] | [:hourglass:][#929-tests]                     | :x: | :x: | [:x:][#929-v8] | :x: |
-| #943 | [Normative: add Intl.DurationFormat][#943]                    | [:heavy_check_mark:][#943-tc39]   | [:heavy_check_mark:][#943-402] | [:heavy_check_mark:][#943-test262]                    | :x: | :x: | [:heavy_check_mark:][#943-v8] | :x: |
+| #943 | [Normative: add Intl.DurationFormat][#943]                    | [:heavy_check_mark:][#943-tc39]   | [:heavy_check_mark:][#943-402] | [:heavy_check_mark:][#943-test262]                    | [:heavy_check_mark:][#943-mdn] | [:heavy_check_mark:][#943-sm] (136) | [:heavy_check_mark:][#943-v8] (129)| :x: |
 | #960 | [Normative: Add get Locale.prototype.variants][#960]          | [:heavy_check_mark:][#960-tc39]             | [:heavy_check_mark:][#960-ecma402]             | [:heavy_check_mark:][#960-tests]                       | [:heavy_check_mark:](https://github.com/mdn/content/pull/40497) | [:heavy_check_mark:][#960-sm] (141) | [:hourglass:][#960-v8] | :x: |
 | #989 | [Normative: add notation to PluralRules][#989]                | [:heavy_check_mark:][#989-tg1] | [:heavy_check_mark:][#989-tg2] | [:heavy_check_mark:][#989-tests] | :x: | :x: | [:heavy_check_mark:][#989-v8] (m143) | :x: |
 
@@ -318,6 +318,8 @@ Legend:
 [#943-v8]: https://chromestatus.com/feature/5193021205774336
 [#943-402]: https://github.com/tc39/ecma402/blob/main/meetings/notes-2024-11-25.md#intl-durationformat-for-stage-4
 [#943-tc39]:  https://github.com/tc39/notes/blob/main/meetings/2024-12/december-02.md#intldurationformat-for-stage-4
+[#943-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1933303
+[#943-mdn]: https://github.com/mdn/content/pull/11817
 [#956]: https://github.com/tc39/ecma402/pull/956
 [#957]: https://github.com/tc39/ecma402/pull/957
 [#958]: https://github.com/tc39/ecma402/pull/958
