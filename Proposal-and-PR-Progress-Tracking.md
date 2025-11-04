@@ -89,6 +89,7 @@ Legend:
 | #943 | [Normative: add Intl.DurationFormat][#943]                    | [:heavy_check_mark:][#943-tc39]   | [:heavy_check_mark:][#943-402] | [:heavy_check_mark:][#943-test262]                    | [:heavy_check_mark:][#943-mdn] | [:heavy_check_mark:][#943-sm] (136) | [:heavy_check_mark:][#943-v8] (129)| :x: |
 | #960 | [Normative: Add get Locale.prototype.variants][#960]          | [:heavy_check_mark:][#960-tc39]             | [:heavy_check_mark:][#960-ecma402]             | [:heavy_check_mark:][#960-tests]                       | [:heavy_check_mark:](https://github.com/mdn/content/pull/40497) | [:heavy_check_mark:][#960-sm] (141) | [:white_check_mark:][#960-v8] | :x: |
 | #989 | [Normative: add notation to PluralRules][#989]                | [:heavy_check_mark:][#989-tg1] | [:heavy_check_mark:][#989-tg2] | [:heavy_check_mark:][#989-tests] | :x: | [:x:][#989-sm] | [:heavy_check_mark:][#989-v8] (m143) | :x: |
+| #1015 | [Normative: Add missing name property for %IntlSegmentsPrototype%[%Symbol.iterator%]][#1015]       | :x:  | :x: | :x:   | :x: | :x: | :x: | :x: |
 
 #### Open PRs
 
@@ -98,7 +99,6 @@ Legend:
 | #956  | [Normative: Update String toLocale{Lower,Upper}Case to ResolveLocale with best-fit matching][#956] | :x:  | :x: | :x:   | :x: | :x: | :x: | :x: |
 | #957  | [Normative: Don't add default formatting to lone era][#957]                                        | :x:  | :x: | :x:   | :x: | :x: | :x: | :x: |
 | #958  | [Normative: Don't add default formatting to lone timeZoneName][#958]                               | :x:  | :x: | :x:   | :x: | :x: | :x: | :x: |
-| #1015 | [Normative: Add missing name property for %IntlSegmentsPrototype%[%Symbol.iterator%]][#1015]       | :x:  | :x: | :x:   | :x: | :x: | :x: | :x: |
 | #1019 | [Normative: Add CompactDisplay slot to Intl.PluralRules][#1019]                                | :x:  | :heavy_check_mark: | :x:   | :x: | :x: |  [:heavy_check_mark:][#1019-v8] (m143) | :x: |
 | #1022 | [Normative: Increase limits on Intl MV and explicitly limit significant digits][#1022]             | :x:  | :x: | :x:   | :x: | :x: | :x: | :x: |
 | #1026 | [Normative: Make Intl.PluralRules ResolvePlural and associated AOs take Intl mathematical values rather than Numbers ][#1026]             | :x:  | :x: | :x:   | :x: | :x: | :x: | :x: |
@@ -336,6 +336,8 @@ Legend:
 [#989-v8]: https://g-issues.chromium.org/issues/452130289
 [#989-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1970162
 [#1015]: https://github.com/tc39/ecma402/pull/1015
+[#1015-ecma402]: https://github.com/tc39/ecma402/blob/main/meetings/notes-2025-07-17.md#normative-add-missing-name-property-for-intlsegmentsprototypesymboliterator-1015
+[#1015-tc39]: https://github.com/tc39/notes/blob/main/meetings/2025-07/july-28.md#missing-name-property-for-intlsegmentsprototypesymboliterator
 [#1019]: https://github.com/tc39/ecma402/pull/1019
 [#1019-v8]: https://g-issues.chromium.org/issues/452130289
 [#1022]: https://github.com/tc39/ecma402/pull/1022
