@@ -85,11 +85,11 @@ Legend:
 
 | PR   | Title                                                         | TC39                           | 402                            | Tests                     | MDN | SM  | V8  | JSC |
 | ---- | ------------------------------------------------------------- | ------------------------------ | ------------------------------ | ------------------------- | --- | --- | --- | --- |
-| #929 | [Normative: Add 8 new numbering systems for Unicode 16][#929] | [:heavy_check_mark:][#929-tc39]  | [:heavy_check_mark:][#929-402] | [:hourglass:][#929-tests]                     | :x: | :x: | [:heavy_check_mark:][#929-v8] (m143) | :x: |
+| #929 | [Normative: Add 8 new numbering systems for Unicode 16][#929] | [:heavy_check_mark:][#929-tc39]  | [:heavy_check_mark:][#929-402] | [:white_check_mark:][#929-tests]                     | :x: | :x: | [:heavy_check_mark:][#929-v8] (m143) | :x: |
 | #943 | [Normative: add Intl.DurationFormat][#943]                    | [:heavy_check_mark:][#943-tc39]   | [:heavy_check_mark:][#943-402] | [:heavy_check_mark:][#943-test262]                    | [:heavy_check_mark:][#943-mdn] | [:heavy_check_mark:][#943-sm] (136) | [:heavy_check_mark:][#943-v8] (129)| :x: |
 | #960 | [Normative: Add get Locale.prototype.variants][#960]          | [:heavy_check_mark:][#960-tc39]             | [:heavy_check_mark:][#960-ecma402]             | [:heavy_check_mark:][#960-tests]                       | [:heavy_check_mark:](https://github.com/mdn/content/pull/40497) | [:heavy_check_mark:][#960-sm] (141) | [:white_check_mark:][#960-v8] | :x: |
 | #989 | [Normative: add notation to PluralRules][#989]                | [:heavy_check_mark:][#989-tg1] | [:heavy_check_mark:][#989-tg2] | [:heavy_check_mark:][#989-tests] | :x: | [:x:][#989-sm] | [:heavy_check_mark:][#989-v8] (m143) | :x: |
-| #1015 | [Normative: Add missing name property for %IntlSegmentsPrototype%[%Symbol.iterator%]][#1015]       | [:heavy_check_mark:][#1015-tc39] | [:heavy_check_mark:][#1015-ecma402] | :x:   | :x: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| #1015 | [Normative: Add missing name property for %IntlSegmentsPrototype%[%Symbol.iterator%]][#1015]       | [:heavy_check_mark:][#1015-tc39] | [:heavy_check_mark:][#1015-ecma402] | [:white_check_mark:][#1015-tests]  | :x: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 
 #### Open PRs
 
@@ -338,6 +338,7 @@ Legend:
 [#1015]: https://github.com/tc39/ecma402/pull/1015
 [#1015-ecma402]: https://github.com/tc39/ecma402/blob/main/meetings/notes-2025-07-17.md#normative-add-missing-name-property-for-intlsegmentsprototypesymboliterator-1015
 [#1015-tc39]: https://github.com/tc39/notes/blob/main/meetings/2025-07/july-28.md#missing-name-property-for-intlsegmentsprototypesymboliterator
+[#1015-tests]: https://github.com/tc39/test262/pull/4635
 [#1019]: https://github.com/tc39/ecma402/pull/1019
 [#1019-v8]: https://g-issues.chromium.org/issues/452130289
 [#1022]: https://github.com/tc39/ecma402/pull/1022
