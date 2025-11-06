@@ -86,9 +86,9 @@ Legend:
 | PR   | Title                                                         | TC39                           | 402                            | Tests                     | MDN | SM  | V8  | JSC |
 | ---- | ------------------------------------------------------------- | ------------------------------ | ------------------------------ | ------------------------- | --- | --- | --- | --- |
 | #929 | [Normative: Add 8 new numbering systems for Unicode 16][#929] | [:heavy_check_mark:][#929-tc39]  | [:heavy_check_mark:][#929-402] | [:white_check_mark:][#929-tests]                     | :x: | [:heavy_check_mark:][#929-sm] (134) | [:heavy_check_mark:][#929-v8] (m143) | :x: |
-| #943 | [Normative: add Intl.DurationFormat][#943]                    | [:heavy_check_mark:][#943-tc39]   | [:heavy_check_mark:][#943-402] | [:heavy_check_mark:][#943-test262]                    | [:heavy_check_mark:][#943-mdn] | [:heavy_check_mark:][#943-sm] (136) | [:heavy_check_mark:][#943-v8] (129)| :x: |
+| #943 | [Normative: add Intl.DurationFormat][#943]                    | [:heavy_check_mark:][#943-tc39]   | [:heavy_check_mark:][#943-402] | [:heavy_check_mark:][#943-test262]                    | [:heavy_check_mark:][#943-mdn] | [:heavy_check_mark:][#943-sm] (136) | [:heavy_check_mark:][#943-v8] (129)| [:heavy_check_mark:][#943-jsc](16.4) |
 | #960 | [Normative: Add get Locale.prototype.variants][#960]          | [:heavy_check_mark:][#960-tc39]             | [:heavy_check_mark:][#960-ecma402]             | [:heavy_check_mark:][#960-tests]                       | [:heavy_check_mark:](https://github.com/mdn/content/pull/40497) | [:heavy_check_mark:][#960-sm] (141) | [:white_check_mark:][#960-v8] | [:heavy_check_mark:][#960-jsc](26.0) |
-| #989 | [Normative: add notation to PluralRules][#989]                | [:heavy_check_mark:][#989-tg1] | [:heavy_check_mark:][#989-tg2] | [:heavy_check_mark:][#989-tests] | :x: | [:x:][#989-sm] | [:heavy_check_mark:][#989-v8] (m143) | :x: |
+| #989 | [Normative: add notation to PluralRules][#989]                | [:heavy_check_mark:][#989-tg1] | [:heavy_check_mark:][#989-tg2] | [:heavy_check_mark:][#989-tests] | :x: | [:x:][#989-sm] | [:heavy_check_mark:][#989-v8] (m143) | [:heavy_check_mark:][#989-jsc](26.0) |
 | #1015 | [Normative: Add missing name property for %IntlSegmentsPrototype%[%Symbol.iterator%]][#1015]       | [:heavy_check_mark:][#1015-tc39] | [:heavy_check_mark:][#1015-ecma402] | [:white_check_mark:][#1015-tests]  | :x: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 | #1019 | [Normative: Add CompactDisplay slot to Intl.PluralRules][#1019]                                | :heavy_check_mark:  | [:heavy_check_mark:][#1019-ecma402] | [:white_check_mark:][#1019-tests]   | :x: | :x: |  [:heavy_check_mark:][#1019-v8] (m143) | :x: |
 
@@ -318,6 +318,7 @@ Legend:
 [#943]: https://github.com/tc39/ecma402/pull/943
 [#943-test262]: https://github.com/tc39/test262/tree/main/test/intl402/DurationFormat
 [#943-v8]: https://chromestatus.com/feature/5193021205774336
+[#943-jsc]: https://github.com/WebKit/WebKit/commit/0a1408274330aa1999490790cee7d2b9b3b8ac2b
 [#943-402]: https://github.com/tc39/ecma402/blob/main/meetings/notes-2024-11-25.md#intl-durationformat-for-stage-4
 [#943-tc39]:  https://github.com/tc39/notes/blob/main/meetings/2024-12/december-02.md#intldurationformat-for-stage-4
 [#943-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1933303
@@ -338,6 +339,7 @@ Legend:
 [#989-tests]: https://github.com/tc39/test262/pull/4455
 [#989-v8]: https://g-issues.chromium.org/issues/452130289
 [#989-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1970162
+[#989-jsc]: https://github.com/WebKit/WebKit/commit/5feaca187db84f5193c53a2518afa95930d6819d
 [#1015]: https://github.com/tc39/ecma402/pull/1015
 [#1015-ecma402]: https://github.com/tc39/ecma402/blob/main/meetings/notes-2025-07-17.md#normative-add-missing-name-property-for-intlsegmentsprototypesymboliterator-1015
 [#1015-tc39]: https://github.com/tc39/notes/blob/main/meetings/2025-07/july-28.md#missing-name-property-for-intlsegmentsprototypesymboliterator
