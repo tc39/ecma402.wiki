@@ -87,7 +87,7 @@ Legend:
 | ---- | ------------------------------------------------------------- | ------------------------------ | ------------------------------ | ------------------------- | --- | --- | --- | --- |
 | #929 | [Normative: Add 8 new numbering systems for Unicode 16][#929] | [:heavy_check_mark:][#929-tc39]  | [:heavy_check_mark:][#929-402] | [:white_check_mark:][#929-tests]                     | :x: | [:heavy_check_mark:][#929-sm] (134) | [:heavy_check_mark:][#929-v8] (m143) | :x: |
 | #943 | [Normative: add Intl.DurationFormat][#943]                    | [:heavy_check_mark:][#943-tc39]   | [:heavy_check_mark:][#943-402] | [:heavy_check_mark:][#943-test262]                    | [:heavy_check_mark:][#943-mdn] | [:heavy_check_mark:][#943-sm] (136) | [:heavy_check_mark:][#943-v8] (129)| :x: |
-| #960 | [Normative: Add get Locale.prototype.variants][#960]          | [:heavy_check_mark:][#960-tc39]             | [:heavy_check_mark:][#960-ecma402]             | [:heavy_check_mark:][#960-tests]                       | [:heavy_check_mark:](https://github.com/mdn/content/pull/40497) | [:heavy_check_mark:][#960-sm] (141) | [:white_check_mark:][#960-v8] | :x: |
+| #960 | [Normative: Add get Locale.prototype.variants][#960]          | [:heavy_check_mark:][#960-tc39]             | [:heavy_check_mark:][#960-ecma402]             | [:heavy_check_mark:][#960-tests]                       | [:heavy_check_mark:](https://github.com/mdn/content/pull/40497) | [:heavy_check_mark:][#960-sm] (141) | [:white_check_mark:][#960-v8] | [:heavy_check_mark:][#960-jsc](26.0) |
 | #989 | [Normative: add notation to PluralRules][#989]                | [:heavy_check_mark:][#989-tg1] | [:heavy_check_mark:][#989-tg2] | [:heavy_check_mark:][#989-tests] | :x: | [:x:][#989-sm] | [:heavy_check_mark:][#989-v8] (m143) | :x: |
 | #1015 | [Normative: Add missing name property for %IntlSegmentsPrototype%[%Symbol.iterator%]][#1015]       | [:heavy_check_mark:][#1015-tc39] | [:heavy_check_mark:][#1015-ecma402] | [:white_check_mark:][#1015-tests]  | :x: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 | #1019 | [Normative: Add CompactDisplay slot to Intl.PluralRules][#1019]                                | :heavy_check_mark:  | [:heavy_check_mark:][#1019-ecma402] | [:white_check_mark:][#1019-tests]   | :x: | :x: |  [:heavy_check_mark:][#1019-v8] (m143) | :x: |
@@ -331,6 +331,7 @@ Legend:
 [#960-tests]: https://github.com/tc39/test262/pull/4474
 [#960-v8]: https://chromestatus.com/feature/4709921706868736
 [#960-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1970161
+[#960-jsc]: https://github.com/WebKit/WebKit/commit/b8b32fe6a3c5cdaf94eab51e0dfef07620ac170e
 [#989]: https://github.com/tc39/ecma402/pull/989
 [#989-tg1]: https://github.com/tc39/ecma402/pull/989#issuecomment-2802253182
 [#989-tg2]: https://github.com/tc39/ecma402/blob/main/meetings/notes-2025-04-03.md#normative-add-notation-to-pluralrules-989
