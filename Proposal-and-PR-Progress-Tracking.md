@@ -103,7 +103,7 @@ Legend:
 | #958  | [Normative: Don't add default formatting to lone timeZoneName][#958]                               | :x:  | :x: | :x:   | :x: | :x: | :x: | :x: |
 | #1022 | [Normative: Increase limits on Intl MV and explicitly limit significant digits][#1022]             | :x:  | :x: | :x:   | :x: | :x: | :x: | :x: |
 | #1026 | [Normative: Make Intl.PluralRules ResolvePlural and associated AOs take Intl mathematical values rather than Numbers ][#1026]             | :x:  | :x: | :x:   | :x: | :x: | :x: | :x: |
-| #1032 | [Normative: In PluralRules, set compactDisplay only if notation is "compact" ][#1032]             | :x:  | :x: | :x:   | :x: | :x: | :x: | :x: |
+| #1032 | [Normative: In PluralRules, set compactDisplay only if notation is "compact" ][#1032]             | :x:  | :hourglass: | :x:   | :x: | :x: | [:heavy_check_mark:][#1032-v8] (m143) | :x: |
 
 [#236]: https://github.com/tc39/ecma402/pull/236
 [#236-tc39]: https://github.com/tc39/notes/blob/master/meetings/2019-03/mar-27.md#bigint-function-parameter-overloading-and-intlnumberformatprototypeformat
@@ -352,6 +352,7 @@ Legend:
 [#1022]: https://github.com/tc39/ecma402/pull/1022
 [#1026]:  https://github.com/tc39/ecma402/pull/1026   
 [#1032]: https://github.com/tc39/ecma402/pull/1032
+[#1032-v8]: https://g-issues.chromium.org/issues/452130289
 
 ### Finished Proposals
 
