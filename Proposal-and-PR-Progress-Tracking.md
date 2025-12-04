@@ -89,8 +89,9 @@ Legend:
 | #943 | [Normative: add Intl.DurationFormat][#943]                    | [:heavy_check_mark:][#943-tc39]   | [:heavy_check_mark:][#943-402] | [:heavy_check_mark:][#943-test262]                    | [:heavy_check_mark:][#943-mdn] | [:heavy_check_mark:][#943-sm] (136) | [:heavy_check_mark:][#943-v8] (129)| [:heavy_check_mark:][#943-jsc](16.4) |
 | #960 | [Normative: Add get Locale.prototype.variants][#960]          | [:heavy_check_mark:][#960-tc39]             | [:heavy_check_mark:][#960-ecma402]             | [:heavy_check_mark:][#960-tests]                       | [:heavy_check_mark:](https://github.com/mdn/content/pull/40497) | [:heavy_check_mark:][#960-sm] (141) | [:white_check_mark:][#960-v8] | [:heavy_check_mark:][#960-jsc](26.0) |
 | #989 | [Normative: add notation to PluralRules][#989]                | [:heavy_check_mark:][#989-tg1] | [:heavy_check_mark:][#989-tg2] | [:heavy_check_mark:][#989-tests] | :x: | [:x:][#989-sm] | [:heavy_check_mark:][#989-v8] (m143) | [:heavy_check_mark:][#989-jsc](26.0) |
-| #1015 | [Normative: Add missing name property for %IntlSegmentsPrototype%[%Symbol.iterator%]][#1015]       | [:heavy_check_mark:][#1015-tc39] | [:heavy_check_mark:][#1015-ecma402] | [:white_check_mark:][#1015-tests]  | :x: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| #1015 | [Normative: Add missing name property for %IntlSegmentsPrototype%[%Symbol.iterator%]][#1015]       | [:heavy_check_mark:][#1015-tc39] | [:heavy_check_mark:][#1015-ecma402] | [:heavy_check_mark:][#1015-tests]  | :x: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 | #1019 | [Normative: Add CompactDisplay slot to Intl.PluralRules][#1019]                                | :heavy_check_mark:  | [:heavy_check_mark:][#1019-ecma402] | [:white_check_mark:][#1019-tests]   | :x: | :x: |  [:heavy_check_mark:][#1019-v8] (m143) | :x: |
+| #1032 | [Normative: In PluralRules, set compactDisplay only if notation is "compact" ][#1032]             | [:heavy_check_mark:][#1032-tc39]  | [:heavy_check_mark:][#1032-ecma402] | :x:   | :x: | :x: | [:heavy_check_mark:][#1032-v8] (m143) | :x: |
 
 
 #### Open PRs
@@ -103,7 +104,6 @@ Legend:
 | #958  | [Normative: Don't add default formatting to lone timeZoneName][#958]                               | :x:  | :x: | :x:   | :x: | :x: | :x: | :x: |
 | #1022 | [Normative: Increase limits on Intl MV and explicitly limit significant digits][#1022]             | :x:  | :x: | :x:   | :x: | :x: | :x: | :x: |
 | #1026 | [Normative: Make Intl.PluralRules ResolvePlural and associated AOs take Intl mathematical values rather than Numbers ][#1026]             | :x:  | :x: | :x:   | :x: | :x: | :x: | :x: |
-| #1032 | [Normative: In PluralRules, set compactDisplay only if notation is "compact" ][#1032]             | :x:  | :hourglass: | :x:   | :x: | :x: | [:heavy_check_mark:][#1032-v8] (m143) | :x: |
 
 [#236]: https://github.com/tc39/ecma402/pull/236
 [#236-tc39]: https://github.com/tc39/notes/blob/master/meetings/2019-03/mar-27.md#bigint-function-parameter-overloading-and-intlnumberformatprototypeformat
@@ -353,6 +353,8 @@ Legend:
 [#1026]:  https://github.com/tc39/ecma402/pull/1026   
 [#1032]: https://github.com/tc39/ecma402/pull/1032
 [#1032-v8]: https://g-issues.chromium.org/issues/452130289
+[#1032-ecma402]: TBW
+[#1032-tc39]: https://github.com/tc39/ecma402/blob/main/meetings/notes-2025-11-06.md#normative-in-pluralrules-set-compactdisplay-only-if-notation-is-compact-1032
 
 ### Finished Proposals
 
