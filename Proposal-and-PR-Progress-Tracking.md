@@ -92,6 +92,7 @@ Legend:
 | #1015 | [Normative: Add missing name property for %IntlSegmentsPrototype%[%Symbol.iterator%]][#1015]       | [:heavy_check_mark:][#1015-tc39] | [:heavy_check_mark:][#1015-ecma402] | [:heavy_check_mark:][#1015-tests]  | :x: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 | #1019 | [Normative: Add CompactDisplay slot to Intl.PluralRules][#1019]                                | :heavy_check_mark:  | [:heavy_check_mark:][#1019-ecma402] | [:white_check_mark:][#1019-tests]   | :x: | [:heavy_check_mark:][#1019-sm] (149) |  [:heavy_check_mark:][#1019-v8] (m143) | :x: |
 | #1032 | [Normative: In PluralRules, set compactDisplay only if notation is "compact" ][#1032]             | [:heavy_check_mark:][#1032-tc39]  | [:heavy_check_mark:][#1032-ecma402] | :x:   | :x: | [:heavy_check_mark:][#1032-sm] (149) | [:heavy_check_mark:][#1032-v8] (m143) | :x: |
+| #1026 | [Normative: Make Intl.PluralRules ResolvePlural and associated AOs take Intl mathematical values rather than Numbers ][#1026]             | [:heavy_check_mark:][#1026-tc39]  | [:heavy_check_mark:][#1026-ecma402] | :x:   | :x: | :x: | :x: | :x: |
 
 
 #### Open PRs
@@ -101,7 +102,7 @@ Legend:
 | #942  | [Normative: Intl Locale API proposal for Stage 4][#942]                                            | :x:  | :x: | :x:   | :x: | :x: | :x: | :x: |
 | #956  | [Normative: Update String toLocale{Lower,Upper}Case to ResolveLocale with best-fit matching][#956] | :x:  | :x: | :x:   | :x: | :x: | :x: | :x: |
 | #1022 | [Normative: Increase limits on Intl MV and explicitly limit significant digits][#1022]             | :x:  | :x: | :x:   | :x: | :x: | :x: | :x: |
-| #1026 | [Normative: Make Intl.PluralRules ResolvePlural and associated AOs take Intl mathematical values rather than Numbers ][#1026]             | :x:  | :x: | :x:   | :x: | :x: | :x: | :x: |
+
 
 [#236]: https://github.com/tc39/ecma402/pull/236
 [#236-tc39]: https://github.com/tc39/notes/blob/master/meetings/2019-03/mar-27.md#bigint-function-parameter-overloading-and-intlnumberformatprototypeformat
@@ -347,7 +348,9 @@ Legend:
 [#1019-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1970162
 [#1019-tests]: https://github.com/tc39/test262/pull/4601
 [#1022]: https://github.com/tc39/ecma402/pull/1022
-[#1026]:  https://github.com/tc39/ecma402/pull/1026   
+[#1026]:  https://github.com/tc39/ecma402/pull/1026
+[#1026-tc39]: https://github.com/tc39/notes/blob/main/meetings/2025-09/september-22.md#normative-make-intlpluralrules-resolveplural-and-associated-aos-take-intl-mathematical-values-rather-than-numbers
+[#1026-ecma402]: https://github.com/tc39/ecma402/blob/main/meetings/notes-2025-09-11.md#normative-make-intlpluralrules-resolveplural-and-associated-aos-take-intl-mathematical-values-rather-than-numbers-1026
 [#1032]: https://github.com/tc39/ecma402/pull/1032
 [#1032-v8]: https://g-issues.chromium.org/issues/452130289
 [#1032-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1970162
