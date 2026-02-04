@@ -100,8 +100,6 @@ Legend:
 | ----- | -------------------------------------------------------------------------------------------------- | ---- | --- | ----- | --- | --- | --- | --- | -------- |
 | #942  | [Normative: Intl Locale API proposal for Stage 4][#942]                                            | :x:  | :x: | :x:   | :x: | :x: | :x: | :x: |
 | #956  | [Normative: Update String toLocale{Lower,Upper}Case to ResolveLocale with best-fit matching][#956] | :x:  | :x: | :x:   | :x: | :x: | :x: | :x: |
-| #957  | [Normative: Don't add default formatting to lone era][#957]                                        | :x:  | :x: | :x:   | :x: | :x: | :x: | :x: |
-| #958  | [Normative: Don't add default formatting to lone timeZoneName][#958]                               | :x:  | :x: | :x:   | :x: | :x: | :x: | :x: |
 | #1022 | [Normative: Increase limits on Intl MV and explicitly limit significant digits][#1022]             | :x:  | :x: | :x:   | :x: | :x: | :x: | :x: |
 | #1026 | [Normative: Make Intl.PluralRules ResolvePlural and associated AOs take Intl mathematical values rather than Numbers ][#1026]             | :x:  | :x: | :x:   | :x: | :x: | :x: | :x: |
 
@@ -325,8 +323,6 @@ Legend:
 [#943-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1933303
 [#943-mdn]: https://github.com/mdn/content/pull/11817
 [#956]: https://github.com/tc39/ecma402/pull/956
-[#957]: https://github.com/tc39/ecma402/pull/957
-[#958]: https://github.com/tc39/ecma402/pull/958
 [#960]: https://github.com/tc39/ecma402/pull/960
 [#960-ecma402]: https://github.com/tc39/ecma402/blob/main/meetings/notes-2025-05-08.md#normative-add-localeprototypegetvariants-960
 [#960-tc39]: https://github.com/tc39/notes/blob/main/meetings/2025-05/may-28.md#normative-add-intllocaleprototypevariants-ecma402960
