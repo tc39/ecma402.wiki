@@ -88,10 +88,10 @@ Legend:
 | #929 | [Normative: Add 8 new numbering systems for Unicode 16][#929] | [:heavy_check_mark:][#929-tc39]  | [:heavy_check_mark:][#929-402] | [:heavy_check_mark:][#929-tests]                     | :x: | [:heavy_check_mark:][#929-sm] (134) | [:heavy_check_mark:][#929-v8] (m143) | :heavy_check_mark:(26.0) |
 | #943 | [Normative: add Intl.DurationFormat][#943]                    | [:heavy_check_mark:][#943-tc39]   | [:heavy_check_mark:][#943-402] | [:heavy_check_mark:][#943-test262]                    | [:heavy_check_mark:][#943-mdn] | [:heavy_check_mark:][#943-sm] (136) | [:heavy_check_mark:][#943-v8] (129)| [:heavy_check_mark:][#943-jsc](16.4) |
 | #960 | [Normative: Add get Locale.prototype.variants][#960]          | [:heavy_check_mark:][#960-tc39]             | [:heavy_check_mark:][#960-ecma402]             | [:heavy_check_mark:][#960-tests]                       | [:heavy_check_mark:](https://github.com/mdn/content/pull/40497) | [:heavy_check_mark:][#960-sm] (141) | [:white_check_mark:][#960-v8] | [:heavy_check_mark:][#960-jsc](26.0) |
-| #989 | [Normative: add notation to PluralRules][#989]                | [:heavy_check_mark:][#989-tg1] | [:heavy_check_mark:][#989-tg2] | [:heavy_check_mark:][#989-tests] | :x: | [:x:][#989-sm] | [:heavy_check_mark:][#989-v8] (m143) | [:heavy_check_mark:][#989-jsc](26.0) |
+| #989 | [Normative: add notation to PluralRules][#989]                | [:heavy_check_mark:][#989-tg1] | [:heavy_check_mark:][#989-tg2] | [:heavy_check_mark:][#989-tests] | :x: | [:heavy_check_mark:][#989-sm] (149) | [:heavy_check_mark:][#989-v8] (m143) | [:heavy_check_mark:][#989-jsc](26.0) |
 | #1015 | [Normative: Add missing name property for %IntlSegmentsPrototype%[%Symbol.iterator%]][#1015]       | [:heavy_check_mark:][#1015-tc39] | [:heavy_check_mark:][#1015-ecma402] | [:heavy_check_mark:][#1015-tests]  | :x: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| #1019 | [Normative: Add CompactDisplay slot to Intl.PluralRules][#1019]                                | :heavy_check_mark:  | [:heavy_check_mark:][#1019-ecma402] | [:white_check_mark:][#1019-tests]   | :x: | :x: |  [:heavy_check_mark:][#1019-v8] (m143) | :x: |
-| #1032 | [Normative: In PluralRules, set compactDisplay only if notation is "compact" ][#1032]             | [:heavy_check_mark:][#1032-tc39]  | [:heavy_check_mark:][#1032-ecma402] | :x:   | :x: | :x: | [:heavy_check_mark:][#1032-v8] (m143) | :x: |
+| #1019 | [Normative: Add CompactDisplay slot to Intl.PluralRules][#1019]                                | :heavy_check_mark:  | [:heavy_check_mark:][#1019-ecma402] | [:white_check_mark:][#1019-tests]   | :x: | [:heavy_check_mark:][#1019-sm] (149) |  [:heavy_check_mark:][#1019-v8] (m143) | :x: |
+| #1032 | [Normative: In PluralRules, set compactDisplay only if notation is "compact" ][#1032]             | [:heavy_check_mark:][#1032-tc39]  | [:heavy_check_mark:][#1032-ecma402] | :x:   | :x: | [:heavy_check_mark:][#1032-sm] (149) | [:heavy_check_mark:][#1032-v8] (m143) | :x: |
 
 
 #### Open PRs
@@ -348,11 +348,13 @@ Legend:
 [#1019]: https://github.com/tc39/ecma402/pull/1019
 [#1019-ecma402]: https://github.com/tc39/ecma402/blob/main/meetings/notes-2025-08-14.md#normative-add-compactdisplay-slot-to-intlpluralrules-1019
 [#1019-v8]: https://g-issues.chromium.org/issues/452130289
+[#1019-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1970162
 [#1019-tests]: https://github.com/tc39/test262/pull/4601
 [#1022]: https://github.com/tc39/ecma402/pull/1022
 [#1026]:  https://github.com/tc39/ecma402/pull/1026   
 [#1032]: https://github.com/tc39/ecma402/pull/1032
 [#1032-v8]: https://g-issues.chromium.org/issues/452130289
+[#1032-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1970162
 [#1032-ecma402]: TBW
 [#1032-tc39]: https://github.com/tc39/ecma402/blob/main/meetings/notes-2025-11-06.md#normative-in-pluralrules-set-compactdisplay-only-if-notation-is-compact-1032
 
