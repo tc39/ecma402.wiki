@@ -93,13 +93,12 @@ Legend:
 | #1019 | [Normative: Add CompactDisplay slot to Intl.PluralRules][#1019]                                | :heavy_check_mark:  | [:heavy_check_mark:][#1019-ecma402] | [:white_check_mark:][#1019-tests]   | :x: | [:heavy_check_mark:][#1019-sm] (149) |  [:heavy_check_mark:][#1019-v8] (m143) | :x: |
 | #1032 | [Normative: In PluralRules, set compactDisplay only if notation is "compact" ][#1032]             | [:heavy_check_mark:][#1032-tc39]  | [:heavy_check_mark:][#1032-ecma402] | :x:   | :x: | [:heavy_check_mark:][#1032-sm] (149) | [:heavy_check_mark:][#1032-v8] (m143) | :x: |
 | #1026 | [Normative: Make Intl.PluralRules ResolvePlural and associated AOs take Intl mathematical values rather than Numbers ][#1026]             | [:heavy_check_mark:][#1026-tc39]  | [:heavy_check_mark:][#1026-ecma402] | :x:   | :x: | :x: | :x: | :x: |
-
+| #942  | [Normative: Intl Locale API proposal for Stage 4][#942]                                            | :x:  | :x: | :x:   | :x: | :x: | :x: | :x: |
 
 #### Open PRs
 
 | PR    | Title                                                                                              | TC39 | 402 | Tests | MDN | SM  | V8  | JSC | Comments |
 | ----- | -------------------------------------------------------------------------------------------------- | ---- | --- | ----- | --- | --- | --- | --- | -------- |
-| #942  | [Normative: Intl Locale API proposal for Stage 4][#942]                                            | :x:  | :x: | :x:   | :x: | :x: | :x: | :x: |
 | #956  | [Normative: Update String toLocale{Lower,Upper}Case to ResolveLocale with best-fit matching][#956] | :x:  | :x: | :x:   | :x: | :x: | :x: | :x: |
 | #1022 | [Normative: Increase limits on Intl MV and explicitly limit significant digits][#1022]             | :x:  | :x: | :x:   | :x: | :x: | :x: | :x: |
 
@@ -369,12 +368,12 @@ Legend:
 
 | Proposal | Champion | Tests | MDN | SM  | V8  | JSC | Polyfills | Comments |
 | -------- | -------- | ----- | --- | --- | --- | --- | --------- | -------- |
+| [`Intl Locale Info`][localeinfo]                                              | Frank Tang                   | [:heavy_check_mark:][localeinfo-test262]                        | [:heavy_check_mark:][localeinfo-mdn] | [:white_check_mark:][localeinfo-sm] | [:heavy_check_mark:][localeinfo-v8](m99) | [:heavy_check_mark:][localeinfo-jsc] (15.4) | [:heavy_check_mark:](https://formatjs.github.io/docs/polyfills/intl-locale)       |          |
 
 ### Stage 3
 
 | Proposal                                                                      | Champion                     | Tests                                                           | MDN                                  | SM                                  | V8                                       | JSC                                         | Polyfills | Comments |
 | ----------------------------------------------------------------------------- | ---------------------------- | --------------------------------------------------------------- | ------------------------------------ | ----------------------------------- | ---------------------------------------- | ------------------------------------------- | --------- | -------- |
-| [`Intl Locale Info`][localeinfo]                                              | Frank Tang                   | [:heavy_check_mark:][localeinfo-test262]                        | [:heavy_check_mark:][localeinfo-mdn] | [:white_check_mark:][localeinfo-sm] | [:heavy_check_mark:][localeinfo-v8](m99) | [:heavy_check_mark:][localeinfo-jsc] (15.4) | [:heavy_check_mark:](https://formatjs.github.io/docs/polyfills/intl-locale)       |          |
 | [`Time Zone Canonicalization`](https://github.com/tc39/proposal-canonical-tz) | Justin Grant, Richard Gibson | [:heavy_check_mark:](https://github.com/tc39/test262/pull/3837) | :x:                                  | :x:                                 | :x:                                      | :x:                                         | :x:       |          |
 
 [localeinfo]: https://github.com/tc39/proposal-intl-locale-info
