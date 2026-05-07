@@ -369,6 +369,8 @@ Legend:
 | Proposal | Champion | Tests | MDN | SM  | V8  | JSC | Polyfills | Comments |
 | -------- | -------- | ----- | --- | --- | --- | --- | --------- | -------- |
 | [`Intl Locale Info`][localeinfo]                                              | Frank Tang                   | [:heavy_check_mark:][localeinfo-test262]                        | [:heavy_check_mark:][localeinfo-mdn] | [:white_check_mark:][localeinfo-sm] | [:heavy_check_mark:][localeinfo-v8](m99) | [:heavy_check_mark:][localeinfo-jsc] (15.4) | [:heavy_check_mark:](https://formatjs.github.io/docs/polyfills/intl-locale)       |          |
+| [`Intl Era and MonthCode Proposal`][era-monthcode] (2027 Edition)| Frank Yung-Fong Tang | [:heavy_check_mark:](https://github.com/tc39/test262/issues/4611) | :x: | :x: | :x: | :x: | :x:       |          |
+
 
 ### Stage 3
 
@@ -390,7 +392,7 @@ _Note: SM, V8, and JSC are not required for Stage 2.7 proposals; however, they m
 
 | Proposal                                           | Champion             | Tests       | MDN | SM  | V8  | JSC | Polyfills | Comments |
 | -------------------------------------------------- | -------------------- | ----------- | --- | --- | --- | --- | --------- | -------- |
-| [`Intl Era and MonthCode Proposal`][era-monthcode] | Frank Yung-Fong Tang | :hourglass: | :x: | :x: | :x: | :x: | :x:       |          |
+
 
 [era-monthcode]: https://github.com/tc39/proposal-intl-era-monthcode
 [era-monthcode-spec]: https://tc39.es/proposal-intl-era-monthcode/
