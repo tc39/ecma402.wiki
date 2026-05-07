@@ -97,12 +97,19 @@ Legend:
 
 #### Open PRs
 
-| PR    | Title                                                                                              | TC39 | 402 | Tests | MDN | SM  | V8  | JSC | Comments |
-| ----- | -------------------------------------------------------------------------------------------------- | ---- | --- | ----- | --- | --- | --- | --- | -------- |
-| #956  | [Normative: Update String toLocale{Lower,Upper}Case to ResolveLocale with best-fit matching][#956] | :x:  | :x: | :x:   | :x: | :x: | :x: | :x: |
-| #1022 | [Normative: Increase limits on Intl MV and explicitly limit significant digits][#1022]             | :x:  | :x: | :x:   | :x: | :x: | :x: | :x: |
+| PR | Title | TC39 | 402 | Tests | MDN | SM | V8 | JSC | Comments |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| #1059 | [Normative: Align RegionPreference and CanonicalUnicodeSubdivision with UTS 35][#1059] | :x: | :x: | :x: | :x: | :x: | :x: | :x: | |
+| #1051 | [Normative: Call RegionPreference in WeekInfoOfLocale][#1051] | :x: | :x: | :x: | :x: | :x: | :x: | :x: | |
+| #1044 | [Normative: Temporal and Intl Era/Month Code stage 4][#1044] | :x: | :x: | :x: | :x: | :x: | :x: | :x: | |
+| #1022 | [Normative: Increase limits on Intl MV and explicitly limit significant digits][#1022] | :x: | :x: | :x: | :x: | :x: | :x: | :x: | |
+| #956 | [Normative: Update String toLocale{Lower,Upper}Case to ResolveLocale with best-fit matching][#956] | :x: | :x: | :x: | :x: | :x: | :x: | :x: | |
 
-
+[#1059]: https://github.com/tc39/ecma402/pull/1059
+[#1051]: https://github.com/tc39/ecma402/pull/1051
+[#1044]: https://github.com/tc39/ecma402/pull/1044
+[#1022]: https://github.com/tc39/ecma402/pull/1022
+[#956]: https://github.com/tc39/ecma402/pull/956
 [#236]: https://github.com/tc39/ecma402/pull/236
 [#236-tc39]: https://github.com/tc39/notes/blob/master/meetings/2019-03/mar-27.md#bigint-function-parameter-overloading-and-intlnumberformatprototypeformat
 [#236-ecma402]: https://github.com/tc39/ecma402/blob/master/meetings/notes-2019-02-21.md
