@@ -383,7 +383,7 @@ Legend:
 
 | Proposal                                                                      | Champion                     | Tests                                                           | MDN                                  | SM                                  | V8                                       | JSC                                         | Polyfills | Comments |
 | ----------------------------------------------------------------------------- | ---------------------------- | --------------------------------------------------------------- | ------------------------------------ | ----------------------------------- | ---------------------------------------- | ------------------------------------------- | --------- | -------- |
-| [`Time Zone Canonicalization`](https://github.com/tc39/proposal-canonical-tz) | Justin Grant, Richard Gibson | [:heavy_check_mark:](https://github.com/tc39/test262/pull/3837) | :x:                                  | :x:                                 | :x:                                      | [:heavy_check_mark:]                                         | :x:       |          |
+| [`Time Zone Canonicalization`](https://github.com/tc39/proposal-canonical-tz) | Justin Grant, Richard Gibson | [:heavy_check_mark:](https://github.com/tc39/test262/pull/3837) | :x:                                  | :x:                                 | :x:                                      | :heavy_check_mark:                                         | :x:       |          |
 
 [localeinfo]: https://github.com/tc39/proposal-intl-locale-info
 [localeinfo-spec]: https://tc39.es/proposal-intl-locale-info/
