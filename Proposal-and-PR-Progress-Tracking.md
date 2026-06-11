@@ -94,17 +94,22 @@ Legend:
 | #1032 | [Normative: In PluralRules, set compactDisplay only if notation is "compact" ][#1032]             | [:heavy_check_mark:][#1032-tc39]  | [:heavy_check_mark:][#1032-ecma402] | :x:   | :x: | [:heavy_check_mark:][#1032-sm] (149) | [:heavy_check_mark:][#1032-v8] (m143) | :x: |
 | #1026 | [Normative: Make Intl.PluralRules ResolvePlural and associated AOs take Intl mathematical values rather than Numbers ][#1026]             | [:heavy_check_mark:][#1026-tc39]  | [:heavy_check_mark:][#1026-ecma402] | :x:   | :x: | :x: | :x: | :x: |
 | #942  | [Normative: Intl Locale API proposal for Stage 4][#942]                                            | :x:  | :x: | :x:   | :x: | :x: | :x: | :x: |
+| #1035 | [Normative: Add 1 new numbering system "tols" for Unicode 17][#1035]                               | [:heavy_check_mark:][#1035-tc39] | [:heavy_check_mark:][#1035-402] | [:heavy_check_mark:][#1035-tests] | :x: | :x: | :x: | :x: |
 
 #### Open PRs
 
 | PR | Title | TC39 | 402 | Tests | MDN | SM | V8 | JSC | Comments |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| #1074 | [Normative: Allow Locale.p.getNumberingSystems to return >1 item][#1074] | :x: | :x: | :x: | :x: | :x: | :x: | :x: | |
+| #1072 | [Normative: Don't fall back to default locale in Locale.p.getCollations()][#1072] | :x: | :x: | :x: | :x: | :x: | :x: | :x: | |
 | #1059 | [Normative: Align RegionPreference and CanonicalUnicodeSubdivision with UTS 35][#1059] | :x: | :x: | :x: | :x: | :x: | :x: | :x: | |
 | #1051 | [Normative: Call RegionPreference in WeekInfoOfLocale][#1051] | :x: | :x: | :x: | :x: | :x: | :x: | :x: | |
 | #1044 | [Normative: Temporal and Intl Era/Month Code stage 4][#1044] | :x: | :x: | :x: | :x: | :x: | :x: | :x: | |
 | #1022 | [Normative: Increase limits on Intl MV and explicitly limit significant digits][#1022] | :x: | :x: | :x: | :x: | :x: | :x: | :x: | |
 | #956 | [Normative: Update String toLocale{Lower,Upper}Case to ResolveLocale with best-fit matching][#956] | :x: | :x: | :x: | :x: | :x: | :x: | :x: | |
 
+[#1074]: https://github.com/tc39/ecma402/pull/1074
+[#1072]: https://github.com/tc39/ecma402/pull/1072
 [#1059]: https://github.com/tc39/ecma402/pull/1059
 [#1051]: https://github.com/tc39/ecma402/pull/1051
 [#1044]: https://github.com/tc39/ecma402/pull/1044
@@ -362,6 +367,10 @@ Legend:
 [#1032-sm]: https://bugzilla.mozilla.org/show_bug.cgi?id=1970162
 [#1032-ecma402]: TBW
 [#1032-tc39]: https://github.com/tc39/ecma402/blob/main/meetings/notes-2025-11-06.md#normative-in-pluralrules-set-compactdisplay-only-if-notation-is-compact-1032
+[#1035]: https://github.com/tc39/ecma402/pull/1035
+[#1035-tc39]: https://github.com/tc39/notes/blob/main/meetings/2026-01/january-20.md#normative-add-1-new-numbering-system-tols-for-unicode-17-1035
+[#1035-402]: https://github.com/tc39/ecma402/blob/main/meetings/notes-2026-01-08.md#normative-add-1-new-numbering-system-tols-for-unicode-17-1035
+[#1035-tests]: https://github.com/tc39/test262/pull/4899
 
 ### Finished Proposals
 
@@ -383,7 +392,8 @@ Legend:
 
 | Proposal                                                                      | Champion                     | Tests                                                           | MDN                                  | SM                                  | V8                                       | JSC                                         | Polyfills | Comments |
 | ----------------------------------------------------------------------------- | ---------------------------- | --------------------------------------------------------------- | ------------------------------------ | ----------------------------------- | ---------------------------------------- | ------------------------------------------- | --------- | -------- |
-| [`Time Zone Canonicalization`](https://github.com/tc39/proposal-canonical-tz) | Justin Grant, Richard Gibson | [:heavy_check_mark:](https://github.com/tc39/test262/pull/3837) | :x:                                  | :x:                                 | :x:                                      | :heavy_check_mark:                                         | :x:       |          |
+| [`Time Zone Canonicalization`](https://github.com/tc39/proposal-canonical-tz) | Justin Grant, Richard Gibson | [:heavy_check_mark:](https://github.com/tc39/test262/pull/3837) | :x:                                  | :x:                                 | :x:                                      | :x:                                         | :x:       |          |
+| [Keep trailing zeros][trailing-zeros]                                         | Eemeli Aro                   | :x:                                                            | :x:                                  | :x:                                 | :x:                                      | :x:                                         | :x:       |          |
 
 [localeinfo]: https://github.com/tc39/proposal-intl-locale-info
 [localeinfo-spec]: https://tc39.es/proposal-intl-locale-info/
@@ -412,11 +422,15 @@ _Note: Tests, MDN, SM, V8, and JSC are not required for Stage 2 proposals; howev
 | --------------------------------------------------------- | ---------- | ------------------- | ------------------------------------ | ----- | --- | --- | --- | --- | -------- |
 | [`eraDisplay option for Intl.DateTimeFormat`][eradisplay] | Louis-Aime | EAO and DLM         | [:hourglass:][eradisplay-spec]       | :x:   | :x: | :x: | :x: | :x: |
 | [More Currency Display Choices][currency-display]         | Eemeli Aro |                     | [:hourglass:][currency-display-spec] | :x:   | :x: | :x: | :x: | :x: |
+| [Amount][amount]                                          | Jesse Alama, Eemeli Aro |         | [:hourglass:][amount-spec]           | :x:   | :x: | :x: | :x: | :x: |
+| [Intl Unit Protocol][unit-protocol]                       | Shane F. Carr | RGN, ACE          | [:hourglass:][unit-protocol-spec]    | :x:   | :x: | :x: | :x: | :x: |
 
 [eradisplay]: https://github.com/tc39/proposal-intl-eradisplay
 [eradisplay-spec]: https://github.com/tc39/proposal-intl-eradisplay/blob/main/spec.emu
 [currency-display]: https://github.com/tc39/proposal-intl-currency-display-choices
 [currency-display-spec]: https://tc39.es/proposal-intl-currency-display-choices/
+[unit-protocol]: https://github.com/tc39/proposal-intl-unit-protocol
+[unit-protocol-spec]: https://tc39.es/proposal-intl-unit-protocol/
 
 ### Stage 1
 
@@ -429,8 +443,6 @@ _Note: Tests, MDN, SM, V8, and JSC are not required for Stage 2 proposals; howev
 | [`Intl.MessageFormat.parseResource`][messageresource]  | Eemeli Aro                 | :x:                                                 |          |
 | [`Unit Conversion`][unitconversion]                    | Younies Mahmoud            | :x:                                                 |          |
 | [`Intl.ZonedDateTimeFormat`][intl.zoneddatetimeformat] | Frank Yung-Fong Tang       | [:heavy_check_mark:][intl.zoneddatetimeformat-spec] |          |
-| [Amount][amount]                       | Ben Allen                  | [:hourglass:][amount-spec]                         |          |
-| [Keep trailing zeros][trailing-zeros]                  | Eemeli Aro                 | [:hourglass:][trailing-zeros-spec]                  |          |
 
 [messageresource]: https://github.com/tc39/proposal-intl-message-resource
 [messageformat]: https://github.com/tc39/proposal-intl-messageformat
