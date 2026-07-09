@@ -93,26 +93,35 @@ Legend:
 | #1019 | [Normative: Add CompactDisplay slot to Intl.PluralRules][#1019]                                | :heavy_check_mark:  | [:heavy_check_mark:][#1019-ecma402] | [:white_check_mark:][#1019-tests]   | :x: | [:heavy_check_mark:][#1019-sm] (149) |  [:heavy_check_mark:][#1019-v8] (m143) | :x: |
 | #1032 | [Normative: In PluralRules, set compactDisplay only if notation is "compact" ][#1032]             | [:heavy_check_mark:][#1032-tc39]  | [:heavy_check_mark:][#1032-ecma402] | :x:   | :x: | [:heavy_check_mark:][#1032-sm] (149) | [:heavy_check_mark:][#1032-v8] (m143) | :x: |
 | #1026 | [Normative: Make Intl.PluralRules ResolvePlural and associated AOs take Intl mathematical values rather than Numbers ][#1026]             | [:heavy_check_mark:][#1026-tc39]  | [:heavy_check_mark:][#1026-ecma402] | :x:   | :x: | :x: | :x: | :x: |
-| #942  | [Normative: Intl Locale API proposal for Stage 4][#942]                                            | :x:  | :x: | :x:   | :x: | :x: | :x: | :x: |
+| #942  | [Normative: Intl Locale API proposal for Stage 4][#942]                                            | [:heavy_check_mark:][#942-tc39]  | [:heavy_check_mark:][#942-ecma402] | [:heavy_check_mark:][localeinfo-test262]   | [:heavy_check_mark:][localeinfo-mdn] | [:white_check_mark:][localeinfo-sm] | [:heavy_check_mark:][localeinfo-v8] (m99) | [:heavy_check_mark:][localeinfo-jsc] (15.4) |
 | #1035 | [Normative: Add 1 new numbering system "tols" for Unicode 17][#1035]                               | [:heavy_check_mark:][#1035-tc39] | [:heavy_check_mark:][#1035-402] | [:heavy_check_mark:][#1035-tests] | :x: | :x: | :x: | :x: |
 
 #### Open PRs
 
 | PR | Title | TC39 | 402 | Tests | MDN | SM | V8 | JSC | Comments |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| #1074 | [Normative: Allow Locale.p.getNumberingSystems to return >1 item][#1074] | :x: | :x: | :x: | :x: | :x: | :x: | :x: | |
-| #1072 | [Normative: Don't fall back to default locale in Locale.p.getCollations()][#1072] | :x: | :x: | :x: | :x: | :x: | :x: | :x: | |
-| #1059 | [Normative: Align RegionPreference and CanonicalUnicodeSubdivision with UTS 35][#1059] | :x: | :x: | :x: | :x: | :x: | :x: | :x: | |
-| #1051 | [Normative: Call RegionPreference in WeekInfoOfLocale][#1051] | :x: | :x: | :x: | :x: | :x: | :x: | :x: | |
-| #1044 | [Normative: Temporal and Intl Era/Month Code stage 4][#1044] | :x: | :x: | :x: | :x: | :x: | :x: | :x: | |
+| #1086 | [Normative: Take language subtag into account in locale hour cycle lookup][#1086] | :x: | :x: | :x: | :x: | :x: | :x: | :x: | |
+| #1074 | [Normative: Allow Locale.p.getNumberingSystems to return >1 item][#1074] | :x: | [:heavy_check_mark:][#1074-ecma402] | [:hourglass:][#1074-tests] | :x: | :x: | :x: | :x: | |
+| #1072 | [Normative: Don't fall back to default locale in Locale.p.getCollations()][#1072] | :x: | [:heavy_check_mark:][#1072-ecma402] | [:hourglass:][#1072-tests] | :x: | :x: | :x: | :x: | |
+| #1059 | [Normative: Align RegionPreference and CanonicalUnicodeSubdivision with UTS 35][#1059] | :x: | :x: | :x: | :x: | :x: | :x: | :x: | TG2 2026-06: needs a broader proposal, not a normative PR ([notes][#1059-ecma402]) |
+| #1051 | [Normative: Call RegionPreference in WeekInfoOfLocale][#1051] | :x: | [:heavy_check_mark:][#1051-ecma402] | :x: | :x: | :x: | :x: | :x: | |
+| #1044 | [Normative: Temporal and Intl Era/Month Code stage 4][#1044] | [:heavy_check_mark:][#1044-tc39] | :x: | :x: | :x: | :x: | :x: | :x: | |
 | #1022 | [Normative: Increase limits on Intl MV and explicitly limit significant digits][#1022] | :x: | :x: | :x: | :x: | :x: | :x: | :x: | |
 | #956 | [Normative: Update String toLocale{Lower,Upper}Case to ResolveLocale with best-fit matching][#956] | :x: | :x: | :x: | :x: | :x: | :x: | :x: | |
 
+[#1086]: https://github.com/tc39/ecma402/pull/1086
 [#1074]: https://github.com/tc39/ecma402/pull/1074
+[#1074-ecma402]: https://github.com/tc39/ecma402/blob/main/meetings/notes-2026-06-11.md#normative-allow-localepgetnumberingsystems-to-return-1-item
+[#1074-tests]: https://github.com/tc39/test262/pull/5067
 [#1072]: https://github.com/tc39/ecma402/pull/1072
+[#1072-ecma402]: https://github.com/tc39/ecma402/blob/main/meetings/notes-2026-06-11.md#normative-avoid-default-locale-fallback-within-localepgetcollations
+[#1072-tests]: https://github.com/tc39/test262/pull/5021
 [#1059]: https://github.com/tc39/ecma402/pull/1059
+[#1059-ecma402]: https://github.com/tc39/ecma402/blob/main/meetings/notes-2026-06-11.md#normative-synchronize-regionpreference-and-canonicalunicodesubdivision-with-uts-35-standards
 [#1051]: https://github.com/tc39/ecma402/pull/1051
+[#1051-ecma402]: https://github.com/tc39/ecma402/blob/main/meetings/notes-2026-06-11.md#normative-invoke-regionpreference-during-weekinfooflocale
 [#1044]: https://github.com/tc39/ecma402/pull/1044
+[#1044-tc39]: https://github.com/tc39/notes/blob/main/meetings/2026-03/march-10.md#introducing-intl-eramonth-code-for-stage-4
 [#1022]: https://github.com/tc39/ecma402/pull/1022
 [#956]: https://github.com/tc39/ecma402/pull/956
 [#236]: https://github.com/tc39/ecma402/pull/236
@@ -371,6 +380,8 @@ Legend:
 [#1035-tc39]: https://github.com/tc39/notes/blob/main/meetings/2026-01/january-20.md#normative-add-1-new-numbering-system-tols-for-unicode-17-1035
 [#1035-402]: https://github.com/tc39/ecma402/blob/main/meetings/notes-2026-01-08.md#normative-add-1-new-numbering-system-tols-for-unicode-17-1035
 [#1035-tests]: https://github.com/tc39/test262/pull/4899
+[#942-tc39]: https://github.com/tc39/notes/blob/main/meetings/2025-11/november-18.md#intl-locale-info-api-for-stage-4
+[#942-ecma402]: https://github.com/tc39/ecma402/blob/main/meetings/notes-2025-10-13.md#intl-locale-info-for-stage-4-1
 
 ### Finished Proposals
 
@@ -393,7 +404,7 @@ Legend:
 | Proposal                                                                      | Champion                     | Tests                                                           | MDN                                  | SM                                  | V8                                       | JSC                                         | Polyfills | Comments |
 | ----------------------------------------------------------------------------- | ---------------------------- | --------------------------------------------------------------- | ------------------------------------ | ----------------------------------- | ---------------------------------------- | ------------------------------------------- | --------- | -------- |
 | [`Time Zone Canonicalization`](https://github.com/tc39/proposal-canonical-tz) | Justin Grant, Richard Gibson | [:heavy_check_mark:](https://github.com/tc39/test262/pull/3837) | :x:                                  | :x:                                 | :x:                                      | :x:                                         | :x:       |          |
-| [Keep trailing zeros][trailing-zeros]                                         | Eemeli Aro                   | :x:                                                            | :x:                                  | :x:                                 | :x:                                      | :x:                                         | :x:       |          |
+| [Keep trailing zeros][trailing-zeros]                                         | Eemeli Aro                   | [:hourglass:][trailing-zeros-tests]                            | :x:                                  | :x:                                 | :x:                                      | :x:                                         | :x:       |          |
 
 [localeinfo]: https://github.com/tc39/proposal-intl-locale-info
 [localeinfo-spec]: https://tc39.es/proposal-intl-locale-info/
@@ -420,7 +431,7 @@ _Note: Tests, MDN, SM, V8, and JSC are not required for Stage 2 proposals; howev
 
 | Proposal                                                  | Champion   | Stage 2.7 Reviewers | Spec                                 | Tests | MDN | SM  | V8  | JSC | Comments |
 | --------------------------------------------------------- | ---------- | ------------------- | ------------------------------------ | ----- | --- | --- | --- | --- | -------- |
-| [`eraDisplay option for Intl.DateTimeFormat`][eradisplay] | Louis-Aime | EAO and DLM         | [:hourglass:][eradisplay-spec]       | :x:   | :x: | :x: | :x: | :x: |
+| [`eraDisplay option for Intl.DateTimeFormat`][eradisplay] | Shane Carr | EAO and DLM         | [:hourglass:][eradisplay-spec]       | :x:   | :x: | :x: | :x: | :x: |
 | [More Currency Display Choices][currency-display]         | Eemeli Aro |                     | [:hourglass:][currency-display-spec] | :x:   | :x: | :x: | :x: | :x: |
 | [Amount][amount]                                          | Jesse Alama, Eemeli Aro |         | [:hourglass:][amount-spec]           | :x:   | :x: | :x: | :x: | :x: |
 | [Intl Unit Protocol][unit-protocol]                       | Shane F. Carr | RGN, ACE          | [:hourglass:][unit-protocol-spec]    | :x:   | :x: | :x: | :x: | :x: |
@@ -458,3 +469,4 @@ _Note: Tests, MDN, SM, V8, and JSC are not required for Stage 2 proposals; howev
 [amount-spec]: https://tc39.es/proposal-amount/
 [trailing-zeros]: https://github.com/tc39/proposal-intl-keep-trailing-zeros
 [trailing-zeros-spec]: http://tc39.es/proposal-intl-keep-trailing-zeros/
+[trailing-zeros-tests]: https://github.com/tc39/test262/pull/4608
