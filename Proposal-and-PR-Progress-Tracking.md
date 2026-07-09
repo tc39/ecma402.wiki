@@ -396,14 +396,15 @@ Legend:
 | Proposal | Champion | Tests | MDN | SM  | V8  | JSC | Polyfills | Comments |
 | -------- | -------- | ----- | --- | --- | --- | --- | --------- | -------- |
 | [`Intl Locale Info`][localeinfo]                                              | Frank Tang                   | [:heavy_check_mark:][localeinfo-test262]                        | [:heavy_check_mark:][localeinfo-mdn] | [:white_check_mark:][localeinfo-sm] | [:heavy_check_mark:][localeinfo-v8](m99) | [:heavy_check_mark:][localeinfo-jsc] (15.4) | [:heavy_check_mark:](https://formatjs.github.io/docs/polyfills/intl-locale)       |          |
-| [`Intl Era and MonthCode Proposal`][era-monthcode] (2027 Edition)| Frank Yung-Fong Tang | [:heavy_check_mark:](https://github.com/tc39/test262/issues/4611) | :x: | :x: | :x: | :x: | :x:       |          |
+| [`Intl Era and MonthCode Proposal`][era-monthcode] (2027 Edition)| Frank Yung-Fong Tang | [:heavy_check_mark:](https://github.com/tc39/test262/issues/4611) | [:heavy_check_mark:][era-monthcode-mdn] | :heavy_check_mark: (139) | :heavy_check_mark: (m144) | [:white_check_mark:][era-monthcode-jsc] | :x:       |          |
 
 
 ### Stage 3
 
 | Proposal                                                                      | Champion                     | Tests                                                           | MDN                                  | SM                                  | V8                                       | JSC                                         | Polyfills | Comments |
 | ----------------------------------------------------------------------------- | ---------------------------- | --------------------------------------------------------------- | ------------------------------------ | ----------------------------------- | ---------------------------------------- | ------------------------------------------- | --------- | -------- |
-| [`Time Zone Canonicalization`](https://github.com/tc39/proposal-canonical-tz) | Justin Grant, Richard Gibson | [:heavy_check_mark:](https://github.com/tc39/test262/pull/3837) | :x:                                  | :x:                                 | :x:                                      | :x:                                         | :x:       |          |
+| [`Time Zone Canonicalization`](https://github.com/tc39/proposal-canonical-tz) | Justin Grant, Richard Gibson | [:heavy_check_mark:](https://github.com/tc39/test262/pull/3837) | :x:                                  | :x:                                 | :x:                                      | :x:                                         | :x:       |
+Merged into Temporal (Stage 4); row move pending ([TG2 2026-06][canonical-tz-tg2])|
 | [Keep trailing zeros][trailing-zeros]                                         | Eemeli Aro                   | [:hourglass:][trailing-zeros-tests]                            | :x:                                  | :x:                                 | :x:                                      | :x:                                         | :x:       |          |
 
 [localeinfo]: https://github.com/tc39/proposal-intl-locale-info
@@ -424,6 +425,10 @@ _Note: SM, V8, and JSC are not required for Stage 2.7 proposals; however, they m
 
 [era-monthcode]: https://github.com/tc39/proposal-intl-era-monthcode
 [era-monthcode-spec]: https://tc39.es/proposal-intl-era-monthcode/
+[era-monthcode-mdn]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Temporal/PlainDate/era
+[era-monthcode-jsc]: https://webkit.org/b/223166
+[canonical-tz-tg2]: https://github.com/tc39/ecma402/blob/main/meetings/notes-2026-06-11.md#updates-from-implementers
+[may-2026-notes-pr]: https://github.com/tc39/notes/pull/411
 
 ### Stage 2
 
@@ -435,6 +440,8 @@ _Note: Tests, MDN, SM, V8, and JSC are not required for Stage 2 proposals; howev
 | [More Currency Display Choices][currency-display]         | Eemeli Aro |                     | [:hourglass:][currency-display-spec] | :x:   | :x: | :x: | :x: | :x: |
 | [Amount][amount]                                          | Jesse Alama, Eemeli Aro |         | [:hourglass:][amount-spec]           | :x:   | :x: | :x: | :x: | :x: |
 | [Intl Unit Protocol][unit-protocol]                       | Shane F. Carr | RGN, ACE          | [:hourglass:][unit-protocol-spec]    | :x:   | :x: | :x: | :x: | :x: |
+| [Intl Sequence Units][sequence-units]                     | Shane F. Carr | EAO and DLM       | [:hourglass:][sequence-units-spec]   | :x:   | :x: | :x: | :x: | :x: | Stage 2 at 2026-05 plenary ([draft notes][may-2026-notes-pr]) |
+| [Stable Formatting][stable-formatting]                    | Eemeli Aro |                     | [:hourglass:][stable-formatting-spec] | :x:  | :x: | :x: | :x: | :x: | Stage 2 at 2026-05 plenary ([draft notes][may-2026-notes-pr]) |
 
 [eradisplay]: https://github.com/tc39/proposal-intl-eradisplay
 [eradisplay-spec]: https://github.com/tc39/proposal-intl-eradisplay/blob/main/spec.emu
@@ -442,6 +449,11 @@ _Note: Tests, MDN, SM, V8, and JSC are not required for Stage 2 proposals; howev
 [currency-display-spec]: https://tc39.es/proposal-intl-currency-display-choices/
 [unit-protocol]: https://github.com/tc39/proposal-intl-unit-protocol
 [unit-protocol-spec]: https://tc39.es/proposal-intl-unit-protocol/
+[sequence-units]: https://github.com/tc39/proposal-intl-sequence-units
+[sequence-units-spec]: https://tc39.es/proposal-intl-sequence-units/
+[stable-formatting]: https://github.com/tc39/proposal-stable-formatting
+[stable-formatting-spec]: https://tc39.es/proposal-stable-formatting/
+[default-behaviours]: https://github.com/eemeli/proposal-intl-default-behaviours
 
 ### Stage 1
 
@@ -451,6 +463,7 @@ _Note: Tests, MDN, SM, V8, and JSC are not required for Stage 2 proposals; howev
 | [`Intl.LocaleMatcher`][localematcher]                  | Long Ho                    | :x:                                                 |          |
 | [`Intl.Segmenter` v2][segmenter-v2]                    | Frank Yung-fong Tang       | [:heavy_check_mark:][segmenter-v2-spec]             |          |
 | [`Intl.MessageFormat`][messageformat]                  | Eemeli Aro & Ujjwal Sharma | [:hourglass:][messageformat-spec]                   |          |
+| [Intl Default Behaviours][default-behaviours]          | Eemeli Aro & Henri Sivonen | :x:                                                 | Stage 1 at 2026-05 plenary ([draft notes][may-2026-notes-pr]) |
 | [`Intl.MessageFormat.parseResource`][messageresource]  | Eemeli Aro                 | :x:                                                 |          |
 | [`Unit Conversion`][unitconversion]                    | Younies Mahmoud            | :x:                                                 |          |
 | [`Intl.ZonedDateTimeFormat`][intl.zoneddatetimeformat] | Frank Yung-Fong Tang       | [:heavy_check_mark:][intl.zoneddatetimeformat-spec] |          |
