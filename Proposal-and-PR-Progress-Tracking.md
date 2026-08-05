@@ -95,21 +95,22 @@ Legend:
 | #1026 | [Normative: Make Intl.PluralRules ResolvePlural and associated AOs take Intl mathematical values rather than Numbers ][#1026]             | [:heavy_check_mark:][#1026-tc39]  | [:heavy_check_mark:][#1026-ecma402] | :x:   | :x: | :x: | :x: | :x: |
 | #942  | [Normative: Intl Locale API proposal for Stage 4][#942]                                            | [:heavy_check_mark:][#942-tc39]  | [:heavy_check_mark:][#942-ecma402] | [:heavy_check_mark:][localeinfo-test262]   | [:heavy_check_mark:][localeinfo-mdn] | [:white_check_mark:][localeinfo-sm] | [:heavy_check_mark:][localeinfo-v8] (m99) | [:heavy_check_mark:][localeinfo-jsc] (15.4) |
 | #1035 | [Normative: Add 1 new numbering system "tols" for Unicode 17][#1035]                               | [:heavy_check_mark:][#1035-tc39] | [:heavy_check_mark:][#1035-402] | [:heavy_check_mark:][#1035-tests] | :x: | :x: | :x: | :x: |
+| #1051 | [Normative: Call RegionPreference in WeekInfoOfLocale][#1051]                                      | :heavy_check_mark: | [:heavy_check_mark:][#1051-ecma402] | :x: | :x: | :x: | :x: | :x: |
+| #1072 | [Normative: Don't fall back to default locale in Locale.p.getCollations()][#1072]                  | :heavy_check_mark: | [:heavy_check_mark:][#1072-ecma402] | [:hourglass:][#1072-tests] | :x: | :x: | :x: | :x: |
+| #1086 | [Normative: Take language subtag into account in locale hour cycle and calendar lookup][#1086]     | :heavy_check_mark: | [:heavy_check_mark:][#1086-402] | :x: | :x: | :x: | :x: | :x: |
 
 #### Open PRs
 
 | PR | Title | TC39 | 402 | Tests | MDN | SM | V8 | JSC | Comments |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| #1086 | [Normative: Take language subtag into account in locale hour cycle lookup][#1086] | :x: | :x: | :x: | :x: | :x: | :x: | :x: | |
-| #1074 | [Normative: Allow Locale.p.getNumberingSystems to return >1 item][#1074] | :x: | [:heavy_check_mark:][#1074-ecma402] | [:hourglass:][#1074-tests] | :x: | :x: | :x: | :x: | |
-| #1072 | [Normative: Don't fall back to default locale in Locale.p.getCollations()][#1072] | :x: | [:heavy_check_mark:][#1072-ecma402] | [:hourglass:][#1072-tests] | :x: | :x: | :x: | :x: | |
+| #1074 | [Normative: Allow Locale.p.getNumberingSystems to return >1 item][#1074] | :heavy_check_mark: | [:heavy_check_mark:][#1074-ecma402] | [:hourglass:][#1074-tests] | :x: | :x: | :x: | :x: | Approved at 2026-07 plenary (notes pending); not yet merged |
 | #1059 | [Normative: Align RegionPreference and CanonicalUnicodeSubdivision with UTS 35][#1059] | :x: | :x: | :x: | :x: | :x: | :x: | :x: | TG2 2026-06: needs a broader proposal, not a normative PR ([notes][#1059-ecma402]) |
-| #1051 | [Normative: Call RegionPreference in WeekInfoOfLocale][#1051] | :x: | [:heavy_check_mark:][#1051-ecma402] | :x: | :x: | :x: | :x: | :x: | |
 | #1044 | [Normative: Temporal and Intl Era/Month Code stage 4][#1044] | [:heavy_check_mark:][#1044-tc39] | :x: | :x: | :x: | :x: | :x: | :x: | |
 | #1022 | [Normative: Increase limits on Intl MV and explicitly limit significant digits][#1022] | :x: | :x: | :x: | :x: | :x: | :x: | :x: | |
 | #956 | [Normative: Update String toLocale{Lower,Upper}Case to ResolveLocale with best-fit matching][#956] | :x: | :x: | :x: | :x: | :x: | :x: | :x: | |
 
 [#1086]: https://github.com/tc39/ecma402/pull/1086
+[#1086-402]: https://github.com/tc39/ecma402/blob/main/meetings/notes-2026-07-09.md#pr-1086-take-language-subtag-into-account-in-locale-hour-cycle-lookup--scope-expansion-of-the-two-tiered-lookup-algorithm-to-include-calendarsoflocale
 [#1074]: https://github.com/tc39/ecma402/pull/1074
 [#1074-ecma402]: https://github.com/tc39/ecma402/blob/main/meetings/notes-2026-06-11.md#normative-allow-localepgetnumberingsystems-to-return-1-item
 [#1074-tests]: https://github.com/tc39/test262/pull/5067
@@ -397,15 +398,14 @@ Legend:
 | -------- | -------- | ----- | --- | --- | --- | --- | --------- | -------- |
 | [`Intl Locale Info`][localeinfo]                                              | Frank Tang                   | [:heavy_check_mark:][localeinfo-test262]                        | [:heavy_check_mark:][localeinfo-mdn] | [:white_check_mark:][localeinfo-sm] | [:heavy_check_mark:][localeinfo-v8](m99) | [:heavy_check_mark:][localeinfo-jsc] (15.4) | [:heavy_check_mark:](https://formatjs.github.io/docs/polyfills/intl-locale)       |          |
 | [`Intl Era and MonthCode Proposal`][era-monthcode] (2027 Edition)| Frank Yung-Fong Tang | [:heavy_check_mark:](https://github.com/tc39/test262/issues/4611) | [:heavy_check_mark:][era-monthcode-mdn] | :heavy_check_mark: (139) | :heavy_check_mark: (m144) | [:white_check_mark:][era-monthcode-jsc] | :x:       |          |
+| [`Time Zone Canonicalization`](https://github.com/tc39/proposal-canonical-tz) (2027 Edition) | Justin Grant, Richard Gibson | [:heavy_check_mark:](https://github.com/tc39/test262/pull/3837) | :x: | :x: | :x: | :x: | :x: | Absorbed into Temporal ([TG2 2026-06][canonical-tz-tg2]) |
 
 
 ### Stage 3
 
 | Proposal                                                                      | Champion                     | Tests                                                           | MDN                                  | SM                                  | V8                                       | JSC                                         | Polyfills | Comments |
 | ----------------------------------------------------------------------------- | ---------------------------- | --------------------------------------------------------------- | ------------------------------------ | ----------------------------------- | ---------------------------------------- | ------------------------------------------- | --------- | -------- |
-| [`Time Zone Canonicalization`](https://github.com/tc39/proposal-canonical-tz) | Justin Grant, Richard Gibson | [:heavy_check_mark:](https://github.com/tc39/test262/pull/3837) | :x:                                  | :x:                                 | :x:                                      | :x:                                         | :x:       |
-Merged into Temporal (Stage 4); row move pending ([TG2 2026-06][canonical-tz-tg2])|
-| [Keep trailing zeros][trailing-zeros]                                         | Eemeli Aro                   | [:hourglass:][trailing-zeros-tests]                            | :x:                                  | :x:                                 | :x:                                      | :x:                                         | :x:       |          |
+| [Keep trailing zeros][trailing-zeros]                                         | Eemeli Aro                   | [:hourglass:][trailing-zeros-tests]                            | :x:                                  | :x:                                 | :x:                                      | :x:                                         | :x:       | Stage 3 at the [2026-05 plenary][trailing-zeros-tc39] |
 
 [localeinfo]: https://github.com/tc39/proposal-intl-locale-info
 [localeinfo-spec]: https://tc39.es/proposal-intl-locale-info/
@@ -428,7 +428,6 @@ _Note: SM, V8, and JSC are not required for Stage 2.7 proposals; however, they m
 [era-monthcode-mdn]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Temporal/PlainDate/era
 [era-monthcode-jsc]: https://webkit.org/b/223166
 [canonical-tz-tg2]: https://github.com/tc39/ecma402/blob/main/meetings/notes-2026-06-11.md#updates-from-implementers
-[may-2026-notes-pr]: https://github.com/tc39/notes/pull/411
 
 ### Stage 2
 
@@ -438,10 +437,10 @@ _Note: Tests, MDN, SM, V8, and JSC are not required for Stage 2 proposals; howev
 | --------------------------------------------------------- | ---------- | ------------------- | ------------------------------------ | ----- | --- | --- | --- | --- | -------- |
 | [`eraDisplay option for Intl.DateTimeFormat`][eradisplay] | Shane Carr | EAO and DLM         | [:hourglass:][eradisplay-spec]       | :x:   | :x: | :x: | :x: | :x: |
 | [More Currency Display Choices][currency-display]         | Eemeli Aro |                     | [:hourglass:][currency-display-spec] | :x:   | :x: | :x: | :x: | :x: |
-| [Amount][amount]                                          | Jesse Alama, Eemeli Aro |         | [:hourglass:][amount-spec]           | :x:   | :x: | :x: | :x: | :x: |
+| [Amount][amount]                                          | Jesse Alama, Eemeli Aro | WH and JHD | [:hourglass:][amount-spec]           | :x:   | :x: | :x: | :x: | :x: | Stage 2 at the [2026-05 plenary][amount-tc39] |
 | [Intl Unit Protocol][unit-protocol]                       | Shane F. Carr | RGN, ACE          | [:hourglass:][unit-protocol-spec]    | :x:   | :x: | :x: | :x: | :x: |
-| [Intl Sequence Units][sequence-units]                     | Shane F. Carr | EAO and DLM       | [:hourglass:][sequence-units-spec]   | :x:   | :x: | :x: | :x: | :x: | Stage 2 at 2026-05 plenary ([draft notes][may-2026-notes-pr]) |
-| [Stable Formatting][stable-formatting]                    | Eemeli Aro |                     | [:hourglass:][stable-formatting-spec] | :x:  | :x: | :x: | :x: | :x: | Stage 2 at 2026-05 plenary ([draft notes][may-2026-notes-pr]) |
+| [Intl Sequence Units][sequence-units]                     | Shane F. Carr | EAO and DLM       | [:hourglass:][sequence-units-spec]   | :x:   | :x: | :x: | :x: | :x: | Stage 2 at the [2026-05 plenary][sequence-units-tc39] |
+| [Stable Formatting][stable-formatting]                    | Eemeli Aro |                     | [:hourglass:][stable-formatting-spec] | :x:  | :x: | :x: | :x: | :x: | Stage 2 at the [2026-05 plenary][stable-formatting-tc39] |
 
 [eradisplay]: https://github.com/tc39/proposal-intl-eradisplay
 [eradisplay-spec]: https://github.com/tc39/proposal-intl-eradisplay/blob/main/spec.emu
@@ -451,9 +450,13 @@ _Note: Tests, MDN, SM, V8, and JSC are not required for Stage 2 proposals; howev
 [unit-protocol-spec]: https://tc39.es/proposal-intl-unit-protocol/
 [sequence-units]: https://github.com/tc39/proposal-intl-sequence-units
 [sequence-units-spec]: https://tc39.es/proposal-intl-sequence-units/
+[sequence-units-tc39]: https://github.com/tc39/notes/blob/main/meetings/2026-05/may-20.md#intl-sequence-units-for-stage-1-or-2
 [stable-formatting]: https://github.com/tc39/proposal-stable-formatting
 [stable-formatting-spec]: https://tc39.es/proposal-stable-formatting/
+[stable-formatting-tc39]: https://github.com/tc39/notes/blob/main/meetings/2026-05/may-20.md#stable-formatting-for-stage-2
+[amount-tc39]: https://github.com/tc39/notes/blob/main/meetings/2026-05/may-20.md#amount-for-stage-2
 [default-behaviours]: https://github.com/eemeli/proposal-intl-default-behaviours
+[default-behaviours-tc39]: https://github.com/tc39/notes/blob/main/meetings/2026-05/may-20.md#default-behaviours-for-some-intl-apis-for-stage-1
 
 ### Stage 1
 
@@ -463,10 +466,11 @@ _Note: Tests, MDN, SM, V8, and JSC are not required for Stage 2 proposals; howev
 | [`Intl.LocaleMatcher`][localematcher]                  | Long Ho                    | :x:                                                 |          |
 | [`Intl.Segmenter` v2][segmenter-v2]                    | Frank Yung-fong Tang       | [:heavy_check_mark:][segmenter-v2-spec]             |          |
 | [`Intl.MessageFormat`][messageformat]                  | Eemeli Aro & Ujjwal Sharma | [:hourglass:][messageformat-spec]                   |          |
-| [Intl Default Behaviours][default-behaviours]          | Eemeli Aro & Henri Sivonen | :x:                                                 | Stage 1 at 2026-05 plenary ([draft notes][may-2026-notes-pr]) |
+| [Intl Default Behaviours][default-behaviours]          | Eemeli Aro & Henri Sivonen | :x:                                                 | Stage 1 at the [2026-05 plenary][default-behaviours-tc39] |
 | [`Intl.MessageFormat.parseResource`][messageresource]  | Eemeli Aro                 | :x:                                                 |          |
 | [`Unit Conversion`][unitconversion]                    | Younies Mahmoud            | :x:                                                 |          |
 | [`Intl.ZonedDateTimeFormat`][intl.zoneddatetimeformat] | Frank Yung-Fong Tang       | [:heavy_check_mark:][intl.zoneddatetimeformat-spec] |          |
+| [Intl.DateTimeFormat Alignment With Other Standards][datetime-alignment] | Eemeli Aro | :x:                              | Stage 1 at 2026-07 plenary (notes pending) |
 
 [messageresource]: https://github.com/tc39/proposal-intl-message-resource
 [messageformat]: https://github.com/tc39/proposal-intl-messageformat
@@ -483,3 +487,5 @@ _Note: Tests, MDN, SM, V8, and JSC are not required for Stage 2 proposals; howev
 [trailing-zeros]: https://github.com/tc39/proposal-intl-keep-trailing-zeros
 [trailing-zeros-spec]: http://tc39.es/proposal-intl-keep-trailing-zeros/
 [trailing-zeros-tests]: https://github.com/tc39/test262/pull/4608
+[trailing-zeros-tc39]: https://github.com/tc39/notes/blob/main/meetings/2026-05/may-19.md#intl-keep-trailing-zeros-for-stage-3
+[datetime-alignment]: https://github.com/eemeli/proposal-intl-datetime-alignment
