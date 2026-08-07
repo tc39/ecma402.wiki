@@ -456,6 +456,7 @@ _Note: Tests, MDN, SM, V8, and JSC are not required for Stage 2 proposals; howev
 | [`Unit Conversion`][unitconversion]                    | Younies Mahmoud            | :x:                                                 |          |
 | [`Intl.ZonedDateTimeFormat`][intl.zoneddatetimeformat] | Frank Yung-Fong Tang       | [:heavy_check_mark:][intl.zoneddatetimeformat-spec] |          |
 | [Intl.DateTimeFormat Alignment With Other Standards][datetime-alignment] | Eemeli Aro | [:hourglass:][datetime-alignment-spec] | Stage 1 at 2026-07 plenary (notes pending) |
+| [Intl Energy Units][energy-units]                      | Johan Røed                 | :x:                                                 | Stage 1 at the [2025-11 plenary][energy-units-tc39]; scope reframed around usages at the [2026-03 plenary][energy-units-tc39-update] |
 
 [messageresource]: https://github.com/tc39/proposal-intl-message-resource
 [messageformat]: https://github.com/tc39/proposal-intl-messageformat
@@ -475,3 +476,6 @@ _Note: Tests, MDN, SM, V8, and JSC are not required for Stage 2 proposals; howev
 [trailing-zeros-tc39]: https://github.com/tc39/notes/blob/main/meetings/2026-05/may-19.md#intl-keep-trailing-zeros-for-stage-3
 [datetime-alignment]: https://github.com/tc39/proposal-intl-datetime-alignment
 [datetime-alignment-spec]: https://tc39.es/proposal-intl-datetime-alignment/
+[energy-units]: https://github.com/johanrd/proposal-intl-energy-units
+[energy-units-tc39]: https://github.com/tc39/notes/blob/main/meetings/2025-11/november-20.md#intl-energy-units-for-stage-1
+[energy-units-tc39-update]: https://github.com/tc39/notes/blob/main/meetings/2026-03/march-11.md#intl-energy-units-stage-1-update
