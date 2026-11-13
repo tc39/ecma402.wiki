@@ -388,7 +388,7 @@ Legend:
 | -------- | -------- | ----- | --- | --- | --- | --- | --------- | -------- |
 | [`Intl Locale Info`][localeinfo]                                              | Frank Tang                   | [:heavy_check_mark:][localeinfo-test262]                        | [:heavy_check_mark:][localeinfo-mdn] | [:heavy_check_mark:][localeinfo-sm] (153) | [:heavy_check_mark:][localeinfo-v8](m99) | [:heavy_check_mark:][localeinfo-jsc] (15.4) | [:heavy_check_mark:](https://formatjs.github.io/docs/polyfills/intl-locale)       |          |
 | [`Intl Era and MonthCode Proposal`][era-monthcode] (2027 Edition)| Frank Yung-Fong Tang | [:heavy_check_mark:](https://github.com/tc39/test262/issues/4611) | [:heavy_check_mark:][era-monthcode-mdn] | :heavy_check_mark: (139) | :heavy_check_mark: (m144) | [:white_check_mark:][era-monthcode-jsc] | :x:       | Advanced via Temporal |
-| [`Time Zone Canonicalization`](https://github.com/tc39/proposal-canonical-tz) (2027 Edition) | Justin Grant, Richard Gibson | [:heavy_check_mark:](https://github.com/tc39/test262/pull/3837) | :heavy_minus_sign: | :heavy_minus_sign: | :heavy_minus_sign: | :heavy_minus_sign: | :x: | Absorbed into Temporal ([TG2 2026-06][canonical-tz-tg2]) |
+| [`Time Zone Canonicalization`](https://github.com/tc39/proposal-canonical-tz) (2027 Edition) | Justin Grant, Richard Gibson | [:heavy_check_mark:](https://github.com/tc39/test262/pull/3837) | :heavy_minus_sign: | :heavy_minus_sign: | :heavy_minus_sign: | :heavy_minus_sign: | [:hourglass:](https://github.com/formatjs/formatjs/pull/7928) FormatJS (`Intl.DateTimeFormat` integration) | Absorbed into Temporal ([TG2 2026-06][canonical-tz-tg2]) |
 
 
 ### Stage 3
